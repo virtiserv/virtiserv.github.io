@@ -34,6 +34,9 @@ mathjax: true
 
 
 ## Las Vegas
+[EMIT_L1B_RAD_001_20260404T172120_2609411_008](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4123954630-LPCLOUD&q=emit&sb[0]=-114.59056%2C36.05941%2C-114.44967%2C36.20849&lat=35.972995749999995&long=-114.94368107668863&zoom=9.398956627573435)
+<img  alt="EMIT_L1B_RAD_001_20260404T172120_2609411_008" src="https://github.com/user-attachments/assets/70ee8751-b23b-4f2d-bfa4-338af3774e70" />
+
 [EMIT_L1B_RAD_001_20260606T162549_2615711_006 @whitehouse](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4211289031-LPCLOUD&q=emit&sb[0]=-114.59056%2C36.05941%2C-114.44967%2C36.20849&lat=35.79692075&long=-114.92158354176277&zoom=9.413242800685437)
 <img alt="EMIT_L1B_RAD_001_20260606T162549_2615711_006" src="https://github.com/user-attachments/assets/e2163bea-1cec-4ed1-b8f1-73a53733361b" />
 
