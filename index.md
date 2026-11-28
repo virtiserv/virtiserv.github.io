@@ -25,7 +25,7 @@ mathjax: true
  {{ site.title | default: site.github.repository_name }}
 
 
- \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98)
+ \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33)
 
  ---
 
@@ -33,6 +33,14 @@ mathjax: true
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 
+## Las Vegas
+@ajcnews [Lana J HArris @cbs-news-data](https://www.linkedin.com/in/lana-harris-8bb580108) plz send to [latto/KenyaShoals](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=18)
+[EMIT_L1B_RAD_001_20260602T180110_2615312_008 @github](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4207411834-LPCLOUD&q=emit&sb[0]=-114.59056%2C36.05941%2C-114.44967%2C36.20849&lat=36.176445&long=-114.85649837775948&zoom=9.41501981125769)
+<img  alt="EMIT_L1B_RAD_001_20260602T180110_2615312_008" src="https://github.com/user-attachments/assets/3af706d1-158d-44d1-93fc-dcd75c221829" />
+
+
+## South BEach Los Angeles ?
+@cityoflosangeles @nasa-jpl
 [EMIT_L1B_RAD_001_20260619T190305_2617012_009 @emit-sds @CityOFLOSANGELES](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4232295181-LPCLOUD&q=emit&sb[0]=-118.26722%2C34.02134%2C-118.20669%2C34.09099&lat=33.72992705&long=-118.26505969291598&zoom=9.512697571935291)
 <img  alt="EMIT_L1B_RAD_001_20260619T190305_2617012_009" src="https://github.com/user-attachments/assets/56036bd8-7445-4ff8-9ca0-e698094c05ad" />
 
