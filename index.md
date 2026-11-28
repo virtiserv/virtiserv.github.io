@@ -25,7 +25,7 @@ mathjax: true
  {{ site.title | default: site.github.repository_name }}
 
 
- \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29)
+ \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29) // [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62)
 
  ---
 
@@ -37,7 +37,7 @@ mathjax: true
 [EMIT_L1B_RAD_001_20260606T162549_2615711_006 @whitehouse](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4211289031-LPCLOUD&q=emit&sb[0]=-114.59056%2C36.05941%2C-114.44967%2C36.20849&lat=35.79692075&long=-114.92158354176277&zoom=9.413242800685437)
 <img alt="EMIT_L1B_RAD_001_20260606T162549_2615711_006" src="https://github.com/user-attachments/assets/e2163bea-1cec-4ed1-b8f1-73a53733361b" />
 
-[EMIT_L1B_RAD_001_20250525T213542_2514514_008](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G3551832123-LPCLOUD&q=emit&sb[0]=-114.59056%2C36.05941%2C-114.44967%2C36.20849&lat=36.157913199999996&long=-115.09411695395387&zoom=9.407828424468857)
+[EMIT_L1B_RAD_001_20250525T213542_2514514_008](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G3551832123-LPCLOUD&q=emit&sb[0]=-114.59056%2C36.05941%2C-114.44967%2C36.20849&lat=36.157913199999996&long=-115.09411695395387&zoom=9.407828424468857) ///////  [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62)
 <img   alt="EMIT_L1B_RAD_001_20250525T213542_2514514_008" src="https://github.com/user-attachments/assets/75bee05e-238b-41bd-b76a-703b72376d34" />
 
 @ajcnews [Lana J HArris @cbs-news-data](https://www.linkedin.com/in/lana-harris-8bb580108) plz send to [latto/KenyaShoals](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=18)
@@ -46,6 +46,8 @@ mathjax: true
 
 [EMIT_L1B_RAD_001_20260327T202450_2608613_007](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4109506770-LPCLOUD&q=emit&sb[0]=-114.59056%2C36.05941%2C-114.44967%2C36.20849&lat=35.57763295&long=-114.73806122899505&zoom=9.398530179365338)
 <img alt="EMIT_L1B_RAD_001_20260327T202450_2608613_007" src="https://github.com/user-attachments/assets/65dbca62-dea7-4b3e-a928-a8ecbc9c28c7" />
+
+<img width="1242" height="2272" alt="EMIT_L1B_RAD_001_20250411T221923_2510114_016" src="https://github.com/user-attachments/assets/275192ad-c8be-4d10-aa81-b606b9498cc9" />
 
 
 ## South BEach Los Angeles ?
