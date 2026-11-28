@@ -34,6 +34,9 @@ mathjax: true
 
 
 ## Las Vegas
+[EMIT_L1B_RAD_001_20250525T213542_2514514_008](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G3551832123-LPCLOUD&q=emit&sb[0]=-114.59056%2C36.05941%2C-114.44967%2C36.20849&lat=36.157913199999996&long=-115.09411695395387&zoom=9.407828424468857)
+<img   alt="EMIT_L1B_RAD_001_20250525T213542_2514514_008" src="https://github.com/user-attachments/assets/75bee05e-238b-41bd-b76a-703b72376d34" />
+
 @ajcnews [Lana J HArris @cbs-news-data](https://www.linkedin.com/in/lana-harris-8bb580108) plz send to [latto/KenyaShoals](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=18)
 [EMIT_L1B_RAD_001_20260602T180110_2615312_008 @github](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4207411834-LPCLOUD&q=emit&sb[0]=-114.59056%2C36.05941%2C-114.44967%2C36.20849&lat=36.176445&long=-114.85649837775948&zoom=9.41501981125769)
 <img  alt="EMIT_L1B_RAD_001_20260602T180110_2615312_008" src="https://github.com/user-attachments/assets/3af706d1-158d-44d1-93fc-dcd75c221829" />
