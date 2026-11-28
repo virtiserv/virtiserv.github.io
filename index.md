@@ -21,7 +21,7 @@ mathjax: true
 [![Gem Version](https://badge.fury.io/rb/jekyll-theme-leap-day.svg)](https://badge.fury.io/rb/jekyll-theme-leap-day) // Jekyll {{ jekyll.version }} // {{ "now" | date: "%Y-%m-%d %H:%M:%S" }} // `jekyll.version`  {{ jekyll.version }} 
 {{ page.date | date: "%m/%d/%Y/%r" }}
  {{ site.time | date: '%B %d, %Y' }}
-{{ site.time }}
+{{ site.time }} `Latrice Monique Fitzpatrick`
  {{ site.title | default: site.github.repository_name }}
 
 
@@ -32,6 +32,9 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+
+[EMIT_L1B_RAD_001_20260619T190305_2617012_009 @emit-sds @CityOFLOSANGELES](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4232295181-LPCLOUD&q=emit&sb[0]=-118.26722%2C34.02134%2C-118.20669%2C34.09099&lat=33.72992705&long=-118.26505969291598&zoom=9.512697571935291)
+<img  alt="EMIT_L1B_RAD_001_20260619T190305_2617012_009" src="https://github.com/user-attachments/assets/56036bd8-7445-4ff8-9ca0-e698094c05ad" />
 
 ### Manhattan Beach 
 [@nasa-jpl @blackgirlscode @usgs - surf-forecast.com/breaks/Manhattan-Beach-Pier/webcams/latest](https://www.surf-forecast.com/breaks/Manhattan-Beach-Pier/webcams/latest)
