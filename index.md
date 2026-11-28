@@ -38,6 +38,9 @@ mathjax: true
 [EMIT_L1B_RAD_001_20260602T180110_2615312_008 @github](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4207411834-LPCLOUD&q=emit&sb[0]=-114.59056%2C36.05941%2C-114.44967%2C36.20849&lat=36.176445&long=-114.85649837775948&zoom=9.41501981125769)
 <img  alt="EMIT_L1B_RAD_001_20260602T180110_2615312_008" src="https://github.com/user-attachments/assets/3af706d1-158d-44d1-93fc-dcd75c221829" />
 
+[EMIT_L1B_RAD_001_20260327T202450_2608613_007](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4109506770-LPCLOUD&q=emit&sb[0]=-114.59056%2C36.05941%2C-114.44967%2C36.20849&lat=35.57763295&long=-114.73806122899505&zoom=9.398530179365338)
+<img alt="EMIT_L1B_RAD_001_20260327T202450_2608613_007" src="https://github.com/user-attachments/assets/65dbca62-dea7-4b3e-a928-a8ecbc9c28c7" />
+
 
 ## South BEach Los Angeles ?
 @cityoflosangeles @nasa-jpl
