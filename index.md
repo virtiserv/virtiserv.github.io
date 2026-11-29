@@ -25,12 +25,15 @@ mathjax: true
  {{ site.title | default: site.github.repository_name }}
 
 
- \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29) // [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62)
+ \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29) // [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62) // [Ashanti - Baby](https://youtu.be/QThbui6twrI?list=RDHybj2Gfk6G8&t=119)
 
  ---
 
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
+
+[@nasa-pds this URL has issues hirise-pds.lpl.arizona.edu/PDS/EXTRAS/ANAGLYPH/ESP/ORB_093700_093799/ESP_093703_2060_ESP_092925_2060/ESP_093703_2060_ESP_092925_2060_RED.browse.png @nasa-jpl](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/ANAGLYPH/ESP/ORB_093700_093799/ESP_093703_2060_ESP_092925_2060/ESP_093703_2060_ESP_092925_2060_RED.browse.png)
+<img  alt="image" src="https://github.com/user-attachments/assets/277e7ba6-1846-454c-a6f4-a985c0f09b38" />
 
 
 ## Las Vegas
