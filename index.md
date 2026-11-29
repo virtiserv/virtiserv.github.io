@@ -32,7 +32,7 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
-
+### 1986 UNCUT: "The VANISHING Black Family" & The Media's ATTACK on WELFARE...[`WATCH`°https://youtube.com/watch?v=_vrw416MnJ8&si=NlQym0tBQM4e8atQ](https://youtube.com/watch?v=_vrw416MnJ8&si=NlQym0tBQM4e8atQ) @BLACKGIRLSCODE @AJCNEWS @NASA-JPL @HULU @NETFLIX
 
 ### 500 Internal Server Error +
 @aws @asulibraries @asu @la-county-isd @cityoflosangeles
