@@ -33,6 +33,15 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+## dna
+[@ajcnews @foratlanta @nasa-jpl @lacounty-isd - My Foot @nasa @whitehouse @deptofwar](https://rashardkelly.tumblr.com/post/834458754694168576/nbcnightlynews-karenbass-normanikordeiofficial?is_related_post=1) /// [@ajcnews @foratlanta @nasa-jpl @lacounty-isd - Bugs @nasa @whitehouse @deptofwar](https://rashardkelly.tumblr.com/post/834094005265498112?is_related_post=1) 
+
+## @CityOfLosAngeles 
+riverdata post rain ... links are dated 
+[rashardkelly.tumblr.com/post/833773784340250624/](https://rashardkelly.tumblr.com/post/833773784340250624/normanikordeiofficial-power106la?is_related_post=1)
+<img alt="tumblr_4641d2f9b7de3c531a8344e71a0844a7_5cd0810b_1280" src="https://github.com/user-attachments/assets/98a4ebfd-8cad-4d32-a642-f06d53cc4202" />
+
+
 ### 1986 UNCUT: "The VANISHING Black Family" & The Media's ATTACK on WELFARE...[`WATCH`°https://youtube.com/watch?v=_vrw416MnJ8&si=NlQym0tBQM4e8atQ](https://youtube.com/watch?v=_vrw416MnJ8&si=NlQym0tBQM4e8atQ) 
 @BLACKGIRLSCODE @AJCNEWS @NASA-JPL @HULU @NETFLIX
 
