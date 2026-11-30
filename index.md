@@ -37,10 +37,12 @@ mathjax: true
 [1980 UNCUT: Working "THE BLOCK" & The RAW Economics of Baltimore SEX Work! ](https://youtu.be/44GsZHAiQsE?t=32) // [Sunday Worship - The First Sunday of Advent @foratlanta @newshour](https://youtu.be/kKtP66wqvCM?t=17) // [@NASA’s NorthropGrumman CRS 25 Rendezvous and Capture Countdown with LIVE view from ISS](https://youtu.be/x4hgUL5jzZ8) // [Atlanta police investigate deadly shooting of teen](https://youtu.be/ikozSpdIUtM?t=301) // [Afternoon news on 11Alive](https://youtu.be/0Jbau0QUXJQ) // [Wife Killed Husband 12 Hours After He Left Prison Because Her Baby Was His Father's True Crime](https://youtu.be/IirTND8zl6U?t=18) // [Black Gangster Funerals That Shocked the Entire Nation](https://youtu.be/mba0fRsKISo?t=15) // [@blackgirlscode NBA YoungBoy Arrested In FBI Investigation - Full Bodycam Footage](https://youtu.be/bFOEJZ9FzfI?t=17) // [Killer Soldier Tells The Victim's Father Exactly How His Wife Planned The MURDER](https://youtu.be/Hf4_raOjqHQ?t=15) // [How Yella Beezy Got Life for MO3's Murder](https://youtu.be/wj2zn_t8UME?t=14) // [Entitled Rapper Thinks She's Above The Law](https://youtu.be/BQ8hkwY8y4E?t=17) // [The Breakfast Club BEST OF(Mara Brock Akil, & Kenya Barris Interview)](https://youtu.be/UHmCv99dSoQ?t=12) // [Boosie Badazz & Webbie on Their Reunion, Rod Wave, Lil Durk, New Album + More @blackgirlscode @hulu](https://youtu.be/zon1UiaPvgM?t=1)
 
 
-
+[youtube.com/channel/UCtRtjJIorY4RsOwdSk5fccA](https://www.youtube.com/channel/UCtRtjJIorY4RsOwdSk5fccA)
+![https://yt3.googleusercontent.com/pdBaIxpU9w3yBFKBjyz2lv9IAjO3yvMa9ICFXfjn-4Q9yoAx27jsJmeq_B4DGt571GhMjRmT2Q=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj](https://yt3.googleusercontent.com/pdBaIxpU9w3yBFKBjyz2lv9IAjO3yvMa9ICFXfjn-4Q9yoAx27jsJmeq_B4DGt571GhMjRmT2Q=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj) 
 
 hi @ajcnews plz fwd to [Charlamane - youtube.com/@BreakfastClubPower1051FM](https://www.youtube.com/@BreakfastClubPower1051FM)
 ![https://yt3.googleusercontent.com/u4YTGe9QMUnXLED7h3JKLipH4OXnV18gMDvT3_UsT4CzJe7B7NlidVc19TqBJOdV9xwbSKftvA=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj](https://yt3.googleusercontent.com/u4YTGe9QMUnXLED7h3JKLipH4OXnV18gMDvT3_UsT4CzJe7B7NlidVc19TqBJOdV9xwbSKftvA=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
+
  ---
 
 
