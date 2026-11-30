@@ -10,6 +10,16 @@ permalink: losangeles
 ---
 
 
+<img alt="image" src="https://github.com/user-attachments/assets/63b18b23-fbba-4c99-8133-2f3ed5aabc23" />
+
+
+ # The Town of the Queen of Angels
+On September 4, 1781, the eleven men, eleven women, and twenty-two children recruited by Alta California Governor Felipe de Neve founded El Pueblo de la Reyna de Los Angeles (The Town of the Queen of the Angels). They had gathered in August at the Mission San Gabriel in New Spain (present-day Mexico) and traveled together to arrive at the site of the new pueblo alongside the Los Angeles River. [READ MORE](https://www.loc.gov/item/today-in-history/september-04/) /// 
+[MAPS OF LOS ANGELES @CityOfLosAngeles @NASA-JPL @Blackgirlscode for LA-Birthday - lapl.org](https://www.lapl.org/research-guides/maps/maps-los-angeles) ~  [Fugees - Vocab @la-county-isd @nasa-giss](https://youtu.be/m4t5R3fTbD0) // [Summertime In The LBC · Dove Shack](https://youtu.be/DlLvRY8QoY4)
+
+
+
+![https://tile.loc.gov/storage-services/service/pnp/pan/6a02000/6a02300/6a02397v.jpg](https://tile.loc.gov/storage-services/service/pnp/pan/6a02000/6a02300/6a02397v.jpg) // [@libraryofcongress](https://youtu.be/YD_fcIwgbO4)
 
 @cityoflosangeles 
 
@@ -22,6 +32,18 @@ I love this city. I believe in its people. The work ahead will be hard, and chan
 Thank you, LA. Let’s get to work.</p>&mdash; Nithya Raman (@nithyavraman) @cityoflosangeles  <a href="https://x.com/nithyavraman/status/2118438804063445171?ref_src=twsrc%5Etfw">November 5, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
+
+<div class="tupperware">
+    
+{% for image in site.static_files %}
+    {% if image.path contains 'assets/images/gallery-mayor-raman-latimes' | sort: 'date' | reverse %} 
+        <a href="{{ site.baseurl }}{{ image.path }}" target="_blank">
+            <img src="{{ site.baseurl }}{{ image.path }}" alt="" class="img-thumbnail" />
+        </a>
+    {% endif %}
+{% endfor %}
+
+</div>
 
 ![https://www.google.com/logos/doodles/2026/veterans-day-2026-6753651837111176-2xa.gif](https://www.google.com/logos/doodles/2026/veterans-day-2026-6753651837111176-2xa.gif) 
 
@@ -43,6 +65,80 @@ Thank you, LA. Let’s get to work.</p>&mdash; Nithya Raman (@nithyavraman) @cit
  -   [![Twitter Follow](https://img.shields.io/badge/Social-@NASAJPL__-blue?style=social&logo=X)](https://twitter.com/@NASAJPL)
 
 
+
+## Santa Monica 
+@nasa @nasa-jpl @blackgirlscode @nasa-pds
+On my way to church at [St. Augustine by-the-Sea](http://www.saint-augustine.org/), [La First UMC](https://www.lafirstumc.org/) was closed for [SabbathSunday](https://www.catholic.com/tract/sabbath-or-sunday) I saw some lumps on the trees i remember in savannah and think that they are Chemical Weapons used to bring root rot like many of the trees in atlanta. I read further about a fungus that looks the same. If it is natural pheonomena, the big blue flux in
+
+
+[GHRSST Level 4 MUR Global Foundation Sea Surface Temperature Analysis (v4.1)](https://podaac.jpl.nasa.gov/dataset/MUR-JPL-L4-GLOB-v4.1)
+[Heterobasidion annosum](https://www.first-nature.com/fungi/heterobasidion-annosum.php)
+<img width="509" height="117" alt="image" src="https://github.com/user-attachments/assets/ad3f9f56-eb90-4061-9cd5-6916deaaa008" />
+
+
+
+`www.saint-augustine.org doesn’t support a secure connection with HTTPS`
+<div class="tupperware">
+<video controls width="350">
+  <source src="https://ia800902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250831_083436.mp4" type="video/mp4" />
+
+  <source src="https://ia600902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250831_083436.mp4" type="video/mp4" />
+
+  Download the
+
+  <a src="https://ia600902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250831_083436.mp4">MP4</a>
+  video.
+</video>
+
+<video controls width="350">
+  <source src="https://ia600902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250831_083602.mp4" type="video/mp4" />
+
+  <source src="https://ia800902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250831_083602.mp4" type="video/mp4" />
+
+  Download the
+
+  <a src="https://ia600902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250831_083602.mp4">MP4</a>
+  video.
+</video>
+
+</div>
+
+pasadena
+
+<video controls width="450">
+  <source src="https://ia600902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250901_153309.mp4" type="video/mp4" />
+
+  <source src="https://ia800902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250901_153309.mp4" type="video/mp4" />
+
+  Download the
+
+  <a src="https://ia600902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250901_153309.mp4">MP4</a>
+  video.
+</video>
+
+
+<img  alt="image" src="https://github.com/user-attachments/assets/c43a0b3a-6cd5-4006-9df7-2db7652387d2" />
+
+
+[Planetary Mission Support List - nssdc.gsfc.nasa.gov/planetary/projects.html](https://nssdc.gsfc.nasa.gov/planetary/projects.html)
+
+
+["Why go to the moon?" - John F. Kennedy at Rice University @datamllab](https://www.youtube.com/watch?v=QXqlziZV63k)
+[@nasa @nasa-jpl](https://files.constantcontact.com/008cb7e9701/60a77fdd-779f-410a-a063-b40b14a66bdf.pdf?rdr=true)
+Sudden Cooling ? [gif](https://ia800906.us.archive.org/35/items/nasa-worldview-2025-aug-13-to-2025-aug-25/nasa-worldview-2025%20AUG%2013-to-2025%20AUG%2025.gif)
+[GHRSST Level 4 MUR Global Foundation Sea Surface Temperature Analysis (v4.1)](https://podaac.jpl.nasa.gov/dataset/MUR-JPL-L4-GLOB-v4.1)
+
+<video controls >
+  <source src="https://ia800906.us.archive.org/35/items/nasa-worldview-2025-aug-13-to-2025-aug-25/nasa-worldview-2025AUG13-to-2025AUG25-ezgif.com-gif-to-mp4-converter.mp4" type="video/mp4" />
+
+  <source src="https://ia600906.us.archive.org/35/items/nasa-worldview-2025-aug-13-to-2025-aug-25/nasa-worldview-2025AUG13-to-2025AUG25-ezgif.com-gif-to-mp4-converter.mp4" type="video/mp4" />
+
+  Download the
+
+  <a src="https://ia800906.us.archive.org/35/items/nasa-worldview-2025-aug-13-to-2025-aug-25/nasa-worldview-2025AUG13-to-2025AUG25-ezgif.com-gif-to-mp4-converter.mp4">MP4</a>
+  video.
+</video>
+
 <img alt="ECOv002_L2T_LSTE_47311_011_11SLT_20261108T105826_0713_01" src="https://github.com/user-attachments/assets/c5edd537-77b5-445f-86bf-9a45dbc41824" />
 
 
@@ -51,17 +147,10 @@ Thank you, LA. Let’s get to work.</p>&mdash; Nithya Raman (@nithyavraman) @cit
 
 <img  alt="EMIT_L1B_RAD_001_20260525T210941_2614514_002" src="https://github.com/user-attachments/assets/677504f7-5396-40cd-ba15-d35d7d4db3d9" />
 
-<div class="tupperware">
-    
-{% for image in site.static_files %}
-    {% if image.path contains 'assets/images/gallery-mayor-raman-latimes' | sort: 'date' | reverse %} 
-        <a href="{{ site.baseurl }}{{ image.path }}" target="_blank">
-            <img src="{{ site.baseurl }}{{ image.path }}" alt="" class="img-thumbnail" />
-        </a>
-    {% endif %}
-{% endfor %}
 
-</div>
+
+<img   alt="aed37f20-2577-43db-a42f-162434cde02a @libraryofcongress @nasa-jpl @eodis-nasa @emit-sds @nasa-pds @nasa-giss _" src="https://github.com/user-attachments/assets/12386d61-2bd7-4f3a-ad3e-83d498cab5b1" />
+<img alt="image @libraryofcongress @nasa-jpl @eodis-nasa @emit-sds @nasa-pds @nasa-giss " src="https://github.com/user-attachments/assets/6f2d5977-bc94-4742-a92f-d874185cea9f" />
 
 <a href="{{ site.url }}{{ site.baseurl }}"  itemtype="https://schema.org/EducationalOrganization" itemprop="name">
   
