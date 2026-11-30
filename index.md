@@ -32,10 +32,18 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+## @cityoflosangeles
+@emit-sds [EMIT_L1B_RAD_001_20260404T172021_2609411_003](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4123957929-LPCLOUD&q=emit&sb[0]=-118.20634%2C34.07159%2C-117.05934%2C34.07356&lat=33.4542656&long=-118.19199862224053&zoom=9.419595837593494)
+<img alt="EMIT_L1B_RAD_001_20260404T172021_2609411_003" src="https://github.com/user-attachments/assets/52cb210b-9955-4f5c-a0df-b6d5e6aa7594" />
 
 
 ## more louisiana from @emit-sds
 . . . @foratlanta @nasa-jpl latrice contacted me recently, I think she may be  a cop @disney @hulu @blackgirlscode  . . . @CityOfLosAngeles the los Angeles River has a lot of volumes in it and my @tmobile phone is not charging again... @motorola now its charging!!!! I'm exhausted @nasa-pds @doug-newmna-nasa! Its like someone broke it because I play videogames on it... I'm going to try to get another charger as I eat later [LA River Rescue Caught on Camera! - Studio City](https://youtu.be/M9zBzve8iu4?t=19) . . . @la-county-isd hi I'm trying to find a river cam @usgs I see them but ewe need to remount after the arroyo second merges into the main channel that [Sepulveda](https://waterdata.usgs.gov/monitoring-location/USGS-11092450/all-graphs) pumps into [@CityOfLosAngeles Holly J Mitchell @LACMTA](https://boardagendas.metro.net/person/holly-j-mitchell-a264a17a6349/)
+
+
+
+@cbs-news-data I'm from Savannah, and I was tasked at understanding this @cityoflosangeles @deptofwar @nasa-jpl [hydrology](https://www.usgs.gov/water-science-school/science/what-hydrology)
+<img alt="image" src="https://github.com/user-attachments/assets/01edf3fb-044c-476e-8f3a-3283b2050eea" />
 
 [<video controls  width="500" height="300" loading="lazy" poster="https://usgs-nims-images.s3.amazonaws.com/720/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah___2026-11-17T06-45-03Z.jpg"  src="https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4" />](https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4)
 
