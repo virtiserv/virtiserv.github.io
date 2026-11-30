@@ -29,16 +29,58 @@ mathjax: true
 
  \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29) // [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62) // [Ashanti - Baby](https://youtu.be/QThbui6twrI?list=RDHybj2Gfk6G8&t=119) // [Ja Rule - Put It On Me (Official Music Video) ft. Vita, Lil' Mo](https://youtu.be/V1D5lTxRwtQ?list=RDHybj2Gfk6G8&t=29) // [Fantasia - When I See U](https://youtu.be/R8iqEfje7Aw?list=RDHybj2Gfk6G8&t=30) // [Monica ° So _Gone_](https://youtu.be/k_BzIsVNDPo?si=m82Hy77l2hV-3MtO) // [Willing & Waiting · Mary J. Blige](https://youtu.be/-HaHf8iMmX4?t=19) // [Kool DJ Red Alert 98.7 Kiss FM 1991](https://youtu.be/C0SzL-W4n-Y?list=RDC0SzL-W4n-Y&t=4246)
 
-[1980 UNCUT: Working "THE BLOCK" & The RAW Economics of Baltimore SEX Work! ](https://youtu.be/44GsZHAiQsE?t=32) // [Sunday Worship - The First Sunday of Advent @foratlanta @newshour](https://youtu.be/kKtP66wqvCM?t=17) // [@NASA’s NorthropGrumman CRS 25 Rendezvous and Capture Countdown with LIVE view from ISS](https://youtu.be/x4hgUL5jzZ8)
+
+<iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
+
+## @cityoflosangeles
+
+<img  alt="image" src="https://github.com/user-attachments/assets/d507f2e6-eb26-4572-a3e2-a614cbcdf38c" />
+
+@emit-sds [EMIT_L1B_RAD_001_20260404T172021_2609411_003](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4123957929-LPCLOUD&q=emit&sb[0]=-118.20634%2C34.07159%2C-117.05934%2C34.07356&lat=33.4542656&long=-118.19199862224053&zoom=9.419595837593494)
+<img alt="EMIT_L1B_RAD_001_20260404T172021_2609411_003" src="https://github.com/user-attachments/assets/52cb210b-9955-4f5c-a0df-b6d5e6aa7594" />
+
+
+
+## more louisiana from @emit-sds
+. . . @foratlanta @nasa-jpl latrice contacted me recently, I think she may be  a cop @disney @hulu @blackgirlscode  . . . @CityOfLosAngeles the los Angeles River has a lot of volumes in it and my @tmobile phone is not charging again... @motorola now its charging!!!! I'm exhausted @nasa-pds @doug-newmna-nasa! Its like someone broke it because I play videogames on it... I'm going to try to get another charger as I eat later [LA River Rescue Caught on Camera! - Studio City](https://youtu.be/M9zBzve8iu4?t=19) . . . @la-county-isd hi I'm trying to find a river cam @usgs I see them but ewe need to remount after the arroyo second merges into the main channel that [Sepulveda](https://waterdata.usgs.gov/monitoring-location/USGS-11092450/all-graphs) pumps into [@CityOfLosAngeles Holly J Mitchell @LACMTA](https://boardagendas.metro.net/person/holly-j-mitchell-a264a17a6349/)
+
+
+
+@cbs-news-data I'm from Savannah, and I was tasked at understanding this @cityoflosangeles @deptofwar @nasa-jpl [hydrology](https://www.usgs.gov/water-science-school/science/what-hydrology)
+<img alt="image" src="https://github.com/user-attachments/assets/01edf3fb-044c-476e-8f3a-3283b2050eea" />
+
+[<video controls  width="500" height="300" loading="lazy" poster="https://usgs-nims-images.s3.amazonaws.com/720/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah___2026-11-17T06-45-03Z.jpg"  src="https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4" />](https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4)
+
+@nasa-jpl 
+
+
+
+HIVIS @usgs
+Hydrologic Imagery Visualization and Information System
+[HIVIS @usgs apps.usgs.gov/hivis?lat=37.1778&lng=-115.0049&zoom=6](https://apps.usgs.gov/hivis?lat=37.1778&lng=-115.0049&zoom=6)
+
+<img   alt="image" src="https://github.com/user-attachments/assets/a7a29bd8-721b-4d00-a502-84d7ec146644" />
+
+## news
+[1980 UNCUT: Working "THE BLOCK" & The RAW Economics of Baltimore SEX Work! ](https://youtu.be/44GsZHAiQsE?t=32) // [Sunday Worship - The First Sunday of Advent @foratlanta @newshour](https://youtu.be/kKtP66wqvCM?t=17) // [@NASA’s NorthropGrumman CRS 25 Rendezvous and Capture Countdown with LIVE view from ISS](https://youtu.be/x4hgUL5jzZ8) // [Atlanta police investigate deadly shooting of teen](https://youtu.be/ikozSpdIUtM?t=301) // [Afternoon news on 11Alive](https://youtu.be/0Jbau0QUXJQ) // [Wife Killed Husband 12 Hours After He Left Prison Because Her Baby Was His Father's True Crime](https://youtu.be/IirTND8zl6U?t=18) // [Black Gangster Funerals That Shocked the Entire Nation](https://youtu.be/mba0fRsKISo?t=15) // [@blackgirlscode NBA YoungBoy Arrested In FBI Investigation - Full Bodycam Footage](https://youtu.be/bFOEJZ9FzfI?t=17) // [Killer Soldier Tells The Victim's Father Exactly How His Wife Planned The MURDER](https://youtu.be/Hf4_raOjqHQ?t=15) // [How Yella Beezy Got Life for MO3's Murder](https://youtu.be/wj2zn_t8UME?t=14) // [Entitled Rapper Thinks She's Above The Law](https://youtu.be/BQ8hkwY8y4E?t=17) // [The Breakfast Club BEST OF(Mara Brock Akil, & Kenya Barris Interview)](https://youtu.be/UHmCv99dSoQ?t=12) // [Boosie Badazz & Webbie on Their Reunion, Rod Wave, Lil Durk, New Album + More @blackgirlscode @hulu](https://youtu.be/zon1UiaPvgM?t=1) // [Lil Baby ARRESTED on Gun Charge | Disses Future & Has INSANE MELTDOWN (Bodycam)](https://youtu.be/rvZQrdZ43OE?si=ZoHIA_oZd--D82aX) // [Anthony Davis & Floyd Mayweather Prank Ty Lue @bbc](https://youtu.be/LAe2-I3SfFI?t=21)
+
+
+[youtube.com/channel/UCK8XTAkxmWuq_X4yZgacBjg](https://www.youtube.com/channel/UCK8XTAkxmWuq_X4yZgacBjg)
+![https://yt3.googleusercontent.com/VbDz0Q6rRb6x8aqLKuRywXQKxFEuIGMfCqQ5h7lU0tRUUDHI2GGF4opKU1D_xb4ajdY5Jcd-=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj](https://yt3.googleusercontent.com/VbDz0Q6rRb6x8aqLKuRywXQKxFEuIGMfCqQ5h7lU0tRUUDHI2GGF4opKU1D_xb4ajdY5Jcd-=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
+
+[youtube.com/channel/UCtRtjJIorY4RsOwdSk5fccA](https://www.youtube.com/channel/UCtRtjJIorY4RsOwdSk5fccA)
+![https://yt3.googleusercontent.com/pdBaIxpU9w3yBFKBjyz2lv9IAjO3yvMa9ICFXfjn-4Q9yoAx27jsJmeq_B4DGt571GhMjRmT2Q=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj](https://yt3.googleusercontent.com/pdBaIxpU9w3yBFKBjyz2lv9IAjO3yvMa9ICFXfjn-4Q9yoAx27jsJmeq_B4DGt571GhMjRmT2Q=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj) 
+
+hi @ajcnews plz fwd to [Charlamane - youtube.com/@BreakfastClubPower1051FM](https://www.youtube.com/@BreakfastClubPower1051FM)
+![https://yt3.googleusercontent.com/u4YTGe9QMUnXLED7h3JKLipH4OXnV18gMDvT3_UsT4CzJe7B7NlidVc19TqBJOdV9xwbSKftvA=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj](https://yt3.googleusercontent.com/u4YTGe9QMUnXLED7h3JKLipH4OXnV18gMDvT3_UsT4CzJe7B7NlidVc19TqBJOdV9xwbSKftvA=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
 
  ---
 
 
-<iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 <iframe src="https://archive.org/embed/screen-20261129-212313" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 
-[<video controls  width="500" height="300" loading="lazy" poster="https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031231/grace_ca_water_black_v3_20230316_1200_print.jpg"  src="https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031231/grace_ca_water_2002-2023_seasonal_1080p.mp4" />](https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031231/grace_ca_water_2002-2023_seasonal_1080p.mp4)
+
 [<video controls  width="500" height="300" loading="lazy" poster="https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031231/grace_ca_water_black_v3_20230316_1200_print.jpg"  src="https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031231/grace_ca_water_2002-2023_seasonal_1080p.mp4" />](https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031231/grace_ca_water_2002-2023_seasonal_1080p.mp4)
 
 https://archive.org/download/saa2-master/scr
