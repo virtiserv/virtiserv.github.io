@@ -26,9 +26,10 @@ mathjax: true
 
 
 
-[Willing & Waiting · Mary J. Blige](https://youtu.be/-HaHf8iMmX4?t=19) // [Kool DJ Red Alert 98.7 Kiss FM 1991](https://youtu.be/C0SzL-W4n-Y?list=RDC0SzL-W4n-Y&t=4246)
 
-[Sunday Worship - The First Sunday of Advent @foratlanta @newshour](https://youtu.be/kKtP66wqvCM?t=17) // [@NASA’s NorthropGrumman CRS 25 Rendezvous and Capture Countdown with LIVE view from ISS](https://youtu.be/x4hgUL5jzZ8)
+ \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29) // [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62) // [Ashanti - Baby](https://youtu.be/QThbui6twrI?list=RDHybj2Gfk6G8&t=119) // [Ja Rule - Put It On Me (Official Music Video) ft. Vita, Lil' Mo](https://youtu.be/V1D5lTxRwtQ?list=RDHybj2Gfk6G8&t=29) // [Fantasia - When I See U](https://youtu.be/R8iqEfje7Aw?list=RDHybj2Gfk6G8&t=30) // [Monica ° So _Gone_](https://youtu.be/k_BzIsVNDPo?si=m82Hy77l2hV-3MtO) // [Willing & Waiting · Mary J. Blige](https://youtu.be/-HaHf8iMmX4?t=19) // [Kool DJ Red Alert 98.7 Kiss FM 1991](https://youtu.be/C0SzL-W4n-Y?list=RDC0SzL-W4n-Y&t=4246)
+
+[1980 UNCUT: Working "THE BLOCK" & The RAW Economics of Baltimore SEX Work! ](https://youtu.be/44GsZHAiQsE?t=32) // [Sunday Worship - The First Sunday of Advent @foratlanta @newshour](https://youtu.be/kKtP66wqvCM?t=17) // [@NASA’s NorthropGrumman CRS 25 Rendezvous and Capture Countdown with LIVE view from ISS](https://youtu.be/x4hgUL5jzZ8)
 
  ---
 
@@ -37,7 +38,7 @@ mathjax: true
 
 ### NASA’s Northrop Grumman 
 Commercial Resupply Services 25 Rendezvous and Capture
-**November 30, 2026 10:10 PM** [`WATCH` - plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-rendezvous-and-capture/](https://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-rendezvous-and-capture/)
+**November 30, 2026 10:10 PM** [`WATCH` - plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-rendezvous-and-capture/](https://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-rendezvous-and-capture/) [@deptofwar @nasa-jpl youtube.com/@HezakyaNewz](https://www.youtube.com/@HezakyaNewz)
 <img  alt="image" src="https://github.com/user-attachments/assets/6b57dc8d-5925-4310-b068-008f317637fa" />
 
 ## Cygnus XL Deploys solar Arrays and Orbits Earth Toward Station
@@ -64,7 +65,8 @@ riverdata post rain ... links are dated
 ### 1986 UNCUT: "The VANISHING Black Family" & The Media's ATTACK on WELFARE...[`WATCH`°https://youtube.com/watch?v=_vrw416MnJ8&si=NlQym0tBQM4e8atQ](https://youtube.com/watch?v=_vrw416MnJ8&si=NlQym0tBQM4e8atQ) 
 @BLACKGIRLSCODE @AJCNEWS @NASA-JPL @HULU @NETFLIX
 
- \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29) // [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62) // [Ashanti - Baby](https://youtu.be/QThbui6twrI?list=RDHybj2Gfk6G8&t=119) // [Ja Rule - Put It On Me (Official Music Video) ft. Vita, Lil' Mo](https://youtu.be/V1D5lTxRwtQ?list=RDHybj2Gfk6G8&t=29) // [Fantasia - When I See U](https://youtu.be/R8iqEfje7Aw?list=RDHybj2Gfk6G8&t=30) // [Monica ° So _Gone_](https://youtu.be/k_BzIsVNDPo?si=m82Hy77l2hV-3MtO)
+![https://yt3.googleusercontent.com/8XubGdacuT65IM7mKdZVOEzhKB2CHiurvABFeq8CnvokDQLtZhvqbCrGu1tPqVwJk3hOQ0PCPQ=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj](https://yt3.googleusercontent.com/8XubGdacuT65IM7mKdZVOEzhKB2CHiurvABFeq8CnvokDQLtZhvqbCrGu1tPqVwJk3hOQ0PCPQ=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj) 
+
 
 ### 500 Internal Server Error +
 @aws @asulibraries @asu @la-county-isd @cityoflosangeles
