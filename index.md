@@ -33,8 +33,24 @@ mathjax: true
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 
+
+## more louisiana from @emit-sds
+. . . @foratlanta @nasa-jpl latrice contacted me recently, I think she may be  a cop @disney @hulu @blackgirlscode  . . . @CityOfLosAngeles the los Angeles River has a lot of volumes in it and my @tmobile phone is not charging again... @motorola now its charging!!!! I'm exhausted @nasa-pds @doug-newmna-nasa! Its like someone broke it because I play videogames on it... I'm going to try to get another charger as I eat later [LA River Rescue Caught on Camera! - Studio City](https://youtu.be/M9zBzve8iu4?t=19) . . . @la-county-isd hi I'm trying to find a river cam @usgs I see them but ewe need to remount after the arroyo second merges into the main channel that [Sepulveda](https://waterdata.usgs.gov/monitoring-location/USGS-11092450/all-graphs) pumps into [@CityOfLosAngeles Holly J Mitchell @LACMTA](https://boardagendas.metro.net/person/holly-j-mitchell-a264a17a6349/)
+
+[<video controls  width="500" height="300" loading="lazy" poster="https://usgs-nims-images.s3.amazonaws.com/720/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah___2026-11-17T06-45-03Z.jpg"  src="https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4" />](https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4)
+
+@nasa-jpl 
+
+
+
+HIVIS @usgs
+Hydrologic Imagery Visualization and Information System
+[HIVIS @usgs apps.usgs.gov/hivis?lat=37.1778&lng=-115.0049&zoom=6](https://apps.usgs.gov/hivis?lat=37.1778&lng=-115.0049&zoom=6)
+
+<img   alt="image" src="https://github.com/user-attachments/assets/a7a29bd8-721b-4d00-a502-84d7ec146644" />
+
 ## news
-[1980 UNCUT: Working "THE BLOCK" & The RAW Economics of Baltimore SEX Work! ](https://youtu.be/44GsZHAiQsE?t=32) // [Sunday Worship - The First Sunday of Advent @foratlanta @newshour](https://youtu.be/kKtP66wqvCM?t=17) // [@NASA’s NorthropGrumman CRS 25 Rendezvous and Capture Countdown with LIVE view from ISS](https://youtu.be/x4hgUL5jzZ8) // [Atlanta police investigate deadly shooting of teen](https://youtu.be/ikozSpdIUtM?t=301) // [Afternoon news on 11Alive](https://youtu.be/0Jbau0QUXJQ) // [Wife Killed Husband 12 Hours After He Left Prison Because Her Baby Was His Father's True Crime](https://youtu.be/IirTND8zl6U?t=18) // [Black Gangster Funerals That Shocked the Entire Nation](https://youtu.be/mba0fRsKISo?t=15) // [@blackgirlscode NBA YoungBoy Arrested In FBI Investigation - Full Bodycam Footage](https://youtu.be/bFOEJZ9FzfI?t=17) // [Killer Soldier Tells The Victim's Father Exactly How His Wife Planned The MURDER](https://youtu.be/Hf4_raOjqHQ?t=15) // [How Yella Beezy Got Life for MO3's Murder](https://youtu.be/wj2zn_t8UME?t=14) // [Entitled Rapper Thinks She's Above The Law](https://youtu.be/BQ8hkwY8y4E?t=17) // [The Breakfast Club BEST OF(Mara Brock Akil, & Kenya Barris Interview)](https://youtu.be/UHmCv99dSoQ?t=12) // [Boosie Badazz & Webbie on Their Reunion, Rod Wave, Lil Durk, New Album + More @blackgirlscode @hulu](https://youtu.be/zon1UiaPvgM?t=1)
+[1980 UNCUT: Working "THE BLOCK" & The RAW Economics of Baltimore SEX Work! ](https://youtu.be/44GsZHAiQsE?t=32) // [Sunday Worship - The First Sunday of Advent @foratlanta @newshour](https://youtu.be/kKtP66wqvCM?t=17) // [@NASA’s NorthropGrumman CRS 25 Rendezvous and Capture Countdown with LIVE view from ISS](https://youtu.be/x4hgUL5jzZ8) // [Atlanta police investigate deadly shooting of teen](https://youtu.be/ikozSpdIUtM?t=301) // [Afternoon news on 11Alive](https://youtu.be/0Jbau0QUXJQ) // [Wife Killed Husband 12 Hours After He Left Prison Because Her Baby Was His Father's True Crime](https://youtu.be/IirTND8zl6U?t=18) // [Black Gangster Funerals That Shocked the Entire Nation](https://youtu.be/mba0fRsKISo?t=15) // [@blackgirlscode NBA YoungBoy Arrested In FBI Investigation - Full Bodycam Footage](https://youtu.be/bFOEJZ9FzfI?t=17) // [Killer Soldier Tells The Victim's Father Exactly How His Wife Planned The MURDER](https://youtu.be/Hf4_raOjqHQ?t=15) // [How Yella Beezy Got Life for MO3's Murder](https://youtu.be/wj2zn_t8UME?t=14) // [Entitled Rapper Thinks She's Above The Law](https://youtu.be/BQ8hkwY8y4E?t=17) // [The Breakfast Club BEST OF(Mara Brock Akil, & Kenya Barris Interview)](https://youtu.be/UHmCv99dSoQ?t=12) // [Boosie Badazz & Webbie on Their Reunion, Rod Wave, Lil Durk, New Album + More @blackgirlscode @hulu](https://youtu.be/zon1UiaPvgM?t=1) // [Lil Baby ARRESTED on Gun Charge | Disses Future & Has INSANE MELTDOWN (Bodycam)](https://youtu.be/rvZQrdZ43OE?si=ZoHIA_oZd--D82aX) // [Anthony Davis & Floyd Mayweather Prank Ty Lue @bbc](https://youtu.be/LAe2-I3SfFI?t=21)
 
 
 [youtube.com/channel/UCK8XTAkxmWuq_X4yZgacBjg](https://www.youtube.com/channel/UCK8XTAkxmWuq_X4yZgacBjg)
@@ -52,7 +68,7 @@ hi @ajcnews plz fwd to [Charlamane - youtube.com/@BreakfastClubPower1051FM](http
 
 <iframe src="https://archive.org/embed/screen-20261129-212313" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 
-[<video controls  width="500" height="300" loading="lazy" poster="https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031231/grace_ca_water_black_v3_20230316_1200_print.jpg"  src="https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031231/grace_ca_water_2002-2023_seasonal_1080p.mp4" />](https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031231/grace_ca_water_2002-2023_seasonal_1080p.mp4)
+
 [<video controls  width="500" height="300" loading="lazy" poster="https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031231/grace_ca_water_black_v3_20230316_1200_print.jpg"  src="https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031231/grace_ca_water_2002-2023_seasonal_1080p.mp4" />](https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031231/grace_ca_water_2002-2023_seasonal_1080p.mp4)
 
 https://archive.org/download/saa2-master/scr
