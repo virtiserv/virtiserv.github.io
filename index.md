@@ -36,7 +36,9 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+https://archive.org/download/saa2-master/scr
 
+https://archive.org/download/saa2-master/screen-20261129-212313.mp4https://archive.org/download/saa2-master/screen-20261129-212025.mp4
 ## New Orleans / Baton Rouge
 
 [@emit-sds  https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&p](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G3993020320-LPCLOUD&q=emit&sb[0]=-90.37828%2C29.73351%2C-89.60881%2C30.19111&lat=29.82938868672067&long=-90.07546762979976&zoom=9.484199978193184)
