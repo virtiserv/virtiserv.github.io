@@ -33,8 +33,12 @@ mathjax: true
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 ## @cityoflosangeles
+
+<img  alt="image" src="https://github.com/user-attachments/assets/d507f2e6-eb26-4572-a3e2-a614cbcdf38c" />
+
 @emit-sds [EMIT_L1B_RAD_001_20260404T172021_2609411_003](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4123957929-LPCLOUD&q=emit&sb[0]=-118.20634%2C34.07159%2C-117.05934%2C34.07356&lat=33.4542656&long=-118.19199862224053&zoom=9.419595837593494)
 <img alt="EMIT_L1B_RAD_001_20260404T172021_2609411_003" src="https://github.com/user-attachments/assets/52cb210b-9955-4f5c-a0df-b6d5e6aa7594" />
+
 
 
 ## more louisiana from @emit-sds
