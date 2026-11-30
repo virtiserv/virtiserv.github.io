@@ -76,6 +76,7 @@ On my way to church at [St. Augustine by-the-Sea](http://www.saint-augustine.org
 `www.saint-augustine.org doesn’t support a secure connection with HTTPS`
 <div class="tupperware">
 <video controls width="350">
+	
   <source src="https://ia800902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250831_083436.mp4" type="video/mp4" />
 
   <source src="https://ia600902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250831_083436.mp4" type="video/mp4" />
@@ -84,6 +85,7 @@ On my way to church at [St. Augustine by-the-Sea](http://www.saint-augustine.org
 
   <a src="https://ia600902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250831_083436.mp4">MP4</a>
   video.
+  
 </video>
 
 <video controls width="350">
@@ -95,6 +97,7 @@ On my way to church at [St. Augustine by-the-Sea](http://www.saint-augustine.org
 
   <a src="https://ia600902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250831_083602.mp4">MP4</a>
   video.
+  
 </video>
 
 </div>
@@ -110,6 +113,7 @@ pasadena
 
   <a src="https://ia600902.us.archive.org/29/items/20250816_20250816_1754_EcoStress_CRAM/VID_20250901_153309.mp4">MP4</a>
   video.
+  
 </video>
 
 
