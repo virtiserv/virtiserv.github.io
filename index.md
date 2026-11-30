@@ -26,12 +26,31 @@ mathjax: true
 
 
 
-[Willing & Waiting · Mary J. Blige](https://youtu.be/-HaHf8iMmX4?t=19)
+[Willing & Waiting · Mary J. Blige](https://youtu.be/-HaHf8iMmX4?t=19) // [Kool DJ Red Alert 98.7 Kiss FM 1991](https://youtu.be/C0SzL-W4n-Y?list=RDC0SzL-W4n-Y&t=4246)
+
+[Sunday Worship - The First Sunday of Advent @foratlanta @newshour](https://youtu.be/kKtP66wqvCM?t=17) // [@NASA’s NorthropGrumman CRS 25 Rendezvous and Capture Countdown with LIVE view from ISS](https://youtu.be/x4hgUL5jzZ8)
 
  ---
 
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
+
+### NASA’s Northrop Grumman 
+Commercial Resupply Services 25 Rendezvous and Capture
+**November 30, 2026 10:10 PM** [`WATCH` - plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-rendezvous-and-capture/](https://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-rendezvous-and-capture/)
+<img  alt="image" src="https://github.com/user-attachments/assets/6b57dc8d-5925-4310-b068-008f317637fa" />
+
+## Cygnus XL Deploys solar Arrays and Orbits Earth Toward Station
+@nasa-jpl Northrop Grumman’s Cygnus XL spacecraft deployed its two solar arrays after launching at 10:47 a.m. EST on a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida. The mission is known as NASA’s Northrop Grumman Commercial Resupply Services-25 mission, or Northrop Grumman CRS-25. [`REaD` - https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/](https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/)
+![https://www.nasa.gov/wp-content/uploads/2023/03/iss066e154853.jpg](https://www.nasa.gov/wp-content/uploads/2023/03/iss066e154853.jpg)
+
+<img alt="18347" src="https://github.com/user-attachments/assets/99dfa1f4-e823-489b-840f-382b399a22ba" />
+<img  alt="18346" src="https://github.com/user-attachments/assets/780874ff-ee87-41e9-b3fd-d2ffb98badd3" />
+
+<img   alt="18349" src="https://github.com/user-attachments/assets/3370af53-c262-44ff-bfe9-ebcd6cd57ef7" />
+
+<img  alt="tumblr_ace3504202271f906f11d6e15ebc6e58_9e877c08_1280" src="https://github.com/user-attachments/assets/14c98a3c-1e12-4ef3-a04f-3c294ae8aeea" />
+<img  alt="tumblr_faaa69aacf64cfd1841e2520ff6d599e_d3bbe167_1280" src="https://github.com/user-attachments/assets/85397e9b-8b2b-4f33-993c-26e20da08a27" />
 
 ## dna
 [@ajcnews @foratlanta @nasa-jpl @lacounty-isd - My Foot @nasa @whitehouse @deptofwar](https://rashardkelly.tumblr.com/post/834458754694168576/nbcnightlynews-karenbass-normanikordeiofficial?is_related_post=1) /// [@ajcnews @foratlanta @nasa-jpl @lacounty-isd - Bugs @nasa @whitehouse @deptofwar](https://rashardkelly.tumblr.com/post/834094005265498112?is_related_post=1) 
