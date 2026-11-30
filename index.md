@@ -30,6 +30,9 @@ mathjax: true
  \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29) // [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62) // [Ashanti - Baby](https://youtu.be/QThbui6twrI?list=RDHybj2Gfk6G8&t=119) // [Ja Rule - Put It On Me (Official Music Video) ft. Vita, Lil' Mo](https://youtu.be/V1D5lTxRwtQ?list=RDHybj2Gfk6G8&t=29) // [Fantasia - When I See U](https://youtu.be/R8iqEfje7Aw?list=RDHybj2Gfk6G8&t=30) // [Monica ° So _Gone_](https://youtu.be/k_BzIsVNDPo?si=m82Hy77l2hV-3MtO) // [Willing & Waiting · Mary J. Blige](https://youtu.be/-HaHf8iMmX4?t=19) // [Kool DJ Red Alert 98.7 Kiss FM 1991](https://youtu.be/C0SzL-W4n-Y?list=RDC0SzL-W4n-Y&t=4246)
 
 
+<iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
+
+
 ## news
 [1980 UNCUT: Working "THE BLOCK" & The RAW Economics of Baltimore SEX Work! ](https://youtu.be/44GsZHAiQsE?t=32) // [Sunday Worship - The First Sunday of Advent @foratlanta @newshour](https://youtu.be/kKtP66wqvCM?t=17) // [@NASA’s NorthropGrumman CRS 25 Rendezvous and Capture Countdown with LIVE view from ISS](https://youtu.be/x4hgUL5jzZ8) // [Atlanta police investigate deadly shooting of teen](https://youtu.be/ikozSpdIUtM?t=301) // [Afternoon news on 11Alive](https://youtu.be/0Jbau0QUXJQ) // [Wife Killed Husband 12 Hours After He Left Prison Because Her Baby Was His Father's True Crime](https://youtu.be/IirTND8zl6U?t=18) // [Black Gangster Funerals That Shocked the Entire Nation](https://youtu.be/mba0fRsKISo?t=15) // [@blackgirlscode NBA YoungBoy Arrested In FBI Investigation - Full Bodycam Footage](https://youtu.be/bFOEJZ9FzfI?t=17) // [Killer Soldier Tells The Victim's Father Exactly How His Wife Planned The MURDER](https://youtu.be/Hf4_raOjqHQ?t=15) // [How Yella Beezy Got Life for MO3's Murder](https://youtu.be/wj2zn_t8UME?t=14) // [Entitled Rapper Thinks She's Above The Law](https://youtu.be/BQ8hkwY8y4E?t=17) // [The Breakfast Club BEST OF(Mara Brock Akil, & Kenya Barris Interview)](https://youtu.be/UHmCv99dSoQ?t=12) // [Boosie Badazz & Webbie on Their Reunion, Rod Wave, Lil Durk, New Album + More @blackgirlscode @hulu](https://youtu.be/zon1UiaPvgM?t=1)
 
@@ -41,7 +44,6 @@ hi @ajcnews plz fwd to [Charlamane - youtube.com/@BreakfastClubPower1051FM](http
  ---
 
 
-<iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 <iframe src="https://archive.org/embed/screen-20261129-212313" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 
