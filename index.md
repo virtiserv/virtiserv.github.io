@@ -36,6 +36,27 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+
+## New Orleans / Baton Rouge
+
+[@emit-sds  https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&p](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G3993020320-LPCLOUD&q=emit&sb[0]=-90.37828%2C29.73351%2C-89.60881%2C30.19111&lat=29.82938868672067&long=-90.07546762979976&zoom=9.484199978193184)
+<img   alt="image" src="https://github.com/user-attachments/assets/ec6087be-0d97-43fb-8cc0-186c51e0083a" />
+
+@emit-sds I'm getting brutalized like buddy @datadesk @latimes 
+
+## @NASA - @ISRO Radar Mission Peers Through Clouds to See Mississippi River Delta
+[`DOWNLOAD` @nasa-jpl @cityoflosangeles https://www.nasa.gov/wp-content/uploads/2026/01/1-pia26620-nisar-nola.png](https://www.nasa.gov/wp-content/uploads/2026/01/1-pia26620-nisar-nola.png)
+
+![https://www.nasa.gov/wp-content/uploads/2026/01/1-pia26620-nisar-nola.png?resize=2000,1055](https://www.nasa.gov/wp-content/uploads/2026/01/1-pia26620-nisar-nola.png)
+
+<img  alt="EMIT_L1B_RAD_001_20260131T160226_2603110_015" src="https://github.com/user-attachments/assets/716ef972-1528-4c83-921c-4fcf23517c78" />
+
+[@asfadmin @whitehouse https://search.asf.alaska.edu/#/?zoom=9.272&center=-90.134,29.583&polygon=POLYGON((-90.5539%2029.1783,-89.1321%2029.1783,-89.1321%2030.2,-90.5539%2030.2,-90.5539%2029.1783))&resultsLoaded=true&granule=NISAR_L0_PR_RRSD_037_004_A_238S_20261129T111036_20261129T111125_P05036_F_J_001](https://search.asf.alaska.edu/#/?zoom=9.272&center=-90.134,29.583&polygon=POLYGON((-90.5539%2029.1783,-89.1321%2029.1783,-89.1321%2030.2,-90.5539%2030.2,-90.5539%2029.1783))&resultsLoaded=true&granule=NISAR_L0_PR_RRSD_037_004_A_238S_20261129T111036_20261129T111125_P05036_F_J_001)
+
+<img   alt="image" src="https://github.com/user-attachments/assets/298b3136-73a4-4ef7-92c3-5e42dc6a66b5" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/3cfe521b-d7ac-4776-bbab-def516e9521c" />
+
 ### NASA’s Northrop Grumman 
 Commercial Resupply Services 25 Rendezvous and Capture
 **November 30, 2026 10:10 PM** [`WATCH` - plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-rendezvous-and-capture/](https://plus.nasa.gov/scheduled-video/nasas-northrop-grumman-commercial-resupply-services-25-rendezvous-and-capture/) [@deptofwar @nasa-jpl youtube.com/@HezakyaNewz](https://www.youtube.com/@HezakyaNewz)
@@ -105,7 +126,7 @@ availWidth: 1920
 [EMIT_L1B_RAD_001_20260327T202450_2608613_007](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4109506770-LPCLOUD&q=emit&sb[0]=-114.59056%2C36.05941%2C-114.44967%2C36.20849&lat=35.57763295&long=-114.73806122899505&zoom=9.398530179365338)
 <img alt="EMIT_L1B_RAD_001_20260327T202450_2608613_007" src="https://github.com/user-attachments/assets/65dbca62-dea7-4b3e-a928-a8ecbc9c28c7" />
 
-<img width="1242" height="2272" alt="EMIT_L1B_RAD_001_20250411T221923_2510114_016" src="https://github.com/user-attachments/assets/275192ad-c8be-4d10-aa81-b606b9498cc9" />
+<img   alt="EMIT_L1B_RAD_001_20250411T221923_2510114_016" src="https://github.com/user-attachments/assets/275192ad-c8be-4d10-aa81-b606b9498cc9" />
 
 
 ## South BEach Los Angeles ?
