@@ -49,10 +49,13 @@ mathjax: true
 @cbs-news-data I'm from Savannah, and I was tasked at understanding this @cityoflosangeles @deptofwar @nasa-jpl [hydrology](https://www.usgs.gov/water-science-school/science/what-hydrology)
 <img alt="image" src="https://github.com/user-attachments/assets/01edf3fb-044c-476e-8f3a-3283b2050eea" />
 
-[<video controls  width="500" height="300" loading="lazy" poster="https://usgs-nims-images.s3.amazonaws.com/720/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah___2026-11-17T06-45-03Z.jpg"  src="https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4" />](https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4)
+[<video controls  width="500" height="300" loading="lazy" poster="https://usgs-nims-images.s3.amazonaws.com/720/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah___2026-11-17T06-45-03Z.jpg"  src="https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4" type="video/mp4" />](https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4)
 
 @nasa-jpl 
 
+
+
+[<video controls  width="500" height="300" loading="lazy" poster="https://usgs-nims-images.s3.amazonaws.com/720/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah___2026-11-17T06-45-03Z.jpg"  src="https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4" type="video/webm"  />](https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4)
 
 
 HIVIS @usgs
