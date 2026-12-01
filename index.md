@@ -32,6 +32,8 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+![https://services.swpc.noaa.gov/images/seaesrt-charging-hazards.png](https://services.swpc.noaa.gov/images/seaesrt-charging-hazards.png) 
+![https://services.swpc.noaa.gov/images/seaesrt-space-environment.png](https://services.swpc.noaa.gov/images/seaesrt-space-environment.png)
 ![https://services.swpc.noaa.gov/images/ace-mag-swepam-3-day.gif @nasa-jpl plz fwd to iss @thespacedevs hi @blackgirlscode](https://services.swpc.noaa.gov/images/ace-mag-swepam-3-day.gif)
 [Caltech’s 90-year hold on NASA’s Jet Propulsion Laboratory faces challenge @EOSDiS-NASA @WHiTEHOUSE @LA-COUNTY-iSD - `READ`](https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on)
 ![https://ca-times.brightspotcdn.com/dims4/default/bc6a43a/2147483647/strip/true/crop/4088x2726+0+0/resize/1200x800!/format/webp/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F15%2F65%2F59eaa6104aabbfbdec7bea49a1b9%2F1579615-me-jpl-eat-0007.jpg @latimes @cbs-news-data](https://ca-times.brightspotcdn.com/dims4/default/bc6a43a/2147483647/strip/true/crop/4088x2726+0+0/resize/1200x800!/format/webp/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F15%2F65%2F59eaa6104aabbfbdec7bea49a1b9%2F1579615-me-jpl-eat-0007.jpg)
