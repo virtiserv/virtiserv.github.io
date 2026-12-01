@@ -32,6 +32,11 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">I’m SO happy I can finally announce what we’re up to at CBS46/Peachtree TV. Starting Monday, I will be co-anchoring a new newscast on Peachtree TV from 7-9am! It’s a DREAM to anchor in the city I’m from 😊. If you’re in the area (or an online TV watcher) I hope you’ll tune in! 😄 https://t.co/ITcsSX4qXt</p>&mdash; Lana Harris (@LanaJHarris) <a href="https://x.com/LanaJHarris/status/1522559561458143232?ref_src=twsrc%5Etfw">May 6, 2022</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+
 ## @cityoflosangeles
 
 <img  alt="image" src="https://github.com/user-attachments/assets/d507f2e6-eb26-4572-a3e2-a614cbcdf38c" />
