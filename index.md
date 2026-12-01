@@ -34,6 +34,8 @@ mathjax: true
 
 
 ![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02024/ids/edr/browse/ncam/NLG_2024_0846620306_096ECM_N0930000NCAM00518_00_2I3J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02024/ids/edr/browse/ncam/NLG_2024_0846620306_096ECM_N0930000NCAM00518_00_2I3J01_1200.jpg)
+![https://mars.nasa.gov/msl-raw-images/msss/05089/mcam/5089ML1103370131207813E01_DXXX.jpg](https://mars.nasa.gov/msl-raw-images/msss/05089/mcam/5089ML1103370131207813E01_DXXX.jpg)
+
 ![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/PSP_010236_1760_IRB_C_01_ORTHO.ab.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/PSP_010236_1760_IRB_C_01_ORTHO.ab.jpg)
 ![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/DTEEC_009603_1760_010236_1760_A01.ca.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/DTEEC_009603_1760_010236_1760_A01.ca.jpg)
 ![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/DTEEC_009603_1760_010236_1760_A01.ct.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/PSP_009603_1760_RED_C_01_ORTHO.ab.jpg)
