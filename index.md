@@ -32,6 +32,10 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+[mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05090/opgs/edr/ncam/NRB_849342008EDR_S1270162NCAM00567M_.JPG](https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05090/opgs/edr/ncam/NRB_849342008EDR_S1270162NCAM00567M_.JPG)
+
+![https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05090/opgs/edr/ncam/NRB_849342008EDR_S1270162NCAM00567M_.JPG](https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05090/opgs/edr/ncam/NRB_849342008EDR_S1270162NCAM00567M_.JPG)
+
 [@nasa-pds hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_094200_094299/ESP_094299_1385/ESP_094299_1385_RED.abrowse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_094200_094299/ESP_094299_1385/ESP_094299_1385_RED.abrowse.jpg)
 ![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_094200_094299/ESP_094299_1385/ESP_094299_1385_RED.abrowse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_094200_094299/ESP_094299_1385/ESP_094299_1385_RED.abrowse.jpg)
 
