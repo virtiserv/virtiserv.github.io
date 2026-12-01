@@ -33,6 +33,9 @@ mathjax: true
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 
+[Polar Ice Movement @nasa-jpl- nasa-worldview-2026 NOV 20-to-2026 NOV 30.gif _ _@ajcnews @newshour @CiTYOFLOSANGELES_ _ ](https://ia600604.us.archive.org/12/items/nasa-worldview-2026-nov-20-to-2026-nov-30/nasa-worldview-2026%20NOV%2020-to-2026%20NOV%2030.gif)
+[<video controls  width="500" height="300" loading="lazy" poster="https://usgs-nims-images.s3.amazonaws.com/720/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah___2026-11-17T06-45-03Z.jpg"  src="https://ia600604.us.archive.org/12/items/nasa-worldview-2026-nov-20-to-2026-nov-30/Screen%20recording%202026-11-30%203.51.52%20PM.webm" type="video/webm" />](https://ia600604.us.archive.org/12/items/nasa-worldview-2026-nov-20-to-2026-nov-30/Screen%20recording%202026-11-30%203.51.52%20PM.webm)
+
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">I’m SO happy I can finally announce what we’re up to at CBS46/Peachtree TV. Starting Monday, I will be co-anchoring a new newscast on Peachtree TV from 7-9am! It’s a DREAM to anchor in the city I’m from 😊. If you’re in the area (or an online TV watcher) I hope you’ll tune in! 😄 https://t.co/ITcsSX4qXt</p>&mdash; Lana Harris (@LanaJHarris) <a href="https://x.com/LanaJHarris/status/1522559561458143232?ref_src=twsrc%5Etfw">May 6, 2022</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
@@ -54,7 +57,7 @@ mathjax: true
 @cbs-news-data I'm from Savannah, and I was tasked at understanding this @cityoflosangeles @deptofwar @nasa-jpl [hydrology](https://www.usgs.gov/water-science-school/science/what-hydrology)
 <img alt="image" src="https://github.com/user-attachments/assets/01edf3fb-044c-476e-8f3a-3283b2050eea" />
 
-[<video controls  width="500" height="300" loading="lazy" poster="https://usgs-nims-images.s3.amazonaws.com/720/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah___2026-11-17T06-45-03Z.jpg"  src="https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4" type="video/mp4" />](https://usgs-nims-images.s3.amazonaws.com/timelapse/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah_720.mp4)
+
 
 @nasa-jpl 
 
