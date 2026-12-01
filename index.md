@@ -33,7 +33,15 @@ mathjax: true
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 
-[Polar Ice Movement @nasa-jpl- nasa-worldview-2026 NOV 20-to-2026 NOV 30.gif _ _@ajcnews @newshour @CiTYOFLOSANGELES_ _ ](https://ia600604.us.archive.org/12/items/nasa-worldview-2026-nov-20-to-2026-nov-30/nasa-worldview-2026%20NOV%2020-to-2026%20NOV%2030.gif)
+ @Blackgirlscode in this era [Media Types](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types) is the Mozilla definition of [Mime Types](https://docs.oracle.com/cd/E19857-01/817-6248/crmimes.html) because the platform is different mime Types are database descriptors definitively and Media Types healthily describe web browser Media transfer [developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types/Common_types](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types/Common_types) . . . @nasa-pds @howard-uiniversity-web-services that was off the top of my head its the [Current best Practice datatracker.ietf.org/doc/html/rfc6838](https://datatracker.ietf.org/doc/html/rfc6838) ![https://docs.oracle.com/cd/E19857-01/817-6248/SunONE.jpg](https://docs.oracle.com/cd/E19857-01/817-6248/SunONE.jpg) @mozilla @mdn [datatracker.ietf.org/doc/html/rfc6838](https://datatracker.ietf.org/doc/html/rfc6838) // / // [docs.oracle.com/cd/E19857-01/817-6248/crmimes.html](https://docs.oracle.com/cd/E19857-01/817-6248/crmimes.html) // [developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types) /// [https://developer.mozilla.org/en-US/](https://developer.mozilla.org/en-US/)
+ 
+<img   alt="image" src="https://github.com/user-attachments/assets/f3f0e4d7-cd41-4c68-b101-73c4fd33cf53" />
+
+
+
+--- 
+[Polar Ice Movement @nasa-jpl- nasa-worldview-2026 NOV 20-to-2026 NOV 30.gif _ _@ajcnews @newshour @CiTYOFLOSANGELES_ _ ](https://ia600604.us.archive.org/12/items/nasa-worldview-2026-nov-20-to-2026-nov-30/nasa-worldview-2026%20NOV%2020-to-2026%20NOV%2030.gif) ////
+
 [<video controls  width="500" height="300" loading="lazy" poster="https://usgs-nims-images.s3.amazonaws.com/720/GA_Savannah_River_at_USACE_Dock_at_Savannah/GA_Savannah_River_at_USACE_Dock_at_Savannah___2026-11-17T06-45-03Z.jpg"  src="https://ia600604.us.archive.org/12/items/nasa-worldview-2026-nov-20-to-2026-nov-30/Screen%20recording%202026-11-30%203.51.52%20PM.webm" type="video/webm" />](https://ia600604.us.archive.org/12/items/nasa-worldview-2026-nov-20-to-2026-nov-30/Screen%20recording%202026-11-30%203.51.52%20PM.webm)
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">I’m SO happy I can finally announce what we’re up to at CBS46/Peachtree TV. Starting Monday, I will be co-anchoring a new newscast on Peachtree TV from 7-9am! It’s a DREAM to anchor in the city I’m from 😊. If you’re in the area (or an online TV watcher) I hope you’ll tune in! 😄 https://t.co/ITcsSX4qXt</p>&mdash; Lana Harris (@LanaJHarris) <a href="https://x.com/LanaJHarris/status/1522559561458143232?ref_src=twsrc%5Etfw">May 6, 2022</a></blockquote>
