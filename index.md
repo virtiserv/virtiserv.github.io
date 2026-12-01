@@ -32,9 +32,9 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
-
+![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/PSP_010236_1760_IRB_C_01_ORTHO.ab.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/PSP_010236_1760_IRB_C_01_ORTHO.ab.jpg)
 ![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/DTEEC_009603_1760_010236_1760_A01.ca.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/DTEEC_009603_1760_010236_1760_A01.ca.jpg)
-![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/DTEEC_009603_1760_010236_1760_A01.ct.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/DTEEC_009603_1760_010236_1760_A01.ct.jpg)
+![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/DTEEC_009603_1760_010236_1760_A01.ct.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/DTM/PSP/ORB_009600_009699/PSP_009603_1760_PSP_010236_1760/PSP_009603_1760_RED_C_01_ORTHO.ab.jpg)
 
 [mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05089/opgs/edr/ncam/NLB_849266549EDR_F1270162NCAM00354M_.JPG](https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05089/opgs/edr/ncam/NLB_849266549EDR_F1270162NCAM00354M_.JPG)
 ![https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05089/opgs/edr/ncam/NLB_849266549EDR_F1270162NCAM00354M_.JPG](https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05089/opgs/edr/ncam/NLB_849266549EDR_F1270162NCAM00354M_.JPG)
