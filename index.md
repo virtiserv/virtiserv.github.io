@@ -32,6 +32,15 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+[swirl](https://browser.dataspace.copernicus.eu/?zoom=14&lat=33.74122&lng=-118.15281&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1%2FyGFRwcV8YRwk3OfLsiiK5nsl3GAMVxGuKKUdwPZu64KtH1fDailR9DpBk227IsCtg3Q3jmvAwM4P8bvBTjILbgyriKYwdblCxtAdV2p33M69uATQpQfM4&datasetId=S2_L2A_CDAS&fromTime=2026-11-25T00%3A00%3A00.000Z&toTime=2026-11-25T23%3A59%3A59.999Z&layerId=1_TRUE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
+<img alt="2026-11-25-00_00_2026-11-25-23_59_Sentinel-2_L2A_True_color" src="https://github.com/user-attachments/assets/a70642db-0ae3-4b9b-98fb-aeaf2f14822d" />
+
+[LonGBeach](https://browser.dataspace.copernicus.eu/?zoom=13&lat=33.71313&lng=-118.14045&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1%2BT2D%2BgqAT0otzI9ZiHi2I8ByTIzVOL4TJURfLCis1QOZxRzbfAdRDENEDzayjIOS6dyInpjeHx88aZg2ny1Ge5DdpqHolOH1X7wfXE1BhnvDPaMEou3NIu&datasetId=S2_L2A_CDAS&fromTime=2026-11-25T00%3A00%3A00.000Z&toTime=2026-11-25T23%3A59%3A59.999Z&layerId=1_TRUE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
+<img  alt="2026-11-19-00_00_2026-11-19-23_59_Sentinel-2_L2A_True_color" src="https://github.com/user-attachments/assets/0fa07216-4a93-4b8a-bf2f-b996d9e6804c" />
+
+AndreDickens - ATLATNA 12-01 RASHARDKELLYNASAJPL:ViRTiSERV
+<img  alt=" @blackgirlscode @foratlanta @nasa-jpl 2026-11-19-00_00_2026-11-19-23_59_Sentinel-2_L2A_Moisture_index" src="https://github.com/user-attachments/assets/fc9e0a08-f98a-4c29-8ff3-88d89b699374" />
+
 2026-11-25-00_00_2026-11-25-23_59_Sentinel-2_L2A_Highlight_Optimized_Natural_Color_
 <img alt="2026-11-25-00_00_2026-11-25-23_59_Sentinel-2_L2A_Highlight_Optimized_Natural_Color_" src="https://github.com/user-attachments/assets/f70be1ac-9935-4464-affd-ccd5e0ce24c4" />
 
