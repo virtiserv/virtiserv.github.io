@@ -33,7 +33,7 @@ mathjax: true
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 [@esa odl.bzh/X_wymTBv](https://odl.bzh/X_wymTBv) @nbcnews
-
+[https://www.esa.int/missions/blue-dot @hulu @blackgirlscode https://www.esa.int/missions/blue-dot](https://www.esa.int/missions/blue-dot)
 [info@moriassociates.com @eosdis-nasa @doug-newman-nasa](https://moriassociates.com/) // [info@moriassociates.com](mailto:info@moriassociates.com)
 <img   alt="image" src="https://github.com/user-attachments/assets/9172dcb6-12fe-49eb-92f8-5c675eab85cf" />
 ![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/ANAGLYPH/ESP/ORB_094500_094599/ESP_094566_2160_ESP_094144_2160/ESP_094566_2160_ESP_094144_2160_RED.browse.png](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/ANAGLYPH/ESP/ORB_094500_094599/ESP_094566_2160_ESP_094144_2160/ESP_094566_2160_ESP_094144_2160_RED.browse.png)
