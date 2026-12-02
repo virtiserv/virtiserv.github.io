@@ -32,6 +32,9 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+[@LONGBEACHiNNOVATiONTEAM @LA-COUNTY-iSD browser.dataspace.copernicus.eu/?zoom=12&lat=33.72877&lng=-118.10852&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX19DcD1dZ9pbpySvUha4ZRAO%2FgU9488rA5KDnLp%2BFWOwjNAwBRjvC%2B0c%2Bin0PU5kbyBRXalVAR7wzeoPnGeOHi7VBQgyySnEFH77OllkABCihQaxzC9DwIxi&datasetId=S2_L2A_CDAS&fromTime=2026-11-25T00%3A00%3A00.000Z&toTime=2026-11-25T23%3A59%3A59.999Z&layerId=5-MOISTURE-INDEX1&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers](https://browser.dataspace.copernicus.eu/?zoom=12&lat=33.72877&lng=-118.10852&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX19DcD1dZ9pbpySvUha4ZRAO%2FgU9488rA5KDnLp%2BFWOwjNAwBRjvC%2B0c%2Bin0PU5kbyBRXalVAR7wzeoPnGeOHi7VBQgyySnEFH77OllkABCihQaxzC9DwIxi&datasetId=S2_L2A_CDAS&fromTime=2026-11-25T00%3A00%3A00.000Z&toTime=2026-11-25T23%3A59%3A59.999Z&layerId=5-MOISTURE-INDEX1&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
+<img   alt="2026-11-25-00_00_2026-11-25-23_59_Sentinel-2_L2A_Moisture_index (1)" src="https://github.com/user-attachments/assets/0ee6ffb3-ffe7-42f7-b551-630caf8165e5" />
+
 
 ![https://moriassociates.com/_next/static/media/mori-associates-logo.0e76d09e.webp @nasa-pds what's the deal; with Jose, is he connected to playboy @fbicyber @nasa-jpl @CityOFLOSANGELES @La-county-isd was he involved in my destitution ? ](https://moriassociates.com/_next/static/media/mori-associates-logo.0e76d09e.webp)
 <img  alt=" @foratlanta @ajcnews @disney image" src="https://github.com/user-attachments/assets/1f29c717-67ba-4e63-9f67-bb2a4214beee" />
