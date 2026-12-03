@@ -18,7 +18,7 @@ mathjax: true
  
  
 # La River BRown
-[apps.usgs.gov/glbeco/gce.html @cityoflosangeles](https://apps.usgs.gov/glbeco/gce.html)
+[apps.usgs.gov/glbeco/gce.html @cityoflosangeles](https://apps.usgs.gov/glbeco/gce.html) The Global Coastline Explorer (GCE) provides visualization and feature identification of a high-resolution map of Earth’s coastlines attributed with a standardized global inventory of ecological settings. [arcgis.com/home/item.html?id=6b42b0f481fb409987cd511566ab3c42#overview](https://www.arcgis.com/home/item.html?id=6b42b0f481fb409987cd511566ab3c42#overview)
 <img  alt="image" src="https://github.com/user-attachments/assets/f84706f6-2817-479c-b1a8-08d89dba587b" />
 
 [brownwater1](https://rashardkelly.tumblr.com/post/834823723081187328) ...... [@NASA-JPL yo here is tangible work!!! @doug-newman-nasa rashardkelly.tumblr.com/post/833757187211919360/nixcraft-brandybrandybrandy](https://rashardkelly.tumblr.com/post/833757187211919360/nixcraft-brandybrandybrandy)
