@@ -28,8 +28,11 @@ mathjax: true
 
 [@CityOfLosAngeles Dear Mayor Bass](https://mayor.lacity.gov/about-mayor-karen-bass) and [MAyor Raman @isro @nasa-pds](https://ballotpedia.org/Nithya_Raman) all that brown water is captured here, its just a little choppy due to the way the image is acquired [@HULU Teyana tell latrice, there is some legit work here for her](https://press.hulu.com/shows/alls-fair/) @nasa-jpl that's something that can be parted out bc she know the ppl at the county that can tell us what to build to clean it up... [@LA-County-isd @PODAAC, Beach Flood Evidence](https://rashardkelly.tumblr.com/post/834868054848585728/cbssports-brandybrandybrandy)
 
+<div class="Tupperware">
  <img   alt="image" src="https://github.com/user-attachments/assets/419dc1ef-341e-482d-8b7b-f3e56f9a5b06" />
-<img alt="image" src="https://github.com/user-attachments/assets/763a20d4-e6b0-4a81-90f2-0673693bf0c4" />
+<img  alt="image" src="https://github.com/user-attachments/assets/cfd55746-6a14-4db3-9baf-e075392f9e38" />
+
+</div>
 
 <img   alt="tumblr_2cb1690d3b5264891bda3fc315f0b23d_f2978d0c_1280" src="https://github.com/user-attachments/assets/10d1d6cc-dcce-4d65-a042-6be8d7210645" />
 
