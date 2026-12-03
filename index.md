@@ -32,6 +32,11 @@ mathjax: true
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 
+## South Bay ?
+flooding [https://worldview.earthdata.nasa.gov/?v=-118.37836302124131,33.55107583839762,-11rrectedReflectance_TrueColor&lg=true&tr=flood-product&ab=on&s=-118.1813,33.7717&t=2026-11-30-T08%3A00%3A00Z](https://worldview.earthdata.nasa.gov/?v=-118.37836302124131,33.55107583839762,-117.84951930031337,33.81136610729183&as=2022-08-01-T00%3A00%3A00Z&ae=2022-09-16-T00%3A00%3A00Z&l=Reference_Labels_15m,Admin_Boundaries(hidden),DoS_International_Boundaries(hidden),Coastlines_15m,MODIS_Combined_Flood_3-Day(disabled=3-4),MODIS_Combined_Flood_2-Day(disabled=3-4),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor&lg=true&tr=flood-product&ab=on&s=-118.1813,33.7717&t=2026-11-30-T08%3A00%3A00Z)
+<img width="1459" height="727" alt="snapshot-2026-11-30" src="https://github.com/user-attachments/assets/444276bd-159f-4bb3-9c8b-382220db7fcd" />
+
+@la-county-isd
 ## Baltimore 
 [mayor](https://share.google/aimode/qdwUO7iQ375FS2OWF) // @city-of-baltimore
 [Ladsweb.modaps.eosdis.nasa.gov/stream/map#map=12.13/-8507859.17/4757362.21&layers=AQV202610_chla_20261130_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=12.13/-8507859.17/4757362.21&layers=AQV202610_chla_20261130_sentinel:1.00:0.00:30.00:default)
