@@ -31,7 +31,7 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
-## @landsat @cityoflosangeles
+## @landsat @cityoflosangeles 11/23/26
 [@EODiS-NASA ladsweb.modaps.eosdis.nasa.gov/stream/map#map=10.86/-13164226.12/4009142.15&layers=AQV202610_rgb_20261123_sentinel:1.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=10.86/-13164226.12/4009142.15&layers=AQV202610_rgb_20261123_sentinel:1.00:default)
 <img  alt="image" src="https://github.com/user-attachments/assets/a59996f3-0f82-4c6e-bd09-67e2ce42dd6c" />
 
