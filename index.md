@@ -32,7 +32,42 @@ mathjax: true
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 ## aviris 2025🔥🔥🔥
+
+
+
+![https://aviris.jpl.nasa.gov/images/aviris_text2.png](https://aviris.jpl.nasa.gov/images/aviris_text2.png)
+
+
 <iframe src="https://archive.org/embed/n-02-e-016.-srtmgl-1.2" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+
+The Airborne Visible/Infrared Imaging Spectrometer (AVIRIS) is a NASA Jet Propulsion Laboratory (JPL) hyperspectral remote sensing instrument that measures Earth's surface and atmosphere across visible to shortwave infrared wavelengths. It captures calibrated spectral radiance data to identify and monitor materials, gases, and environmental conditions. [1] (https://aviris.jpl.nasa.gov/), [2] (https://www.earthdata.nasa.gov/data/instruments/aviris-c), [3] (https://www.eoportal.org/other-space-activities/aviris)
+
+Key Specifications & Platforms
+
+• Spectral range: Roughly 380–2510 nm across 224 contiguous channels (10 nm intervals on AVIRIS-Classic; ~7.4 nm sampling on newer generations). [1] (https://www.jpl.nasa.gov/missions/airborne-visible-infrared-imaging-spectrometer-aviris/), [2] (https://registry.opendata.aws/nasa-aviris/), [3] (https://www.earthdata.nasa.gov/data/instruments/aviris-c)
+• Spatial resolution: Altitude-dependent, ranging from sub-meter to about 20 meters depending on aircraft and flight height. [1] (https://www.earthdata.nasa.gov/data/instruments/aviris-c)
+• Aircraft platforms: NASA ER-2, WB-57, Twin Otter, Beechcraft King Air B-200, and Scaled Composites Proteus. [1] (https://aviris.jpl.nasa.gov/), [2] (https://www.earthdata.nasa.gov/data/instruments/aviris-c)
+• Coverage: Operates across North America (including Alaska and Hawaii), Europe, South America, Brazil, Argentina, and South Africa. [1] (https://www.earthdata.nasa.gov/data/projects/aviris-facility-instruments), [2] (https://www.jpl.nasa.gov/missions/airborne-visible-infrared-imaging-spectrometer-aviris/)
+
+Instrument Generations
+
+• AVIRIS-Classic (AVIRIS-C): Operational since 1987 as the original workhorse sensor. [1] (https://www.earthdata.nasa.gov/data/projects/aviris-facility-instruments), [2] (https://www.earthdata.nasa.gov/data/instruments/aviris-c)
+• AVIRIS-Next Generation (AVIRIS-NG): Operational since 2012, widely used for terrestrial ecology and greenhouse gas/surface studies. [1] (https://www.youtube.com/watch?v=V2UCvBy-ci8), [2] (https://www.earthdata.nasa.gov/data/projects/aviris-facility-instruments)
+• AVIRIS-3rd Generation (AVIRIS-3): Operational since 2023 with higher signal-to-noise performance and a design closely tied to orbital imaging spectrometers like EMIT. [1] (https://registry.opendata.aws/nasa-aviris/), [2] (https://www.earthdata.nasa.gov/data/projects/aviris-facility-instruments)
+• AVIRIS-4: Built by JPL for the Swiss ARES consortium. [1] (http://ieeexplore.ieee.org/document/11008743/)
+• AVIRIS-5th Generation (AVIRIS-5): Entered service in May 2025 with a two-mirror telescope and Dyson-type spectrometer design. [1] (https://www.earthdata.nasa.gov/data/projects/aviris-facility-instruments)
+
+Common Applications
+
+• Hazards & climate: Wildfires, post-fire recovery, methane and greenhouse gas leaks, and volcanic activity.
+• Ecosystems & water: Plant health, agriculture, soil and geology, snow hydrology, and coastal or inland water quality.
+• Mission support: Calibrating and validating orbital imaging spectrometer missions. [1] (https://aviris.jpl.nasa.gov/), [2] (https://www.earthdata.nasa.gov/data/instruments/aviris-c), [3] (https://www.earthdata.nasa.gov/data/projects/aviris-facility-instruments), [4] (https://www.eoportal.org/other-space-activities/aviris)
+You can explore datasets and technical details via AVIRIS Facility Instruments, AVIRIS, or Airborne Visible/Infrared Imaging Spectrometer (AVIRIS). [1] (https://aviris.jpl.nasa.gov/), [2] (https://www.earthdata.nasa.gov/data/projects/aviris-facility-instruments), [3] (https://www.jpl.nasa.gov/missions/airborne-visible-infrared-imaging-spectrometer-aviris/)
+Would you like to focus on finding public AVIRIS datasets, technical specs for a specific generation (such as AVIRIS-NG, AVIRIS-3, or AVIRIS-5), or how hyperspectral data is used for a specific application like wildfire or methane monitoring?
+Copying...
+
+
+![https://aviris.jpl.nasa.gov/images/aviris_text2.png](https://aviris.jpl.nasa.gov/images/aviris_text2.png)
 
 
 ## south Bay ?
