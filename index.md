@@ -37,6 +37,9 @@ mathjax: true
 
 <img  alt="image @blaCKGiRLScode @latImes @naSA-JPL @datadesk" src="https://github.com/user-attachments/assets/ab771ea4-750e-4a75-b58b-5841d5eaa01d" />
 
+[@nasa-jpl @cityoflosangeles @foratlanta https://data.nasa.gov/dataset/usgs-high-resolution-orthoimagery](https://data.nasa.gov/dataset/usgs-high-resolution-orthoimagery)
+<img  alt="image" src="https://github.com/user-attachments/assets/0ab8c2de-0caf-4bb0-a00a-79205d1d8193" />
+
 [🗺️ @CiTYOFLOSANGELES _NiTHiYA RAMAN KARENBASS_ @LA-COUNTY-iSD @nasa-jpl Post Fire Imagery 2025 @LAcmta holly j mItchell](https://storms.ngs.noaa.gov/storms/2025_eri/index.html#18.41/34.048979/-118.524617)
 [｡𖦹°‧🌪️𖦹꩜ storms.ngs.noaa.gov/storms/2025_eri/index.html#18.41/34.048979/-118.524617🗺️](https://storms.ngs.noaa.gov/storms/2025_eri/index.html#18.41/34.048979/-118.524617)
 <img  alt="image @blaCKGiRLScode @latImes @naSA-JPL @datadesk" src="https://github.com/user-attachments/assets/99192669-ed5f-43b8-83bb-bd0d28fd45cb" />
