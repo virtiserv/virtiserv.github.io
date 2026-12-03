@@ -32,9 +32,14 @@ mathjax: true
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 
+## [🗺️ altadena 🗺️](https://storms.ngs.noaa.gov/storms/2025_eri/index.html#17.47/34.187996/-118.135023)
+@blaCKGiRLScode @latImes @naSA-JPL @datadesk
+
+<img  alt="image @blaCKGiRLScode @latImes @naSA-JPL @datadesk" src="https://github.com/user-attachments/assets/ab771ea4-750e-4a75-b58b-5841d5eaa01d" />
+
 [🗺️ @CiTYOFLOSANGELES _NiTHiYA RAMAN KARENBASS_ @LA-COUNTY-iSD @nasa-jpl Post Fire Imagery 2025 @LAcmta holly j mItchell](https://storms.ngs.noaa.gov/storms/2025_eri/index.html#18.41/34.048979/-118.524617)
 [｡𖦹°‧🌪️𖦹꩜ storms.ngs.noaa.gov/storms/2025_eri/index.html#18.41/34.048979/-118.524617🗺️](https://storms.ngs.noaa.gov/storms/2025_eri/index.html#18.41/34.048979/-118.524617)
-<img  alt="image" src="https://github.com/user-attachments/assets/99192669-ed5f-43b8-83bb-bd0d28fd45cb" />
+<img  alt="image @blaCKGiRLScode @latImes @naSA-JPL @datadesk" src="https://github.com/user-attachments/assets/99192669-ed5f-43b8-83bb-bd0d28fd45cb" />
 
 
 
