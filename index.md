@@ -3,28 +3,22 @@ layout: rt_leap
 mathjax: true
 ---
 
-{% include hgroup.html %}
+{% include hgroup.md %}
 
 
 
-<picture itemprop="productionCompany" itemtype="https://schema.org/Organization">
-  
-  <source src="https://ecostress.jpl.nasa.gov/logo.png" type="image/png" />
-  
-  <source src="https://github.com/user-attachments/assets/ca25b7f2-76f1-42b6-8882-9d0f09fc6363" type="image/png" />
-  
-  <img itemprop="countryOfOrigin" itemtype="https://schema.org/Country" alt=" @deptofwar logo @nasa-jpl https://ecostress.jpl.nasa.gov/logo.png" src="https://github.com/user-attachments/assets/ca25b7f2-76f1-42b6-8882-9d0f09fc6363" />
-  
-</picture>
+
  
  
-[![Gem Version](https://badge.fury.io/rb/jekyll-theme-leap-day.svg)](https://badge.fury.io/rb/jekyll-theme-leap-day) // Jekyll {{ jekyll.version }} // {{ "now" | date: "%Y-%m-%d %H:%M:%S" }} // `jekyll.version`  {{ jekyll.version }} 
-{{ page.date | date: "%m/%d/%Y/%r" }}
- {{ site.time | date: '%B %d, %Y' }}
-{{ site.time }} `Latrice Monique Fitzpatrick`
- {{ site.title | default: site.github.repository_name }}
+
+
+ <img   alt="image" src="https://github.com/user-attachments/assets/419dc1ef-341e-482d-8b7b-f3e56f9a5b06" />
+
 
 ![https://user-images.githubusercontent.com/19292210/60553865-044dd200-9cea-11e9-859c-d6f266e2f01f.png](https://user-images.githubusercontent.com/19292210/60553865-044dd200-9cea-11e9-859c-d6f266e2f01f.png)
+
+
+<iframe title="Power 106" height="200" width="100%" src="https://www.iheart.com/live/power-106-6045/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
 
  \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29) // [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62) // [Ashanti - Baby](https://youtu.be/QThbui6twrI?list=RDHybj2Gfk6G8&t=119) // [Ja Rule - Put It On Me (Official Music Video) ft. Vita, Lil' Mo](https://youtu.be/V1D5lTxRwtQ?list=RDHybj2Gfk6G8&t=29) // [Fantasia - When I See U](https://youtu.be/R8iqEfje7Aw?list=RDHybj2Gfk6G8&t=30) // [Monica ° So _Gone_](https://youtu.be/k_BzIsVNDPo?si=m82Hy77l2hV-3MtO) // [Willing & Waiting · Mary J. Blige](https://youtu.be/-HaHf8iMmX4?t=19) // [Kool DJ Red Alert 98.7 Kiss FM 1991](https://youtu.be/C0SzL-W4n-Y?list=RDC0SzL-W4n-Y&t=4246)
 
