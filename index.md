@@ -24,8 +24,10 @@ mathjax: true
 [worldview.earthdata.nasa.gov_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&s=-74.0038,40.7533&t=2026-12-03-T22%3A59%3A32Z](https://worldview.earthdata.nasa.gov/?v=-118.36027574669492,33.64024696329872,-118.02830965055134,33.80363652624439&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),OPERA_L2_Radiometric_Terrain_Corrected_SAR_Sentinel-1_12Day,OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&s=-74.0038,40.7533&t=2026-12-03-T22%3A59%3A32Z) /////
  <img alt="snapshot-2026-12-03" src="https://github.com/user-attachments/assets/14bf8d27-3029-4611-8e5d-c244eb11a157" />
 
-NASA/JPL/OPERA. (2023). OPERA Radiometric Terrain Corrected SAR Backscatter from Sentinel-1 validated product (Version 1) [Data set]. NASA [Alaska Satellite Facility](https://asf.alaska.edu/) Distributed Active Archive Center. https://doi.org/10.5067/SNWG/OPERA_L2_RTC-S1_V1
+NASA/JPL/OPERA. (2023). OPERA Radiometric Terrain Corrected SAR Backscatter from Sentinel-1 validated product (Version 1) [Data set]. NASA [Alaska Satellite Facility](https://asf.alaska.edu/) Distributed Active Archive Center. [@doi-do https://doi.org/10.5067/SNWG/OPERA_L2_RTC-S1_V1](https://doi.org/10.5067/SNWG/OPERA_L2_RTC-S1_V1)
  Date Accessed: 2026-12-03
+
+ ![https://asf.alaska.edu/wp-content/uploads/2026/10/asf-35y--e1792542717136.jpg](https://asf.alaska.edu/wp-content/uploads/2026/10/asf-35y--e1792542717136.jpg)
  
  ![https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeSQlAUKA_0bwwf55kidsNa-Xi0VaqxI10xXRnEB-1xM4FoOJTk5Vpn4TN&s=10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeSQlAUKA_0bwwf55kidsNa-Xi0VaqxI10xXRnEB-1xM4FoOJTk5Vpn4TN&s=10) 
 
