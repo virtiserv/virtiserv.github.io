@@ -7,23 +7,31 @@ mathjax: true
 
 
 
-
- 
- 
-
-
- <img   alt="image" src="https://github.com/user-attachments/assets/419dc1ef-341e-482d-8b7b-f3e56f9a5b06" />
-
-
-![https://user-images.githubusercontent.com/19292210/60553865-044dd200-9cea-11e9-859c-d6f266e2f01f.png](https://user-images.githubusercontent.com/19292210/60553865-044dd200-9cea-11e9-859c-d6f266e2f01f.png)
-
-
 <iframe title="Power 106" height="200" width="100%" src="https://www.iheart.com/live/power-106-6045/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
 
  \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29) // [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62) // [Ashanti - Baby](https://youtu.be/QThbui6twrI?list=RDHybj2Gfk6G8&t=119) // [Ja Rule - Put It On Me (Official Music Video) ft. Vita, Lil' Mo](https://youtu.be/V1D5lTxRwtQ?list=RDHybj2Gfk6G8&t=29) // [Fantasia - When I See U](https://youtu.be/R8iqEfje7Aw?list=RDHybj2Gfk6G8&t=30) // [Monica ° So _Gone_](https://youtu.be/k_BzIsVNDPo?si=m82Hy77l2hV-3MtO) // [Willing & Waiting · Mary J. Blige](https://youtu.be/-HaHf8iMmX4?t=19) // [Kool DJ Red Alert 98.7 Kiss FM 1991](https://youtu.be/C0SzL-W4n-Y?list=RDC0SzL-W4n-Y&t=4246)
 
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
+
+
+ 
+ 
+# La River BRown
+
+<img   alt="image" src="https://github.com/user-attachments/assets/b41ad9d6-e1c3-4162-a536-8db0cfaeeb16" />
+
+![https://mayor.lacity.gov/sites/g/files/wph2066/themes/site/logo.svg](https://mayor.lacity.gov/sites/g/files/wph2066/themes/site/logo.svg) 
+
+[@CityOfLosAngeles Dear Mayor Bass](https://mayor.lacity.gov/about-mayor-karen-bass) and [MAyor Raman @isro @nasa-pds](https://ballotpedia.org/Nithya_Raman) all that brown water is captured here, its just a little choppy due to the way the image is acquired [@HULU Teyana tell latrice, there is some legit work here for her](https://press.hulu.com/shows/alls-fair/) @nasa-jpl that's something that can be parted out bc she know the ppl at the county that can tell us what to build to clean it up... [@LA-County-isd @PODAAC, Beach Flood Evidence](https://rashardkelly.tumblr.com/post/834868054848585728/cbssports-brandybrandybrandy)
+
+ <img   alt="image" src="https://github.com/user-attachments/assets/419dc1ef-341e-482d-8b7b-f3e56f9a5b06" />
+
+<img   alt="tumblr_2cb1690d3b5264891bda3fc315f0b23d_f2978d0c_1280" src="https://github.com/user-attachments/assets/10d1d6cc-dcce-4d65-a042-6be8d7210645" />
+
+
+![https://user-images.githubusercontent.com/19292210/60553865-044dd200-9cea-11e9-859c-d6f266e2f01f.png](https://user-images.githubusercontent.com/19292210/60553865-044dd200-9cea-11e9-859c-d6f266e2f01f.png)
+
 
 ## aviris 2025🔥🔥🔥
 
@@ -60,6 +68,7 @@ You can explore datasets and technical details via AVIRIS Facility Instruments, 
 Would you like to focus on finding public AVIRIS datasets, technical specs for a specific generation (such as AVIRIS-NG, AVIRIS-3, or AVIRIS-5), or how hyperspectral data is used for a specific application like wildfire or methane monitoring?
 Copying...
 
+![https://mayor.lacity.gov/sites/g/files/wph2066/files/styles/large_hero_image_192_53_1920x530_/public/2026-09/1D5A2728.JPG.webp?h=790be497&itok=6NIvOdNz](https://mayor.lacity.gov/sites/g/files/wph2066/files/styles/large_hero_image_192_53_1920x530_/public/2026-09/1D5A2728.JPG.webp?h=790be497&itok=6NIvOdNz)
 
 ![https://aviris.jpl.nasa.gov/images/aviris_text2.png](https://aviris.jpl.nasa.gov/images/aviris_text2.png)
 
