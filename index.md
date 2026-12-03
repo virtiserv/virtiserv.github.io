@@ -18,6 +18,9 @@ mathjax: true
  
  
 # La River BRown
+[brownwater1](https://rashardkelly.tumblr.com/post/834823723081187328)
+<img alt="image" src="https://github.com/user-attachments/assets/524388e2-fe91-466f-a117-cef248e4f32d" />
+
 
 <img   alt="image" src="https://github.com/user-attachments/assets/b41ad9d6-e1c3-4162-a536-8db0cfaeeb16" />
 
@@ -26,6 +29,7 @@ mathjax: true
 [@CityOfLosAngeles Dear Mayor Bass](https://mayor.lacity.gov/about-mayor-karen-bass) and [MAyor Raman @isro @nasa-pds](https://ballotpedia.org/Nithya_Raman) all that brown water is captured here, its just a little choppy due to the way the image is acquired [@HULU Teyana tell latrice, there is some legit work here for her](https://press.hulu.com/shows/alls-fair/) @nasa-jpl that's something that can be parted out bc she know the ppl at the county that can tell us what to build to clean it up... [@LA-County-isd @PODAAC, Beach Flood Evidence](https://rashardkelly.tumblr.com/post/834868054848585728/cbssports-brandybrandybrandy)
 
  <img   alt="image" src="https://github.com/user-attachments/assets/419dc1ef-341e-482d-8b7b-f3e56f9a5b06" />
+<img alt="image" src="https://github.com/user-attachments/assets/763a20d4-e6b0-4a81-90f2-0673693bf0c4" />
 
 <img   alt="tumblr_2cb1690d3b5264891bda3fc315f0b23d_f2978d0c_1280" src="https://github.com/user-attachments/assets/10d1d6cc-dcce-4d65-a042-6be8d7210645" />
 
@@ -71,6 +75,8 @@ Copying...
 ![https://mayor.lacity.gov/sites/g/files/wph2066/files/styles/large_hero_image_192_53_1920x530_/public/2026-09/1D5A2728.JPG.webp?h=790be497&itok=6NIvOdNz](https://mayor.lacity.gov/sites/g/files/wph2066/files/styles/large_hero_image_192_53_1920x530_/public/2026-09/1D5A2728.JPG.webp?h=790be497&itok=6NIvOdNz)
 
 ![https://aviris.jpl.nasa.gov/images/aviris_text2.png](https://aviris.jpl.nasa.gov/images/aviris_text2.png)
+
+<img  alt="image" src="https://github.com/user-attachments/assets/631fe2ef-a626-4112-a396-5f844cb6bd36" />
 
 
 ## south Bay ?
