@@ -31,6 +31,15 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+
+## Baltimore 
+[mayor](https://share.google/aimode/qdwUO7iQ375FS2OWF) // @city-of-baltimore
+[Ladsweb.modaps.eosdis.nasa.gov/stream/map#map=12.13/-8507859.17/4757362.21&layers=AQV202610_chla_20261130_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=12.13/-8507859.17/4757362.21&layers=AQV202610_chla_20261130_sentinel:1.00:0.00:30.00:default)
+<img  alt="image" src="https://github.com/user-attachments/assets/f74a8b72-48cf-41bb-a2a4-506f03f2d6ba" />
+
+[browser.dataspace.copernicus.euSINGLE&panel=layers](https://browser.dataspace.copernicus.eu/?zoom=12&lat=39.28104&lng=-76.37764&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1%2FBMikjYuV9sPB5uvxZWEALXJ5RUcGkkfyJf%2BMlj%2BD3ZoRBb0VHArknDxkLOETlR7dF4Ij1W%2F0Ja9GIG%2BqKEohQ4XOLBn96FhQD%2BDmw9f0CfrOBVWU6pGOT&datasetId=S2_L2A_CDAS&fromTime=2026-11-30T00%3A00%3A00.000Z&toTime=2026-11-30T23%3A59%3A59.999Z&layerId=5-MOISTURE-INDEX1&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
+<img alt="2026-11-30-00_00_2026-11-30-23_59_Sentinel-2_L2A_Moisture_index (1)" src="https://github.com/user-attachments/assets/4d859955-d942-43fa-ba05-5a89a0300b84" />
+
 ## @landsat @cityoflosangeles 11/23/26
 [@EODiS-NASA ladsweb.modaps.eosdis.nasa.gov/stream/map#map=10.86/-13164226.12/4009142.15&layers=AQV202610_rgb_20261123_sentinel:1.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=10.86/-13164226.12/4009142.15&layers=AQV202610_rgb_20261123_sentinel:1.00:default)
 <img  alt="image" src="https://github.com/user-attachments/assets/a59996f3-0f82-4c6e-bd09-67e2ce42dd6c" />
