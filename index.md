@@ -42,6 +42,10 @@ mathjax: true
 <img  alt="image @blaCKGiRLScode @latImes @naSA-JPL @datadesk" src="https://github.com/user-attachments/assets/99192669-ed5f-43b8-83bb-bd0d28fd45cb" />
 
 
+[Lana Harris @foratlanta](https://voyageatl.com/interview/meet-lana-harris-of-atlanta/) 
+Morning News Anchor at WANF-TV
+[prowly.com/profiles/journalists/lana-harris](https://prowly.com/profiles/journalists/lana-harris)
+<img alt="image" src="https://github.com/user-attachments/assets/9f71674e-b938-4065-aec5-1e38efae2243" />
 
 
 [swirl](https://browser.dataspace.copernicus.eu/?zoom=14&lat=33.74122&lng=-118.15281&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1%2FyGFRwcV8YRwk3OfLsiiK5nsl3GAMVxGuKKUdwPZu64KtH1fDailR9DpBk227IsCtg3Q3jmvAwM4P8bvBTjILbgyriKYwdblCxtAdV2p33M69uATQpQfM4&datasetId=S2_L2A_CDAS&fromTime=2026-11-25T00%3A00%3A00.000Z&toTime=2026-11-25T23%3A59%3A59.999Z&layerId=1_TRUE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
