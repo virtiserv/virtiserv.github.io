@@ -16,6 +16,29 @@ mathjax: true
 
 ## [mars](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT)
 
+[Jpl.nasa.gov/news/press_kits/mars_2020/launch/mission/spacecraft/telecommunications/](https://www.jpl.nasa.gov/news/press_kits/mars_2020/launch/mission/spacecraft/telecommunications/)
+![https://upload.wikimedia.org/wikipedia/commons/e/e3/Cameras_documenting_the_descent_and_landing_of_Perseverance_rover.png](https://www.jpl.nasa.gov/news/press_kits/mars_2020/assets/images/launch/04_mission/04B_spacecraft/spacecraft-comms-system.jpg)
+
+<div class="tupperware">
+	
+<img   alt="tumblr_fbec43f16a11fef905eb70fda3436a99_120fd23f_1280" src="https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/01979/ids/edr/browse/ncam/NRF_1979_0842630214_492ECM_N0910852NCAM13979_01_195J01_1200.jpg" />
+
+<img   alt="tumblr_ce2663968363e0d827ae1f61de999fff_8a70229a_1280" src="https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/01979/ids/edr/browse/ncam/NRF_1979_0842630214_492ECM_N0910852NCAM13979_04_195J01_1200.jpg" />
+
+</div>
+
+
+
+<div class="tupperware">
+	
+<img   alt="tumblr_fbec43f16a11fef905eb70fda3436a99_120fd23f_1280" src="https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02009/ids/edr/browse/ncam/NRF_2009_0845300908_284ECM_N0920000NCAM02009_01_195J01_800.jpg" />
+
+<img   alt="tumblr_ce2663968363e0d827ae1f61de999fff_8a70229a_1280" src="https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02009/ids/edr/browse/ncam/NRF_2009_0845300908_284ECM_N0920000NCAM02009_04_195J01_1200.jpg" />
+
+</div>
+
+
+
 ![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092800_092899/ESP_092899_1120/ESP_092899_1120_MRGB.browse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092800_092899/ESP_092899_1120/ESP_092899_1120_MRGB.browse.jpg)
 
 [@nasa-pds](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT) i see those markings again
