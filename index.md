@@ -16,6 +16,11 @@ mathjax: true
 
 ## [mars](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT)
 
+![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092800_092899/ESP_092899_1120/ESP_092899_1120_MRGB.browse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092800_092899/ESP_092899_1120/ESP_092899_1120_MRGB.browse.jpg)
+
+[@nasa-pds](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT) i see those markings again
+![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092800_092899/ESP_092899_1120/ESP_092899_1120_RGB.NOMAP.browse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092800_092899/ESP_092899_1120/ESP_092899_1120_RGB.NOMAP.browse.jpg)
+
 ![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_069500_069599/ESP_069592_2440/ESP_069592_2440_COLOR.abrowse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_069500_069599/ESP_069592_2440/ESP_069592_2440_COLOR.abrowse.jpg) 
 
 @nasa-pds well maybe its a mineral deposit ? @nasa-jpl @blackgirlscode
