@@ -17,7 +17,7 @@ mathjax: true
 
 ## [BUG]: games not loading into the playlist...
 ### 4541
-[github.com/Vita3K/Vita3K/issues/4541](https://github.com/Vita3K/Vita3K/issues/4541)
+[github.com/Vita3K/Vita3K/issues/4541](https://github.com/Vita3K/Vita3K/issues/4541) /// [Commit 6124a8c - github.com/virtiserv/virtiserv.github.io/commit/6124a8cae69da0aa013321c66965d5f423ac7d68](https://github.com/virtiserv/virtiserv.github.io/commit/6124a8cae69da0aa013321c66965d5f423ac7d68)
 
 <img  alt="image" src="https://github.com/user-attachments/assets/35171315-1e71-4908-b2f7-98a622cd24d4" />
 
