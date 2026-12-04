@@ -28,6 +28,9 @@ I love this city. I believe in its people. The work ahead will be hard, and chan
 Thank you, LA. Let’s get to work.</p>&mdash; Nithya Raman (@nithyavraman) @cityoflosangeles  <a href="https://x.com/nithyavraman/status/2118438804063445171?ref_src=twsrc%5Etfw">November 5, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
+@CiTYOFLOSANGELES @DEPTOFWAR remember this may just be the result of a man made drought [In California, sea level rose 4 inches from 1970 to present.](https://earth.gov/sealevel/us/national-sea-level-explorer/?state=CA&scope=section_1) /// [http://sealevel.nasa.gov/ipcc-ar6-sea-level-projection-tool?type=global](http://sealevel.nasa.gov/ipcc-ar6-sea-level-projection-tool?type=global)
+<img alt="image" src="https://github.com/user-attachments/assets/1aa82e15-ab4f-40b9-9b5b-5d52a8b744de" />
+
 
 <div class="tupperware">
     
