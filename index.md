@@ -20,7 +20,7 @@ mathjax: true
 
 
 [@CiTYOFLOSANGELES take a look Federal and State of Government Officials
-Contact List for Madison County, Tennessee @la-county-isd @foratlatna @ajcnews](https://www.madisoncountytn.gov/DocumentCenter/View/218/Federal-Officials?bidId=)
+Contact List for Madison County, Tennessee @la-county-isd @foratlatna @ajcnews](https://www.madisoncountytn.gov/DocumentCenter/View/218/Federal-Officials?bidId=) ///// [pluralpolicy.com/app/person/7863/bills-sponsored?jurisdictions=usa&page=1](https://pluralpolicy.com/app/person/7863/bills-sponsored?jurisdictions=usa&page=1)
 ![https://jag.org/wp-content/uploads/2024/03/Marsha-Blackburn-Official-photo_v2.jpeg](https://jag.org/wp-content/uploads/2024/03/Marsha-Blackburn-Official-photo_v2.jpeg) 
 
 ---
