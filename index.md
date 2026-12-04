@@ -16,7 +16,12 @@ mathjax: true
 
 # Tennessee
 
-<img width="3858" height="1972" alt="snapshot-2026-12-02" src="https://github.com/user-attachments/assets/78d4b15d-e2a2-4ed5-9b29-d19c959849e3" />
+[Dams Resiviors and SettleMEnts](https://worldview.earthdata.nasa.gov/?v=-89.33891142591541,35.17473485078262,-85.64931779946811,36.99070671379966&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),GRUMP_Settlements,GRanD_Dams,GRanD_Reservoirs,VIIRS_NOAA21_DayNightBand,OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&t=2026-12-02-T03%3A00%3A05Z)
+<img  alt="image" src="https://github.com/user-attachments/assets/c5d8bcba-39b2-4154-88c9-3e12e082818d" />
+
+[Night @noaagov @nasa-jpl @weather-gov](https://worldview.earthdata.nasa.gov/?v=-149.06869533649314,8.250742764928031,-51.25025684772688,56.39575545861767&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),VIIRS_NOAA21_DayNightBand,OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&t=2026-12-02-T03%3A00%3A05Z)
+<img   alt="snapshot-2026-12-02" src="https://github.com/user-attachments/assets/78d4b15d-e2a2-4ed5-9b29-d19c959849e3" />
+<img   alt="snapshot-2026-12-02 (1)" src="https://github.com/user-attachments/assets/7efea479-0a84-4314-ae43-9b27cd412b2a" />
 
 [google.com/search?q=`norris+resivior`](https://www.google.com/search?q=norris+resivior&rlz=1CASLJZ_enUS1243&oq=norris+resivior&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIJCAEQLhgNGIAEMgkIAhAAGA0YgAQyCQgDEAAYDRiABDIKCAQQABgIGA0YHjIMCAUQABgIGAoYDRgeMgoIBhAAGAgYDRgeMgoIBxAAGAgYDRgeMg0ICBAAGIYDGIAEGIoF0gEIMjk3NWowajmoAgWwAgE&sourceid=chrome&source=chrome.ob&ie=UTF-8#lpg=cid:CgIgAQ%3D%3D,ik:CAoSHENJQUJJaEIxYTlDNk53UHBxRkhNY0pSUElqYmI%3D) Construction of Norris Dam began in 1933, just a few months after the creation of TVA, and was completed in 1936. [`READ` - https://www.tva.com/energy/our-power-system/hydroelectric/norris](https://www.tva.com/energy/our-power-system/hydroelectric/norris) 
 
