@@ -16,6 +16,12 @@ mathjax: true
 
 # Tennessee
 
+
+<img   alt="tumblr_17f613bbb58b52de0389f80471dfb8ac_904026ae_1280" src="https://github.com/user-attachments/assets/fd00be11-0e1c-4a51-9d3f-8a0db686a54e" />
+
+[google.com/search?q=`norris+resivior`](https://www.google.com/search?q=norris+resivior&rlz=1CASLJZ_enUS1243&oq=norris+resivior&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIJCAEQLhgNGIAEMgkIAhAAGA0YgAQyCQgDEAAYDRiABDIKCAQQABgIGA0YHjIMCAUQABgIGAoYDRgeMgoIBhAAGAgYDRgeMgoIBxAAGAgYDRgeMg0ICBAAGIYDGIAEGIoF0gEIMjk3NWowajmoAgWwAgE&sourceid=chrome&source=chrome.ob&ie=UTF-8#lpg=cid:CgIgAQ%3D%3D,ik:CAoSHENJQUJJaEIxYTlDNk53UHBxRkhNY0pSUElqYmI%3D) Construction of Norris Dam began in 1933, just a few months after the creation of TVA, and was completed in 1936. [`READ` - https://www.tva.com/energy/our-power-system/hydroelectric/norris](https://www.tva.com/energy/our-power-system/hydroelectric/norris) 
+
+
 <div class="tupperware" markdown="1">
 	
 ![https://www.congress.gov/img/member/b001243_200.jpg](https://www.congress.gov/img/member/b001243_200.jpg) 
@@ -24,8 +30,6 @@ mathjax: true
 
 </div>
 
-<img   alt="tumblr_17f613bbb58b52de0389f80471dfb8ac_904026ae_1280" src="https://github.com/user-attachments/assets/fd00be11-0e1c-4a51-9d3f-8a0db686a54e" />
-[google.com/search?q=`norris+resivior`](https://www.google.com/search?q=norris+resivior&rlz=1CASLJZ_enUS1243&oq=norris+resivior&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIJCAEQLhgNGIAEMgkIAhAAGA0YgAQyCQgDEAAYDRiABDIKCAQQABgIGA0YHjIMCAUQABgIGAoYDRgeMgoIBhAAGAgYDRgeMgoIBxAAGAgYDRgeMg0ICBAAGIYDGIAEGIoF0gEIMjk3NWowajmoAgWwAgE&sourceid=chrome&source=chrome.ob&ie=UTF-8#lpg=cid:CgIgAQ%3D%3D,ik:CAoSHENJQUJJaEIxYTlDNk53UHBxRkhNY0pSUElqYmI%3D) Construction of Norris Dam began in 1933, just a few months after the creation of TVA, and was completed in 1936. [`READ` - https://www.tva.com/energy/our-power-system/hydroelectric/norris](https://www.tva.com/energy/our-power-system/hydroelectric/norris) 
 [@nasa rashardkelly.tumblr.com/post/835032939832197120](https://rashardkelly.tumblr.com/post/835032939832197120) /// 
 
 <img   alt="image" src="https://github.com/user-attachments/assets/70bf7261-fafb-423d-a7aa-c23e662898e0" />
