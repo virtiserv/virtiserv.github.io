@@ -16,6 +16,20 @@ mathjax: true
 
 
 ## chattanooga
+[blackburn.senate.gov/](https://www.blackburn.senate.gov/)
+Dear Gov blackburn @cityoflosangeles I need to eat @nasa-pds
+
+<div class="tupperware" markdown="1">
+	
+![https://www.congress.gov/img/member/b001243_200.jpg](https://www.congress.gov/img/member/b001243_200.jpg) 
+![https://www.congress.gov/img/member/115_rp_ca_37_bass_karen_200.jpg](https://www.congress.gov/img/member/115_rp_ca_37_bass_karen_200.jpg)
+
+</div>
+<img  alt="image" src="https://github.com/user-attachments/assets/bae59419-00a1-43a9-bff2-6e8b6ad6c681" />
+
+[@google @fecgov](https://www.google.com/search?q=tennesee+governeor&rlz=1CASLJZ_enUS1243&oq=tennesee+governeor&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIMCAEQABgNGLEDGIAEMgkIAhAAGA0YgAQyCQgDEAAYDRiABDIJCAQQABgNGIAEMgkIBRAAGA0YgAQyCQgGEAAYDRiABDIJCAcQABgNGIAEMgkICBAAGA0YgAQyCQgJEAAYDRiABNIBCTExNDQzajBqNKgCALACAA&sourceid=chrome&source=chrome.ob&ie=UTF-8) 
+<img   alt="image" src="https://github.com/user-attachments/assets/e51db137-64be-40bd-9452-288433c71e48" />
+
 [https://search.asf.alaska.edu=OPERA-S1](https://search.asf.alaska.edu/#/?zoom=8.768&center=-85.200,35.100&polygon=POLYGON((-85.3443%2035.0361,-85.2403%2035.0361,-85.2403%2035.0659,-85.3443%2035.0659,-85.3443%2035.0361))&resultsLoaded=true&granule=OPERA_L2_RTC-S1_T121-257957-IW1_20261122T233826Z_20261123T160101Z_S1D_30_v1.0&dataset=OPERA-S1)  /// [@LATiMES @CiTYOFLOSANGELEs @NASA @DEPTOFWAR @NASA-PDS @NASA-GiSS @NASA-JPL](https://rashardkelly.tumblr.com/post/834008423514390528/la-first-umc-november-22-2026?is_related_post=1)
 <img   alt="image" src="https://github.com/user-attachments/assets/2d469240-aaf3-4bed-b345-fd84e8a0a6ae" />
 
