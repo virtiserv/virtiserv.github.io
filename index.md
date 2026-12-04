@@ -15,6 +15,12 @@ mathjax: true
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 # Tennessee
+<img   alt="tumblr_17f613bbb58b52de0389f80471dfb8ac_904026ae_1280" src="https://github.com/user-attachments/assets/fd00be11-0e1c-4a51-9d3f-8a0db686a54e" />
+
+[@nasa rashardkelly.tumblr.com/post/835032939832197120](https://rashardkelly.tumblr.com/post/835032939832197120)
+[google.com/search?q=`norris+resivior`](https://www.google.com/search?q=norris+resivior&rlz=1CASLJZ_enUS1243&oq=norris+resivior&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIJCAEQLhgNGIAEMgkIAhAAGA0YgAQyCQgDEAAYDRiABDIKCAQQABgIGA0YHjIMCAUQABgIGAoYDRgeMgoIBhAAGAgYDRgeMgoIBxAAGAgYDRgeMg0ICBAAGIYDGIAEGIoF0gEIMjk3NWowajmoAgWwAgE&sourceid=chrome&source=chrome.ob&ie=UTF-8#lpg=cid:CgIgAQ%3D%3D,ik:CAoSHENJQUJJaEIxYTlDNk53UHBxRkhNY0pSUElqYmI%3D)
+<img   alt="image" src="https://github.com/user-attachments/assets/70bf7261-fafb-423d-a7aa-c23e662898e0" />
+
 [@unl @nasa-pds droughtmonitor.unl.edu/](https://droughtmonitor.unl.edu/)
 <img  alt="image" src="https://github.com/user-attachments/assets/5309409f-f6ea-4df7-acd0-51d23da119f2" />
 
