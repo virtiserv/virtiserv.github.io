@@ -17,6 +17,13 @@ mathjax: true
 ## [mars](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT)
 
 
+## overexposed
+@nasa-pds @nasa-jpl @nasa-giss 
+[Mars Perseverance Sol 681: Left Navigation Camera (Navcam)](https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_0681_0727401312_925ECM_N0320920NCAM08111_13_095J)
+<img  alt="image" src="https://github.com/user-attachments/assets/988851e7-c11e-407e-a932-bbc341259a4a" />
+
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/00681/ids/edr/browse/ncam/NLF_0681_0727401312_925ECM_N0320920NCAM08111_13_095J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/00681/ids/edr/browse/ncam/NLF_0681_0727401312_925ECM_N0320920NCAM08111_13_095J01_1200.jpg) 
+
 ![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02000/ids/edr/browse/ncam/NLF_2000_0844480489_534ECM_N0910970NCAM00501_01_295J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02000/ids/edr/browse/ncam/NLF_2000_0844480489_534ECM_N0910970NCAM00501_01_295J01_1200.jpg)
 
 ![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02005/ids/edr/browse/ncam/NLG_2005_0844924732_941ECM_N0910970NCAM00500_00_2I4J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02005/ids/edr/browse/ncam/NLG_2005_0844924732_941ECM_N0910970NCAM00500_00_2I4J01_1200.jpg) 
