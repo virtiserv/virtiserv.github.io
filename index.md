@@ -16,6 +16,9 @@ mathjax: true
 
 ## [mars](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT)
 
+
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02005/ids/edr/browse/ncam/NLG_2005_0844924732_941ECM_N0910970NCAM00500_00_2I4J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02005/ids/edr/browse/ncam/NLG_2005_0844924732_941ECM_N0910970NCAM00500_00_2I4J01_1200.jpg) 
+
 ## Mars Perseverance sol 1945: Right Navigation Camera (Navcam)
 
 <div class="tupperware">
