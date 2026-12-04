@@ -16,6 +16,9 @@ mathjax: true
 
 ## [mars](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT)
 
+![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_069500_069599/ESP_069532_2600/ESP_069532_2600_COLOR.abrowse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_069500_069599/ESP_069532_2600/ESP_069532_2600_COLOR.abrowse.jpg)
+![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_069500_069599/ESP_069532_2600/ESP_069532_2600_RED.abrowse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_069500_069599/ESP_069532_2600/ESP_069532_2600_RED.abrowse.jpg)
+
 @nasa @caltech im not used to blue shit, is it water ? 
 [hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_089400_089499/ESP_089403_1895/ESP_089403_1895_RGB.NOMAP.browse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_089400_089499/ESP_089403_1895/ESP_089403_1895_RGB.NOMAP.browse.jpg)
 <img  alt="image" src="https://github.com/user-attachments/assets/c1c51ac0-25e8-46a4-9f92-5d703a67960b" />
