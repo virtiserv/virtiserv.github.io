@@ -16,6 +16,17 @@ mathjax: true
 
 ## [mars](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT)
 
+## Mars Perseverance sol 1945: Right Navigation Camera (Navcam)
+
+<div class="tupperware">
+	
+<img   alt="tumblr_fbec43f16a11fef905eb70fda3436a99_120fd23f_1280" src="https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/01945/ids/edr/browse/ncam/NRF_1945_0839625858_005ECM_N0905108NCAM00899_01_195J01_1200.jpg" />
+
+<img   alt="tumblr_ce2663968363e0d827ae1f61de999fff_8a70229a_1280" src="https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/01945/ids/edr/browse/ncam/NRF_1945_0839625858_005ECM_N0905108NCAM00899_04_195J01_1200.jpg" />
+
+</div>
+
+
 [Jpl.nasa.gov/news/press_kits/mars_2020/launch/mission/spacecraft/telecommunications/](https://www.jpl.nasa.gov/news/press_kits/mars_2020/launch/mission/spacecraft/telecommunications/)
 ![https://upload.wikimedia.org/wikipedia/commons/e/e3/Cameras_documenting_the_descent_and_landing_of_Perseverance_rover.png](https://www.jpl.nasa.gov/news/press_kits/mars_2020/assets/images/launch/04_mission/04B_spacecraft/spacecraft-comms-system.jpg)
 
