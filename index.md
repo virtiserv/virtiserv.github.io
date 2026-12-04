@@ -15,6 +15,18 @@ mathjax: true
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 ## [mars](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT)
+
+@nasa @caltech im not used to blue shit, is it water ? 
+[hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_089400_089499/ESP_089403_1895/ESP_089403_1895_RGB.NOMAP.browse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_089400_089499/ESP_089403_1895/ESP_089403_1895_RGB.NOMAP.browse.jpg)
+<img  alt="image" src="https://github.com/user-attachments/assets/c1c51ac0-25e8-46a4-9f92-5d703a67960b" />
+
+[hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_089400_089499/ESP_089403_1895/ESP_089403_1895_MIRB.abrowse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_089400_089499/ESP_089403_1895/ESP_089403_1895_MIRB.abrowse.jpg)
+<img alt="image" src="https://github.com/user-attachments/assets/40db8eed-8c9b-4c79-93fa-0631906ae352" />
+
+[https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_089400_089499/ESP_089403_1895/ESP_089403_1895_COLOR.abrowse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_089400_089499/ESP_089403_1895/ESP_089403_1895_COLOR.abrowse.jpg)
+
+![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_089400_089499/ESP_089403_1895/ESP_089403_1895_COLOR.abrowse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_089400_089499/ESP_089403_1895/ESP_089403_1895_COLOR.abrowse.jpg)
+
 [@nasa-pds ](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT)
 ![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_037900_037999/ESP_037995_1755/ESP_037995_1755_RGB.NOMAP.browse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_037900_037999/ESP_037995_1755/ESP_037995_1755_RGB.NOMAP.browse.jpg)
 
