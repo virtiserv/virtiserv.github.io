@@ -14,6 +14,22 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+
+
+ ## [@vita3k](https://github.com/Vita3K/Vita3K)
+ Hi guys, I am having problems with games loading into the playlist, gravity Rush is the third title that I have run into this problem with, I am a first day Wipeout PS1 owner thus certain it looks like [wipe out 2048](https://www.youtube.com/watch?v=DxPH2x04Su8) was an allowance and I’m being hacked… [Ridge racer](https://www.youtube.com/watch?v=YGvchx1yPFw), [cel damage](https://www.youtube.com/watch?v=zl4eD_shULg), [gravity Rush](https://www.youtube.com/watch?v=jZzwKob6Cwg) don’t work Wipeout is a healthy graphically intensive app and runs with some seek errors but I can complete a course with the satisfaction feeling of [Nintendo 64 level](https://www.youtube.com/watch?v=CIECDfEEomg) @nbcnews @cbs-news-data @nasa-jpl @blackgirlscode I love thecontrolpad layout, I'm really disappointed at the new[Lemeroid](https://github.com/swordfish90/lemuroid) because the 6 button games have an uncomfortable layout and I want my old pad back. It is more sensitive thosh and I'm doing better at [NES](https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-Entertainment-System/Nintendo-Entertainment-System-627024.html?srsltid=AY6E960DX0bt88qVOmSd9DpBexy5iT_CHnnVyoeyhzlAw5kelGwt73vF) games @swordfish90 . . . @stenzek whatever is going on [Duck station](https://duckstation.org/) smacks of [@vita3k](https://vita3k.org/) so I don't know who's down on the latest project, but is see a lot [@libretro](https://www.libretro.com/) I'm still trying to get paths right to [play psvita](https://www.reddit.com/r/VitaPiracy/comments/181j32i/retroarch_on_ps_vita/), it's not [straight forward](https://www.cfwaifu.com/retroarch-ps-vita/) but [@Motorola & Tmobile](https://www.metrobyt-mobile.com/cell-phone/motorola-moto-g-play-2026?srsltid=AY6E962x-M0cyFd5R3If1lVHVjocA_-kcxjXChp33Lb-yMJ1NfEHs24n) make devices so popular they can get hacked just due to the abundance, so I don't know a lot, I'm on a [Moto Play 2026](https://www.motorola.com/us/en/p/phones/moto-g/moto-g-play-2026/pmipmja42mq?pn=PMIPMJA42MQ) ///// [`rashardkelly` @EOSdiS-NASA .tumblr.com/post/835098669487407104/i-am-having-problems-with-games-loading-into-the](https://rashardkelly.tumblr.com/post/835098669487407104/i-am-having-problems-with-games-loading-into-the)
+
+
+<div class="tupperware">
+	
+<img   alt="tumblr_fbec43f16a11fef905eb70fda3436a99_120fd23f_1280" src="https://github.com/user-attachments/assets/d0c4bfb5-acca-47af-b3d1-9227b06390e4" />
+
+<img   alt="tumblr_ce2663968363e0d827ae1f61de999fff_8a70229a_1280" src="https://github.com/user-attachments/assets/85e8a8be-6169-4043-9361-a42e2e565acf" />
+
+</div>
+
+![https://vita3k.org/_app/immutable/assets/logo.Cu0xY0Z1.svg](https://vita3k.org/_app/immutable/assets/logo.Cu0xY0Z1.svg) 
+ 
 # Tennessee
 
 [Dams Resiviors and SettleMEnts](https://worldview.earthdata.nasa.gov/?v=-89.33891142591541,35.17473485078262,-85.64931779946811,36.99070671379966&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),GRUMP_Settlements,GRanD_Dams,GRanD_Reservoirs,VIIRS_NOAA21_DayNightBand,OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&t=2026-12-02-T03%3A00%3A05Z)
