@@ -15,6 +15,11 @@ mathjax: true
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 
+## chattanooga
+[@EOSDiS-NASA  ladsweb.modaps.eosdis.nasa.gov/stream/map#map=10.85/-9500810.59/4180341.41&layers=AQV202610_tss_20261202_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=10.85/-9500810.59/4180341.41&layers=AQV202610_tss_20261202_sentinel:1.00:0.00:30.00:default)
+<img  alt="image" src="https://github.com/user-attachments/assets/e3efc725-273e-4126-8fb7-60d9bc1ca697" />
+
+
  ## OPERA Radiometric Terrain Corrected 
  [SAR Backscatter from Sentinel-1 validated product (Version 1) @opera-adt @emit-sds](https://www.earthdata.nasa.gov/data/catalog/asf-opera-l2-rtc-s1-v1-1) ////   [@AJCNEWS @ForATLANTA the savannah River](https://worldview.earthdata.nasa.gov/?v=-84.35208457539419,33.32026433116417,-81.44281645933508,34.752169732037004&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),OPERA_L3_Dynamic_Surface_Water_Extent-HLS(opacity=0.59,disabled=5),OPERA_L2_Radiometric_Terrain_Corrected_SAR_Sentinel-1_12Day,OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&s=-74.0038,40.7533%2B-1.9029,52.4793%2B-86.8077,33.5229&t=2026-12-01-T22%3A59%3A32Z) hs a lot of land deforming blockages! @caltech @gatech /// [@WHiTEHOUSE for OHiO @BLACKGiRLSCODE](https://worldview.earthdata.nasa.gov/?v=-82.8621818470157,40.385391724384284,-80.91643131213468,41.34306581577105&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),OPERA_L3_Dynamic_Surface_Water_Extent-HLS(opacity=0.98,disabled=5),OPERA_L2_Radiometric_Terrain_Corrected_SAR_Sentinel-1_12Day,OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&s=-74.0038,40.7533%2B-1.9029,52.4793%2B-86.8077,33.5229&t=2026-12-01-T22%3A59%3A32Z)
  
