@@ -16,7 +16,7 @@ mathjax: true
 
 
 ## chattanooga
-[https://search.asf.alaska.edu=OPERA-S1](https://search.asf.alaska.edu/#/?zoom=8.768&center=-85.200,35.100&polygon=POLYGON((-85.3443%2035.0361,-85.2403%2035.0361,-85.2403%2035.0659,-85.3443%2035.0659,-85.3443%2035.0361))&resultsLoaded=true&granule=OPERA_L2_RTC-S1_T121-257957-IW1_20261122T233826Z_20261123T160101Z_S1D_30_v1.0&dataset=OPERA-S1)
+[https://search.asf.alaska.edu=OPERA-S1](https://search.asf.alaska.edu/#/?zoom=8.768&center=-85.200,35.100&polygon=POLYGON((-85.3443%2035.0361,-85.2403%2035.0361,-85.2403%2035.0659,-85.3443%2035.0659,-85.3443%2035.0361))&resultsLoaded=true&granule=OPERA_L2_RTC-S1_T121-257957-IW1_20261122T233826Z_20261123T160101Z_S1D_30_v1.0&dataset=OPERA-S1)  /// [@LATiMES @CiTYOFLOSANGELEs @NASA @DEPTOFWAR @NASA-PDS @NASA-GiSS @NASA-JPL](https://rashardkelly.tumblr.com/post/834008423514390528/la-first-umc-november-22-2026?is_related_post=1)
 <img   alt="image" src="https://github.com/user-attachments/assets/2d469240-aaf3-4bed-b345-fd84e8a0a6ae" />
 
 [@EOSDiS-NASA  ladsweb.modaps.eosdis.nasa.gov/stream/map#map=10.85/-9500810.59/4180341.41&layers=AQV202610_tss_20261202_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=10.85/-9500810.59/4180341.41&layers=AQV202610_tss_20261202_sentinel:1.00:0.00:30.00:default)
