@@ -16,6 +16,9 @@ mathjax: true
 
 
 # Norris Lake TN [wiki](https://en.wikipedia.org/wiki/Norris_Dam)
+
+![@isro @jaxa can u fwd to the chinese water dept @whitehouse @deptofwar  i think they may have good eval @la-county-isd m%2C_Norris%2C_TN_-_51441437384.jpg](https://upload.wikimedia.org/wikipedia/commons/e/e5/Norris_Dam%2C_Norris%2C_TN_-_51441437384.jpg) 
+
 [jobs @usgs @deptofwar @isro @nasa-jpl @blackgirlscode](https://www.dice.com/jobs/q-github-l-tennessee-jobs)
 <img   alt="image" src="https://github.com/user-attachments/assets/9f9468f2-e7c7-4063-b8b0-58e2bdf167ae" />
 
