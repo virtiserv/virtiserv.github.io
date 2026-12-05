@@ -17,6 +17,11 @@ mathjax: true
 
 # Norris Lake TN [wiki](https://en.wikipedia.org/wiki/Norris_Dam)
 
+
+[@nasa-jpl @eosdis-nasa @landsat `8` ladsweb.modaps.eosdis.nasa.gov/stream/map#map=11.61/-9334391.58/4341411.40&layers=AQV202610_rgb_20261201_landsat:1.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=11.61/-9334391.58/4341411.40&layers=AQV202610_rgb_20261201_landsat:1.00:default) //// [`files` @nasa](https://ladsweb.modaps.eosdis.nasa.gov/stream/archive/2026/335/LC08_L1TP_019035_20261201_20261201_02_RT?version=AQV202610)
+<img  alt="image" src="https://github.com/user-attachments/assets/82e05882-665c-410e-810d-9185d29b2974" />
+
+
 ![@isro @jaxa can u fwd to the chinese water dept @whitehouse @deptofwar  i think they may have good eval @la-county-isd m%2C_Norris%2C_TN_-_51441437384.jpg](https://upload.wikimedia.org/wikipedia/commons/e/e5/Norris_Dam%2C_Norris%2C_TN_-_51441437384.jpg) 
 
 [jobs @usgs @deptofwar @isro @nasa-jpl @blackgirlscode](https://www.dice.com/jobs/q-github-l-tennessee-jobs)
