@@ -17,6 +17,9 @@ mathjax: true
 
 # Norris Lake TN
 
+<img   alt="image" src="https://github.com/user-attachments/assets/9f9468f2-e7c7-4063-b8b0-58e2bdf167ae" />
+
+[@Google EARTH @isro](https://earth.google.com/web/search/norris+lake/@36.27686598,-83.95210568,334.14367558a,18167.34851147d,35y,0h,0t,0r/data=CiwiJgokCe4iMXpKyThAEewiMXpKyTjAGRtCvE0eAEpAITUVXI2D0EvAQgIIAUICCAA)
 <img   alt="image" src="https://github.com/user-attachments/assets/20058cdd-ab2a-4215-9f3d-c0ce4e888952" />
 
 ![https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/%22A_group_showing_some_of_the_men_working_at_Norris_Dam.%22_-_NARA_-_532717.tif/lossy-page1-1920px-%22A_group_showing_some_of_the_men_working_at_Norris_Dam.%22_-_NARA_-_532717.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/%22A_group_showing_some_of_the_men_working_at_Norris_Dam.%22_-_NARA_-_532717.tif/lossy-page1-1920px-%22A_group_showing_some_of_the_men_working_at_Norris_Dam.%22_-_NARA_-_532717.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
