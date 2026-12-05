@@ -14,7 +14,9 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
-<img width="1024" height="1024" alt="ezgif @nasa-pds  com-gif-maker" src="https://github.com/user-attachments/assets/c70c22ea-52da-41e2-a4da-ccc9df9e9d5c" />
+![https://solarsystem.nasa.gov/images/casJPGFullS08/W00004218.jpg](https://solarsystem.nasa.gov/images/casJPGFullS08/W00004218.jpg)
+
+<img  alt="ezgif @nasa-pds  com-gif-maker" src="https://github.com/user-attachments/assets/c70c22ea-52da-41e2-a4da-ccc9df9e9d5c" />
 
 # Norris Lake TN [wiki](https://en.wikipedia.org/wiki/Norris_Dam)
 [LibraryOFCongress](https://www.loc.gov/item/2008675455/) = [60 results containing "United States--Tennessee--Anderson County--Norris Dam."](https://www.loc.gov/pictures/related/?fi=subject&q=United%20States--Tennessee--Anderson%20County--Norris%20Dam.)
