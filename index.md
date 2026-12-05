@@ -14,6 +14,14 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+[@nasa-pds @cityoflosangeles https://solarsystem.nasa.gov/cassini-raw-images/](https://solarsystem.nasa.gov/cassini-raw-images/)
+@nasa-jpl after a mission is over, like this one says it crashed, what else is there to do ? I was told to go through the pics @USSF-ORBiT videos said look for anomalies in assigned taskd . . . @so @nasa @whitehouse we still stop by [https://solarsystem.nasa.gov/cassini-raw-images/](https://solarsystem.nasa.gov/cassini-raw-images/)
+<img  alt="image" src="https://github.com/user-attachments/assets/de2d40eb-601e-4630-9c07-e4f38b557ec5" />
+
+
+![https://solarsystem.nasa.gov/images/casJPGBrowseS31/W00029564.jpg](https://solarsystem.nasa.gov/images/casJPGBrowseS31/W00029564.jpg) 
+
+![https://solarsystem.nasa.gov/images/casJPGFullS38/W00042794.jpg](https://solarsystem.nasa.gov/images/casJPGFullS38/W00042794.jpg)
 
 ![https://solarsystem.nasa.gov/images/casJPGFullS47/W00053774.jpg](https://solarsystem.nasa.gov/images/casJPGFullS47/W00053774.jpg) 
 
