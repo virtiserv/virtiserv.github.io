@@ -18,7 +18,12 @@ mathjax: true
 # Norris Lake TN [wiki](https://en.wikipedia.org/wiki/Norris_Dam)
 
 
-<img   alt="OPERA_L2_RTC-S1_T048-101166-IW1_20261129T233033Z_20261130T040441Z_S1D_30_v1 0_BROWSE" src="https://github.com/user-attachments/assets/2b79428a-2022-47c9-af4a-737cd5456adc" />
+2026-11-19 20:36 [@gatech @nasa-jpl](https://search.earthdata.nasa.gov/search/granules?p=C2076090826-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4425214888-LPCLOUD&q=ecostress&sb[0]=-83.97098%2C36.28521%2C-83.74819%2C36.29131&lat=36.519078449999995&long=-83.72066972166392&zoom=9.71387748200826)
+<img   alt="ECOv002_L2T_LSTE_47488_006_17SKA_20261119T203604_0713_01_height" src="https://github.com/user-attachments/assets/6df74afd-cad8-40eb-808f-6a472440d0e9" />
+
+<img alt="ECOv002_L2T_LSTE_47523_007_17SKA_20261122T030757_0713_01_water" src="https://github.com/user-attachments/assets/7a0879cf-e05f-4342-80f7-85320480ac90" />
+
+<a href="https://github.com/user-attachments/assets/2b79428a-2022-47c9-af4a-737cd5456adc"><img   alt="OPERA_L2_RTC-S1_T048-101166-IW1_20261129T233033Z_20261130T040441Z_S1D_30_v1 0_BROWSE" src="https://github.com/user-attachments/assets/2b79428a-2022-47c9-af4a-737cd5456adc" /></a>
 
 @asfadmin S1D_IW_GRDH_1SDV_20261129T233019_20261129T233044_005689_00AED8_8618
 <img  alt="image" src="https://github.com/user-attachments/assets/0fc0ce15-0447-4958-a884-484dff364deb" />
