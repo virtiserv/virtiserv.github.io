@@ -14,6 +14,11 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+
+---
+
+[@usgs @deptofwar _Old Equipment Inventory_ Cassini - _FiLES_https://solarsystem.nasa.gov/downloads/download_6756_1796501297.zip @disney](https://solarsystem.nasa.gov/downloads/download_6756_1796501297.zip)
+
 [@nasa-pds @cityoflosangeles https://solarsystem.nasa.gov/cassini-raw-images/](https://solarsystem.nasa.gov/cassini-raw-images/)
 @nasa-jpl after a mission is over, like this one says it crashed, what else is there to do ? I was told to go through the pics [@USSF-ORBiT](https://www.spaceforce.mil/) videos said look for anomalies in assigned taskd . . . so [@nasa @whitehouse](https://www.whitehouse.gov/videos/thanks-to-president-trump-nasa-is-back-and-americans-will-pioneer-the-next-generation-of-space-%F0%9F%87%BA%F0%9F%87%B8/) we still stop by [https://solarsystem.nasa.gov/cassini-raw-images/](https://solarsystem.nasa.gov/cassini-raw-images/) // [@NASA Announces Bold Science Initiatives for America’s Golden Age Summit](https://www.nasa.gov/news-release/nasa-announces-bold-science-initiatives-for-americas-golden-age-summit/) // [@nasa-jpl @meta A former NASA contractor admitted to federal investigators that he stole a wheel from a lunar rover and tried to sell it on Facebook](https://www.facebook.com/kfxkfox51/videos/a-former-nasa-contractor-admitted-to-federal-investigators-that-he-stole-a-wheel/1170270932540407/) - [Cassini: The Grand Finale](https://science.nasa.gov/mission/cassini/grand-finale/overview/) //// [@ESA Cassini plunges into Saturn’s atmosphere!](https://web.archive.org/web/20251017150429/https://www.esa.int/kids/en/learn/Our_Universe/Planets_and_moons/Cassini_plunges_into_Saturn_s_atmosphere) @
 
