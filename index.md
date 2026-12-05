@@ -31,7 +31,7 @@ OBJECT                 = MISSION
     MISSION_START_DATE = 2005-08-12
     MISSION_STOP_DATE  = UNK
     MISSION_ALIAS_NAME = "MRO"
-    MISSION_DESC       = "
+    MISSION_DESC       = ""
     
   Mission Overview
   ================
