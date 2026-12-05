@@ -18,7 +18,7 @@ mathjax: true
 # Norris Lake TN [wiki](https://en.wikipedia.org/wiki/Norris_Dam)
 
 
-[@nasa-jpl @eosdis-nasa @landsat `8` ladsweb.modaps.eosdis.nasa.gov/stream/map#map=11.61/-9334391.58/4341411.40&layers=AQV202610_rgb_20261201_landsat:1.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=11.61/-9334391.58/4341411.40&layers=AQV202610_rgb_20261201_landsat:1.00:default) //// [`files` @nasa](https://ladsweb.modaps.eosdis.nasa.gov/stream/archive/2026/335/LC08_L1TP_019035_20261201_20261201_02_RT?version=AQV202610)
+[@nasa-jpl @eosdis-nasa @landsat `8` ladsweb.modaps.eosdis.nasa.gov/stream/map#map=11.61/-9334391.58/4341411.40&layers=AQV202610_rgb_20261201_landsat:1.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=11.61/-9334391.58/4341411.40&layers=AQV202610_rgb_20261201_landsat:1.00:default) //// [`files` @nasa](https://ladsweb.modaps.eosdis.nasa.gov/stream/archive/2026/335/LC08_L1TP_019035_20261201_20261201_02_RT?version=AQV202610) /// [@ESA i wanna learn to get files earth.esa.int/eogateway/missions/landsat-8#instruments-section](https://earth.esa.int/eogateway/missions/landsat-8#instruments-section) Landsat 8 Launch: February 11, 2013 [@USGS usgs.gov/landsat-missions/landsat-8](https://www.usgs.gov/landsat-missions/landsat-8)
 <img  alt="image" src="https://github.com/user-attachments/assets/82e05882-665c-410e-810d-9185d29b2974" />
 
 
