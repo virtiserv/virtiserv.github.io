@@ -17,6 +17,12 @@ mathjax: true
 
 ---
 
+## Falcon 9 Impact!
+[@nasa-pds](https://www.nasa.gov/wp-content/uploads/2021/07/falcon9_crewdragon_launch_weather_criteria_fact_sheet.pdf) I have to comment on some mars images that indicate impact marks. I found the images inside [DataRelease78](https://pds-imaging.jpl.nasa.gov/volumes/mro/release78.html), the story below is about a [SpaceX Falcon 9](https://www.spacex.com/vehicles/falcon-9) rocket that hit the [Lunar surface](https://science.nasa.gov/moon/daily-moon-guide/) at the [Speed of sound](https://www.grc.nasa.gov/www/k-12/BGP/sound.html) [[1](https://www.facebook.com/StarTalk/videos/understanding-the-speed-of-sound-/3075689179301223/)] and a new crater formed. I am not monitoring mars at that level of sensitivity, @nasa-jpl but I recall it was a part of my [instruction packet @nasa-jpl @nasa-pds](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT) [#MARSiMPACTEvidence](#MARSiMPACTEvidence)
+
+[@NASA-JPL Ella Mai uses an lrad but goes on dates with ball players I'm confused on her too @deptofwar lroc.im-ldi.com/images/1499](https://lroc.im-ldi.com/images/1499) The box in the center of the image highlights two small craters; the lower crater formed on August 5th (6:35 UTC) when a SpaceX Falcon 9 upper stage, impacted the Moon.Using estimated latitude-longitude impact coordinates provided by the NASA JPL Center for Near-Earth Object Studies (CNEOS) Solar System Dynamics (SSD), the Korea Aerospace Research Institute (KARI) Korea Pathfinder Lunar Orbiter (KPLO, also known as Danuri) mission operations team planned a sequence of images to search for the newly formed impact crater. A few hours after the impact event, Danuri was commanded to point the high-resolution LUTI camera at the predicted site and acquire an image. A few hours later, the KARI team received the image and compared it to images acquired before the impact. And there it was, a new crater on the Moon! /// /_NewS]_ [Dead SpaceX Rocket To Smash Into The Moon On Wednesday - Forbes.com Jul 31, 2026](https://www.forbes.com/sites/jamiecartereurope/2026/07/31/dead-spacex-rocket-to-smash-into-the-moon-on-wednesday/)  // [SpaceX Falcon 9 rocket stage to crash into Moon at seven times the speed of sound - jpost.com](https://www.jpost.com/science/space/article-904445)
+The impact will occur on the side of the Moon facing Earth and could raise a cloud of dust and rock fragments that may remain visible through sensitive telescopes for several minutes
+![https://lroc.im-ldi.com/ckeditor_assets/pictures/1611/content_01_M1541091337R.map.str01.crop1300.center.png](https://lroc.im-ldi.com/ckeditor_assets/pictures/1611/content_01_M1541091337R.map.str01.crop1300.center.png)
 
 ### Apollo 17 Remains Unchallenged After Fifty Years
 [lroc.im-ldi.com/images/1278](https://lroc.im-ldi.com/images/1278)
@@ -25,6 +31,38 @@ mathjax: true
 ## [First to See the Farside🌕](https://lroc.im-ldi.com/images/1390)
 [LRO](https://science.nasa.gov/mission/lro/) // [LROC](https://lroc.im-ldi.com/about/objectives)
 ![https://lroc.im-ldi.com/ckeditor_assets/pictures/709/content_AS08-13-2329x2.1100pixelc.png](https://lroc.im-ldi.com/ckeditor_assets/pictures/709/content_AS08-13-2329x2.1100pixelc.png)
+
+<embed height="300" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/899207614&amp;color=%2379f281&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=true" width="100%" />
+
+## Ella Mai::Not Another Love song
+
+# MARSiMPACTEvidence
+### Index of /PDS/EXTRAS/RDR/ESP/ORB_093600_093699/ESP_093627_2130/ @nasa-pds
+@ajcnews tell Lana I'm healing and I'm cool on my end
+![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093600_093699/ESP_093627_2130/ESP_093627_2130_MIRB.abrowse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093600_093699/ESP_093627_2130/ESP_093627_2130_MIRB.abrowse.jpg)
+
+[@nasa hirise-pds.lpl.arizona.edu/PDS/EXTRAS/ANAGLYPH/ESP/ORB_093600_093699/ESP_093627_2130_ESP_094062_2130/ESP_093627_2130_ESP_094062_2130_RED.browse.png](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/ANAGLYPH/ESP/ORB_093600_093699/ESP_093627_2130_ESP_094062_2130/ESP_093627_2130_ESP_094062_2130_RED.browse.png)
+![@deptofwar @ussf-orbit hi rashard reporting an anomolie @asulibraries @nasa-jpl hi @blackgirlscode https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/ANAGLYPH/ESP/ORB_093600_093699/ESP_093627_2130_ESP_094062_2130/ESP_093627_2130_ESP_094062_2130_RED.browse.png](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/ANAGLYPH/ESP/ORB_093600_093699/ESP_093627_2130_ESP_094062_2130/ESP_093627_2130_ESP_094062_2130_RED.browse.png) 
+
+<img   alt="image" src="https://github.com/user-attachments/assets/30cc11e4-47fb-4579-b239-82f0023cdf6f" />
+
+
+<img   alt="image" src="https://github.com/user-attachments/assets/920ee189-6680-42d2-a3e2-0954c671cca9" />
+
+![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093600_093699/ESP_093627_2130/ESP_093627_2130_RGB.NOMAP.browse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093600_093699/ESP_093627_2130/ESP_093627_2130_RGB.NOMAP.browse.jpg) 
+
+
+[https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093600_093699/ESP_093627_2130/ESP_093627_2130_MIRB.browse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093600_093699/ESP_093627_2130/ESP_093627_2130_MIRB.browse.jpg) 
+
+<img alt="image" src="https://github.com/user-attachments/assets/88143fb4-ae80-4218-994f-487b54080949" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/db500340-f580-4702-8eca-f899982a50f8" />
+
+![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093600_093699/ESP_093627_2130/ESP_093627_2130_IRB.NOMAP.browse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093600_093699/ESP_093627_2130/ESP_093627_2130_IRB.NOMAP.browse.jpg) 
+
+<img alt="image" src="https://github.com/user-attachments/assets/6e526e96-e021-411c-b7ec-4fcc3ee39557" />
+
+![https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093600_093699/ESP_093627_2130/ESP_093627_2130_COLOR.browse.jpg](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093600_093699/ESP_093627_2130/ESP_093627_2130_COLOR.browse.jpg) 
 
 <img  alt="ezgif @disney someone in cellular lrad shit told me that someone there always needs new pics so here , don't expect it daily @usgs @deptofwar com-gif-maker" src="https://github.com/user-attachments/assets/eff0acc4-f2b9-4ae4-9989-a236d73bb81b" />
 
