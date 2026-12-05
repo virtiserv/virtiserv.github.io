@@ -16,6 +16,13 @@ mathjax: true
 
 ## [mars](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT)
 
+
+NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Left Hazard Avoidance Camera A.
+
+This image was acquired on Oct. 23, 2026 (Sol 2017) at the local mean solar time of 15:23:55.
+
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02017/ids/edr/browse/fcam/FLF_2017_0846009372_036ECM_N0920000FHAZ00215_01_275J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02017/ids/edr/browse/fcam/FLF_2017_0846009372_036ECM_N0920000FHAZ00215_01_275J01_1200.jpg) 
+
 This image was acquired on Jan. 27, 2022 (Sol 334) at the local mean solar time of 11:28 [@nasa-pds @blackgirlscode](https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_0334_0696587292_113EBY_N0090178NCAM03334_13_0LLJ).
 ![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/00334/ids/edr/browse/ncam/NLF_0334_0696587292_113EBY_N0090178NCAM03334_09_0LLJ01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/00334/ids/edr/browse/ncam/NLF_0334_0696587292_113EBY_N0090178NCAM03334_09_0LLJ01_1200.jpg) 
 
