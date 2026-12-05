@@ -16,7 +16,9 @@ mathjax: true
 
 
 # Norris Lake TN [wiki](https://en.wikipedia.org/wiki/Norris_Dam)
-[LibraryOFCongress](https://www.loc.gov/item/2008675455/)
+[LibraryOFCongress](https://www.loc.gov/item/2008675455/) = [60 results containing "United States--Tennessee--Anderson County--Norris Dam."](https://www.loc.gov/pictures/related/?fi=subject&q=United%20States--Tennessee--Anderson%20County--Norris%20Dam.)
+
+![https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00600/8e00647v.jpg](https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00600/8e00647v.jpg)
 
 ![https://tile.loc.gov/storage-services/service/pnp/fsa/8d05000/8d05400/8d05452v.jpg](https://tile.loc.gov/storage-services/service/pnp/fsa/8d05000/8d05400/8d05452v.jpg) 
 <a href="https://github.com/user-attachments/assets/1a70ab65-f767-4dfb-9bac-9852e8a70e8f"><img   alt="2026-11-24-00_00_2026-11-24-23_59_Sentinel-2_L2A_Moisture_index" src="https://github.com/user-attachments/assets/1a70ab65-f767-4dfb-9bac-9852e8a70e8f" /></a>
