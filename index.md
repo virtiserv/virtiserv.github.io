@@ -15,13 +15,19 @@ mathjax: true
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 [@nasa-pds @cityoflosangeles https://solarsystem.nasa.gov/cassini-raw-images/](https://solarsystem.nasa.gov/cassini-raw-images/)
-@nasa-jpl after a mission is over, like this one says it crashed, what else is there to do ? I was told to go through the pics @USSF-ORBiT videos said look for anomalies in assigned taskd . . . @so @nasa @whitehouse we still stop by [https://solarsystem.nasa.gov/cassini-raw-images/](https://solarsystem.nasa.gov/cassini-raw-images/)
+@nasa-jpl after a mission is over, like this one says it crashed, what else is there to do ? I was told to go through the pics [@USSF-ORBiT](https://www.spaceforce.mil/) videos said look for anomalies in assigned taskd . . . so [@nasa @whitehouse](https://www.whitehouse.gov/videos/thanks-to-president-trump-nasa-is-back-and-americans-will-pioneer-the-next-generation-of-space-%F0%9F%87%BA%F0%9F%87%B8/) we still stop by [https://solarsystem.nasa.gov/cassini-raw-images/](https://solarsystem.nasa.gov/cassini-raw-images/) // [@NASA Announces Bold Science Initiatives for America’s Golden Age Summit](https://www.nasa.gov/news-release/nasa-announces-bold-science-initiatives-for-americas-golden-age-summit/) // [@nasa-jpl @meta A former NASA contractor admitted to federal investigators that he stole a wheel from a lunar rover and tried to sell it on Facebook](https://www.facebook.com/kfxkfox51/videos/a-former-nasa-contractor-admitted-to-federal-investigators-that-he-stole-a-wheel/1170270932540407/) - [Cassini: The Grand Finale](https://science.nasa.gov/mission/cassini/grand-finale/overview/) //// [@ESA Cassini plunges into Saturn’s atmosphere!](https://web.archive.org/web/20251017150429/https://www.esa.int/kids/en/learn/Our_Universe/Planets_and_moons/Cassini_plunges_into_Saturn_s_atmosphere) @
+
 <img  alt="image" src="https://github.com/user-attachments/assets/de2d40eb-601e-4630-9c07-e4f38b557ec5" />
 
 
 ![https://solarsystem.nasa.gov/images/casJPGBrowseS31/W00029564.jpg](https://solarsystem.nasa.gov/images/casJPGBrowseS31/W00029564.jpg) 
 
+[@nasa-jpl en.wikipedia.org/wiki/Cassini_retirement](https://en.wikipedia.org/wiki/Cassini_retirement)
+_The Cassini space probe was deliberately disposed of via a controlled fall into Saturn's atmosphere on September 15, 2017, ending its nearly two-decade-long mission.[1][2][3][4] This method was chosen to prevent biological contamination of any of the moons of Saturn now thought to offer potentially habitable environments.[5] Factors that influenced the mission end method included the amount of rocket fuel left, 33 kg (73 lb) of plutonium-238, the health of the spacecraft, and funding for operations on Earth.[6]_
+
 ![https://solarsystem.nasa.gov/images/casJPGFullS38/W00042794.jpg](https://solarsystem.nasa.gov/images/casJPGFullS38/W00042794.jpg)
+
+![https://upload.wikimedia.org/wikipedia/commons/2/28/Animation_of_Cassini%27s_Grand_Finale.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled](https://upload.wikimedia.org/wikipedia/commons/2/28/Animation_of_Cassini%27s_Grand_Finale.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled) 
 
 ![https://solarsystem.nasa.gov/images/casJPGFullS47/W00053774.jpg](https://solarsystem.nasa.gov/images/casJPGFullS47/W00053774.jpg) 
 
