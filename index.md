@@ -14,6 +14,13 @@ mathjax: true
 
 <iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
+
+# Norris Lake TN
+
+<img   alt="image" src="https://github.com/user-attachments/assets/20058cdd-ab2a-4215-9f3d-c0ce4e888952" />
+
+![https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/%22A_group_showing_some_of_the_men_working_at_Norris_Dam.%22_-_NARA_-_532717.tif/lossy-page1-1920px-%22A_group_showing_some_of_the_men_working_at_Norris_Dam.%22_-_NARA_-_532717.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/%22A_group_showing_some_of_the_men_working_at_Norris_Dam.%22_-_NARA_-_532717.tif/lossy-page1-1920px-%22A_group_showing_some_of_the_men_working_at_Norris_Dam.%22_-_NARA_-_532717.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+
 ## [mars](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT)
 [@WHiTEHOUSE @BLACKGiRLSCODE @HULU @DiSNEY @FORATLANTA @AJCNEWS @NEWSHOUR hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT ](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT)
 ```fortran
