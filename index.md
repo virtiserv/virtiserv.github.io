@@ -19,7 +19,7 @@ mathjax: true
 
 ![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/00334/ids/edr/browse/ncam/NLF_0334_0696587292_113EBY_N0090178NCAM03334_09_0LLJ01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/00334/ids/edr/browse/ncam/NLF_0334_0696587292_113EBY_N0090178NCAM03334_09_0LLJ01_1200.jpg) 
 
-![https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_0334_0696587292_113EBY_N0090178NCAM03334_13_0LLJ](https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_0334_0696587292_113EBY_N0090178NCAM03334_13_0LLJ)
+![https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_0334_0696587292_113EBY_N0090178NCAM03334_13_0LLJ](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/00334/ids/edr/browse/ncam/NLF_0334_0696587292_113EBY_N0090178NCAM03334_13_0LLJ01_1200.jpg)
 
 <div class="tupperware">
 	
