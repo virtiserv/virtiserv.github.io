@@ -18,6 +18,14 @@ mathjax: true
 ---
 
 
+### Apollo 17 Remains Unchallenged After Fifty Years
+[lroc.im-ldi.com/images/1278](https://lroc.im-ldi.com/images/1278)
+![https://lroc.im-ldi.com/ckeditor_assets/pictures/1241/content_AS17-134-20382_thumb.jpg](https://lroc.im-ldi.com/ckeditor_assets/pictures/1241/content_AS17-134-20382_thumb.jpg)
+
+## [First to See the Farside🌕](https://lroc.im-ldi.com/images/1390)
+[LRO](https://science.nasa.gov/mission/lro/) // [LROC](https://lroc.im-ldi.com/about/objectives)
+![https://lroc.im-ldi.com/ckeditor_assets/pictures/709/content_AS08-13-2329x2.1100pixelc.png](https://lroc.im-ldi.com/ckeditor_assets/pictures/709/content_AS08-13-2329x2.1100pixelc.png)
+
 <img  alt="ezgif @disney someone in cellular lrad shit told me that someone there always needs new pics so here , don't expect it daily @usgs @deptofwar com-gif-maker" src="https://github.com/user-attachments/assets/eff0acc4-f2b9-4ae4-9989-a236d73bb81b" />
 
 [@usgs @deptofwar _Old Equipment Inventory_ Cassini - _FiLES_https://solarsystem.nasa.gov/downloads/download_6756_1796501297.zip @disney](https://solarsystem.nasa.gov/downloads/download_6756_1796501297.zip)
