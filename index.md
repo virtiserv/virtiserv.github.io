@@ -16,6 +16,12 @@ mathjax: true
 
 
 # Norris Lake TN [wiki](https://en.wikipedia.org/wiki/Norris_Dam)
+[LibraryOFCongress](https://www.loc.gov/item/2008675455/)
+
+![https://tile.loc.gov/storage-services/service/pnp/fsa/8d05000/8d05400/8d05452v.jpg](https://tile.loc.gov/storage-services/service/pnp/fsa/8d05000/8d05400/8d05452v.jpg) 
+<a href="https://github.com/user-attachments/assets/1a70ab65-f767-4dfb-9bac-9852e8a70e8f"><img   alt="2026-11-24-00_00_2026-11-24-23_59_Sentinel-2_L2A_Moisture_index" src="https://github.com/user-attachments/assets/1a70ab65-f767-4dfb-9bac-9852e8a70e8f" /></a>
+
+<img  alt="image" src="https://github.com/user-attachments/assets/2c07c229-46df-4e8d-a1db-0c7375b912ca" />
 
 <img alt="ezgif com-resize" src="https://github.com/user-attachments/assets/e9e70750-d9e8-4461-b4f2-e5ced510cd77" />
 
