@@ -33,6 +33,10 @@ Thank you, LA. Let’s get to work.</p>&mdash; Nithya Raman (@nithyavraman) @cit
 [@cityoflosangeles  @nasa-jpl https://eol.jsc.nasa.gov/ExplorePhotos/?mrf=ISS072-E-124393](https://eol.jsc.nasa.gov/ExplorePhotos/?mrf=ISS072-E-124393) @blackgirlscode
 <img alt="image" src="https://github.com/user-attachments/assets/2034f9ec-0c73-43ff-8e4c-df35aaea70d4" />
 
+[https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS072&roll=E&frame=124415 @StateOFCalifornia ](https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS072&roll=E&frame=124415)
+[@la-county-isd @nasa @nasa-jpl https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS072&roll=E&frame=124390](https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS072&roll=E&frame=124390)
+<img  alt="ISS072-E-124393" src="https://github.com/user-attachments/assets/bc31c94b-4eb9-4af2-9bc3-655829b05dc2" />
+
 @CiTYOFLOSANGELES @DEPTOFWAR remember this may just be the result of a man made drought [In California, sea level rose 4 inches from 1970 to present.](https://earth.gov/sealevel/us/national-sea-level-explorer/?state=CA&scope=section_1) /// [http://sealevel.nasa.gov/ipcc-ar6-sea-level-projection-tool?type=global](http://sealevel.nasa.gov/ipcc-ar6-sea-level-projection-tool?type=global)
 <img alt="image" src="https://github.com/user-attachments/assets/1aa82e15-ab4f-40b9-9b5b-5d52a8b744de" />
 
