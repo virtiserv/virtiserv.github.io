@@ -17,6 +17,10 @@ mathjax: true
 
 # Norris Lake TN [wiki](https://en.wikipedia.org/wiki/Norris_Dam)
 
+[Harmonized Landsat/Sentinel-2 Reflectance Dataset @do-doi](https://d1nklfio7vscoe.cloudfront.net/s3-2d2df3a34830d5223d1e9547cd713408/lp-prod-public.s3.us-west-2.amazonaws.com/documents/HLS_ATBD_V15_provisional.pdf?A-userid=None&Expires=1796434021&Signature=G4frSkPgKt-~CzGDKvzivGwGxHvhP4W-WVvFuo39GIE2Kk1rmpopPeywU2Rjc5xQMTFRpQoLd9iv5WA2b8RbyISxGGyvNwXoq5cqWZXIHTSv1xHrUMFJ0PaXFgZh6RCqk8QUd7YJqQA4KZre5NqOiOL0egODrTpD1zgptfKaK1F34VGCHD8kSQBQCKaXfdAQUIykNCtFc1LBtEDiTQ3vmYWb1grVNetNuEO0nSda405qnNF~cHdsZUyvny3fnQHh9IIvD1-0exJhkU8FhZ27~VX9xYfp-788rfjgud2eC2OsRnNlFnBPLx-EXfb2NTCIuggr80sCp-sVoF4K8-WJ4w__&Key-Pair-Id=K1OG4NAO20JA0)
+2026-12-01 16:11 @ESA @LANDSAT HLS.L30.T17SKA.2026335T161140.v2.0
+<img alt="HLS L30 T17SKA 2026335T161140 v2 0 (1)" src="https://github.com/user-attachments/assets/e1c6bf88-fcb9-4d64-b4ac-a353fd626e44" />
+
 
 [@nasa-jpl @eosdis-nasa @landsat `8` ladsweb.modaps.eosdis.nasa.gov/stream/map#map=11.61/-9334391.58/4341411.40&layers=AQV202610_rgb_20261201_landsat:1.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=11.61/-9334391.58/4341411.40&layers=AQV202610_rgb_20261201_landsat:1.00:default) //// [`files` @nasa](https://ladsweb.modaps.eosdis.nasa.gov/stream/archive/2026/335/LC08_L1TP_019035_20261201_20261201_02_RT?version=AQV202610) /// [@ESA i wanna learn to get files earth.esa.int/eogateway/missions/landsat-8#instruments-section](https://earth.esa.int/eogateway/missions/landsat-8#instruments-section) Landsat 8 Launch: February 11, 2013 [@USGS usgs.gov/landsat-missions/landsat-8](https://www.usgs.gov/landsat-missions/landsat-8)
 <img  alt="image" src="https://github.com/user-attachments/assets/82e05882-665c-410e-810d-9185d29b2974" />
