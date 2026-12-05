@@ -17,6 +17,7 @@ mathjax: true
 
 # Norris Lake TN [wiki](https://en.wikipedia.org/wiki/Norris_Dam)
 
+<img alt="ezgif com-resize" src="https://github.com/user-attachments/assets/e9e70750-d9e8-4461-b4f2-e5ced510cd77" />
 
 2026-11-19 20:36 [@gatech @nasa-jpl](https://search.earthdata.nasa.gov/search/granules?p=C2076090826-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4425214888-LPCLOUD&q=ecostress&sb[0]=-83.97098%2C36.28521%2C-83.74819%2C36.29131&lat=36.519078449999995&long=-83.72066972166392&zoom=9.71387748200826)
 <img   alt="ECOv002_L2T_LSTE_47488_006_17SKA_20261119T203604_0713_01_height" src="https://github.com/user-attachments/assets/6df74afd-cad8-40eb-808f-6a472440d0e9" />
