@@ -17,6 +17,13 @@ mathjax: true
 
 # Norris Lake TN [wiki](https://en.wikipedia.org/wiki/Norris_Dam)
 
+
+The [Shuttle Radar Topography](https://www.earthdata.nasa.gov/data/instruments/srtm) Mission produced the most complete, highest-resolution digital elevation model of the Earth. The project was a joint endeavor of NASA, the National Geospatial-Intelligence Agency, and the German and Italian Space Agencies and flew in February 2000 - [https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2005RG000183](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2005RG000183)  // [https://www.jpl.nasa.gov/images/pia01321-onboard-view-space-shuttle-endeavour/](https://www.jpl.nasa.gov/images/pia01321-onboard-view-space-shuttle-endeavour/)
+[N36W084 SRTMGL1 2](https://search.earthdata.nasa.gov/search/granules/granule-details?p=C2763266360-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G2821077476-LPCLOUD&sb[0]=-83.97098%2C36.28521%2C-83.74819%2C36.29131&ff=Available%20in%20Earthdata%20Cloud!Map%20Imagery&lat=36.5&long=-83.47372490546219&zoom=9.385869520864187)
+<img  alt="N36W084 SRTMGL1 2" src="https://github.com/user-attachments/assets/7f950fa0-ad4b-482a-b3c0-b5e9f6a0b516" />
+![https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA01321.jpg](https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA01321.jpg)
+
+
 [Harmonized Landsat/Sentinel-2 Reflectance Dataset @do-doi](https://d1nklfio7vscoe.cloudfront.net/s3-2d2df3a34830d5223d1e9547cd713408/lp-prod-public.s3.us-west-2.amazonaws.com/documents/HLS_ATBD_V15_provisional.pdf?A-userid=None&Expires=1796434021&Signature=G4frSkPgKt-~CzGDKvzivGwGxHvhP4W-WVvFuo39GIE2Kk1rmpopPeywU2Rjc5xQMTFRpQoLd9iv5WA2b8RbyISxGGyvNwXoq5cqWZXIHTSv1xHrUMFJ0PaXFgZh6RCqk8QUd7YJqQA4KZre5NqOiOL0egODrTpD1zgptfKaK1F34VGCHD8kSQBQCKaXfdAQUIykNCtFc1LBtEDiTQ3vmYWb1grVNetNuEO0nSda405qnNF~cHdsZUyvny3fnQHh9IIvD1-0exJhkU8FhZ27~VX9xYfp-788rfjgud2eC2OsRnNlFnBPLx-EXfb2NTCIuggr80sCp-sVoF4K8-WJ4w__&Key-Pair-Id=K1OG4NAO20JA0)
 2026-12-01 16:11 @ESA @LANDSAT HLS.L30.T17SKA.2026335T161140.v2.0
 <img alt="HLS L30 T17SKA 2026335T161140 v2 0 (1)" src="https://github.com/user-attachments/assets/e1c6bf88-fcb9-4d64-b4ac-a353fd626e44" />
