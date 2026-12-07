@@ -20,8 +20,9 @@ mathjax: true
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A282331451&color=%2300b2ff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/iamhermusic" title="H.E.R." target="_blank" style="color: #cccccc; text-decoration: none;">H.E.R.</a> · <a href="https://soundcloud.com/iamhermusic/v1-03-facts" title="Facts" target="_blank" style="color: #cccccc; text-decoration: none;">Facts</a></div>
 
 
-@deptofwar if @nasa-jpl said I have to do it for them because I did it for Jehovah, can I have a female soldier partner to distribute military propaganda ? [@whitehouse](https://www.whitehouse.gov/administration/donald-j-trump/)
-[Annie](https://archive.org/details/vts-01-1_20240123) 
+## [@deptofwar](https://www.war.gov/News/)
+... if [@nasa-jpl](https://www.jpl.nasa.gov/deep-space-network-now/) said I have to do it for them because I did it for Jehovah, can I have a female soldier partner to distribute military propaganda ? [@whitehouse](https://www.whitehouse.gov/administration/donald-j-trump/)
+[Annie](https://archive.org/details/vts-01-1_20240123) /// [https://www.war.gov/News/](https://www.war.gov/News/)
 
 <img   alt="image" src="https://github.com/user-attachments/assets/3a8744ee-cb89-4aee-80a0-1ea10bc2b772" />
 
