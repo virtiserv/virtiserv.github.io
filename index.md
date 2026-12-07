@@ -5,6 +5,8 @@ mathjax: true
 
 {% include hgroup.md %}
 
+![https://mars.nasa.gov/msl-raw-images/msss/05094/mcam/5094MR1103670012602859E01_DXXX.jpg](https://mars.nasa.gov/msl-raw-images/msss/05094/mcam/5094MR1103670012602859E01_DXXX.jpg)
+
 ![https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794478EDR_S1270468NCAM00594M_.JPG](https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794478EDR_S1270468NCAM00594M_.JPG)
 
 <iframe title="Power 106" height="200" width="100%" src="https://www.iheart.com/live/power-106-6045/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
