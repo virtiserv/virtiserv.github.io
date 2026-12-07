@@ -21,7 +21,7 @@ mathjax: true
 
 
 
-## rashardmro.tumblr.com/ [Visit\](https://rashardmro.tumblr.com/)
+## rashardmro.tumblr.com/ [Visit\]](https://rashardmro.tumblr.com/)
 <img   alt="image [Visit @nasa-pds @nasa-jpl @disney](https://rashardmro.tumblr.com/)" src="https://github.com/user-attachments/assets/3de1e5ad-1366-42c8-a359-d40886c85cac" />
 
 
