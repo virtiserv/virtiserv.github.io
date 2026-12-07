@@ -5,7 +5,14 @@ mathjax: true
 
 {% include hgroup.md %}
 
-[https://asimov.msss.com/mars_images/moc/themes/CYDONIA.html ](https://asimov.msss.com/mars_images/moc/themes/CYDONIA.html)
+
+![https://www.cisa.gov/sites/default/files/images/SVG/header_logo_tagline_update.svg](https://www.cisa.gov/sites/default/files/images/SVG/header_logo_tagline_update.svg)
+[https://www.cisa.gov/](https://www.cisa.gov/) @cisagov yo I don't know a lot, but I'm really embarrassed because you guys knew me [before](https://www.dance411.com/) @nasa-jpl ppl just don't know how to take me  @foratlanta
+
+<img  alt="image" src="https://github.com/user-attachments/assets/bea0a9e9-6214-44c1-8709-5b9d9029d566" />
+
+
+[asimov.msss.com/mars_images/moc/themes/CYDONIA.html ](https://asimov.msss.com/mars_images/moc/themes/CYDONIA.html)
 <img  alt="image" src="https://github.com/user-attachments/assets/3dd0d4c2-6b9a-4b2c-aae3-a928914a2eb1" />
 
 
