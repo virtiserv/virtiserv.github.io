@@ -5,6 +5,9 @@ mathjax: true
 
 {% include hgroup.md %}
 
+
+![https://mars.nasa.gov/msl-raw-images/msss/05094/mcam/5094MR1103660002602858E01_DXXX.jpg](https://mars.nasa.gov/msl-raw-images/msss/05094/mcam/5094MR1103660002602858E01_DXXX.jpg) 
+
 ![https://mars.nasa.gov/msl-raw-images/msss/05094/mcam/5094MR1103670012602859E01_DXXX.jpg](https://mars.nasa.gov/msl-raw-images/msss/05094/mcam/5094MR1103670012602859E01_DXXX.jpg)
 
 ![https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794478EDR_S1270468NCAM00594M_.JPG](https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794478EDR_S1270468NCAM00594M_.JPG)
