@@ -20,6 +20,24 @@ mathjax: true
 <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A282331451&color=%2300b2ff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/iamhermusic" title="H.E.R." target="_blank" style="color: #cccccc; text-decoration: none;">H.E.R.</a> · <a href="https://soundcloud.com/iamhermusic/v1-03-facts" title="Facts" target="_blank" style="color: #cccccc; text-decoration: none;">Facts</a></div>
 
 
+@deptofwar if @nasa-jpl said I have to do it for them because I did it for Jehovah, can I have a female soldier partner to distribute military propaganda ? [@whitehouse](https://www.whitehouse.gov/administration/donald-j-trump/)
+[Annie](https://archive.org/details/vts-01-1_20240123) 
+
+<img   alt="image" src="https://github.com/user-attachments/assets/3a8744ee-cb89-4aee-80a0-1ea10bc2b772" />
+
+
+[@cbs-news-data @doug-newman-nasa @latimes](https://github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf)
+[@nfl github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf](https://github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf)
+<img alt="image" src="https://github.com/user-attachments/assets/77306d80-6138-44ae-a790-3d9032100153" />
+
+
+
+## Dear Miss Taylor @hulu
+### [bubblegumpop01.tumblr.com/](https://bubblegumpop01.tumblr.com/)
+I was using the word bubblegum pop as a naming convention for the girls I made friends with in the studio  a few doors down @ajcnews @foratlanta it became a trend in some niche and I know there are pornographic links and wanna clear that I am no9t involved and any @blackgirlscode that know normani and ask and also send @deptofwar [Pete Hegseth](https://www.war.gov/About/Biographies/Biography/article/4040890/hon-pete-hegseth/) a note about my behavior @citoflosangeles @tumblr [bubblegumpop01.tumblr.com/](https://bubblegumpop01.tumblr.com/)
+
+<img  alt="image" src="https://github.com/user-attachments/assets/0983c496-c92d-4884-81f4-3c1a03a4b988" />
+
 
 ## rashardmro.tumblr.com/ [Visit\]](https://rashardmro.tumblr.com/)
 <img   alt="image [Visit @nasa-pds @nasa-jpl @disney](https://rashardmro.tumblr.com/)" src="https://github.com/user-attachments/assets/3de1e5ad-1366-42c8-a359-d40886c85cac" />
