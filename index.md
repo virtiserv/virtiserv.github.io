@@ -5,9 +5,7 @@ mathjax: true
 
 {% include hgroup.md %}
 
-[@NASA-PDS W13_094186_1252_XI_54S109W IMG ](https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_5626/extras/browse/W13_094186_1252_XI_54S109W.IMG.jpeg)
 
-<img alt="W13_094186_1252_XI_54S109W IMG" src="https://github.com/user-attachments/assets/3857bb71-90ef-4b9d-86df-2d63bd9fa63f" />
 
 ## Mars [DataRelease79](https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_5585/extras/browse/)
 @nasa-pds this is its file hierchy `planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_5585/extras/browse/`  it has not finished compiling the images yet @deptofwar the pics are late @doug-newman-nasa @ajcnews [LanaJHARRiS @stateofcalifornia @NewYorkCityCouncil](https://www.tiktok.com/@lanajharris/video/7098335979173465386) @whitehouse @cisagov @fbicyber @foratlanta @blackgirlscode @hulu now you pushing me @bbc @disney
@@ -22,6 +20,13 @@ mathjax: true
 
 [@nasa-pds @ucla @nasa planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_5626/extras/browse](https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_5626/extras/browse)
 <img width="500" height="241" alt="image" src="https://github.com/user-attachments/assets/35971346-3dd6-464f-973c-a0d3a8857a56" />
+
+
+
+[@NASA-PDS W13_094186_1252_XI_54S109W IMG ](https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_5626/extras/browse/W13_094186_1252_XI_54S109W.IMG.jpeg)
+
+<img alt="W13_094186_1252_XI_54S109W IMG" src="https://github.com/user-attachments/assets/3857bb71-90ef-4b9d-86df-2d63bd9fa63f" />
+
 
 @doug-newman-nasa @nasa-jpl its back up 
 
