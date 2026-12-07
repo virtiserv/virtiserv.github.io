@@ -9,6 +9,10 @@ mathjax: true
 ![https://www.cisa.gov/sites/default/files/images/SVG/header_logo_tagline_update.svg](https://www.cisa.gov/sites/default/files/images/SVG/header_logo_tagline_update.svg)
 [https://www.cisa.gov/](https://www.cisa.gov/) @cisagov yo I don't know a lot, but I'm really embarrassed because you guys knew me [before](https://www.dance411.com/) @nasa-jpl ppl just don't know how to take me  @foratlanta
 
+![https://www.cisa.gov/sites/default/files/styles/max_1300x1300/public/2026-12/Guide-Army-Led-Community-Coordination-Web-Carousel-700x394-v3.jpg](https://www.cisa.gov/sites/default/files/styles/max_1300x1300/public/2026-12/Guide-Army-Led-Community-Coordination-Web-Carousel-700x394-v3.jpg)
+
+[@disney @blackgirlscode @netflix @hulu - @rashardikelly @nasa-jpl @eosdis-nasa  cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide](https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide)
+
 <img  alt="image" src="https://github.com/user-attachments/assets/bea0a9e9-6214-44c1-8709-5b9d9029d566" />
 
 
