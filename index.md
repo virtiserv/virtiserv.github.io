@@ -5,6 +5,10 @@ mathjax: true
 
 {% include hgroup.md %}
 
+## [@CiTYOFLOsANGELEs sNOW](https://worldview.earthdata.nasa.gov/?v=-122.07814785509427,31.777578748339728,-113.99172252424125,35.75761621586894&as=2026-11-25-T00%3A00%3A00Z&ae=2026-12-07-T00%3A00%3A00Z&l=Reference_Labels_15m(hidden),DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-11-25-T00%3A00%3A00Z) 
+[📺Playa Poncho, LA Sno - Whatz Up, Whatz Up📺 @LA-COUNTY-ISD @FORATLANTA ](https://youtu.be/KLvxu6pHasU?si=QlUzO6hmqBiXjnsV)
+<img alt="nasa-worldview-2026 NOV 25-to-2026 DEC 07" src="https://github.com/user-attachments/assets/7c2b46a1-f804-4112-9fd3-35aaafa7eecc" />
+
 <script src="https://gist.github.com/rashard/57d7874e695debf31ffe933855fd5b01.js"></script>
 
 ## Mars [DataRelease79](https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_5585/extras/browse/)
