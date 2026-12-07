@@ -5,6 +5,9 @@ mathjax: true
 
 {% include hgroup.md %}
 
+[https://asimov.msss.com/mars_images/moc/themes/CYDONIA.html ](https://asimov.msss.com/mars_images/moc/themes/CYDONIA.html)
+<img  alt="image" src="https://github.com/user-attachments/assets/3dd0d4c2-6b9a-4b2c-aae3-a928914a2eb1" />
+
 
 [Mars Valentine 2026 @disney @hulu @netflix msss.com/science-images/](https://www.msss.com/science-images/)
 
