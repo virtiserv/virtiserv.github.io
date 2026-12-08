@@ -7,8 +7,16 @@ mathjax: true
 
 
 
+## San Bernardino @stateofcalifornia
+<img alt="2026-12-08-00_00_2026-12-08-23_59_Sentinel-2_L2A_False_color" src="https://github.com/user-attachments/assets/64f3fbe5-1fba-4564-90aa-65a2db92ca8a" />
+
+
 ### Los Angeles Area Snofall for Mayor Nithiya Raman / Mayor KAren
-[@cityoflosangeles 
+
+
+@cityoflosangeles 
+<img alt="image" src="https://github.com/user-attachments/assets/8ce0c9e1-eb37-4a31-b06c-b3bd35039b32" />
+
 @esa @eu-cdse 
 <img  alt="2026-12-08-00_00_2026-12-08-23_59_Sentinel-2_L2A_True_color" src="https://github.com/user-attachments/assets/b7fb2fd0-dcc5-4745-bde3-932aaff31441" />
 
