@@ -7,6 +7,12 @@ mathjax: true
 
 
 
+### Los Angeles Area Snofall for Mayor Nithiya Raman / Mayor KAren
+[@cityoflosangeles 
+@esa @eu-cdse 
+<img  alt="2026-12-08-00_00_2026-12-08-23_59_Sentinel-2_L2A_True_color" src="https://github.com/user-attachments/assets/b7fb2fd0-dcc5-4745-bde3-932aaff31441" />
+
+
 ## minecraft
 @vita3k , on the subject of blacklists @mojang's [Minecraft](https://minecraft.wiki/w/PlayStation_Vita_Edition) loaded into the playlist but does not play past the splashscreen  @blackgirlscode @sony @sonyresearch @nasa-jpl
 
