@@ -7,6 +7,17 @@ mathjax: true
 
 
 
+## minecraft
+@vita3k , on the subject of blacklists @mojang's [Minecraft](https://minecraft.wiki/w/PlayStation_Vita_Edition) loaded into the playlist but does not play past the splashscreen  @blackgirlscode @sony @sonyresearch @nasa-jpl
+
+![https://upload.wikimedia.org/wikipedia/commons/9/91/Logo_Minecraft.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original](https://upload.wikimedia.org/wikipedia/commons/9/91/Logo_Minecraft.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+
+## halfbrick
+@vita3k we are still having issues loading major releases like Wipeout 2048 and ridge racer.. so we decided to try some more of the small games. jetpack and fruit Ninja from [halfbrick](https://www.halfbrick.com/) both load into the playlist but have touch screen issues. fruit Ninja freezes at a save screen before gameplay starts and jetpack you have to flip to the back touch screen and there is no clear way to guide the character another hardware configuration issues in the software. I don't know how to see The blacklist that I have that won't let me install major releases @blackgirlscode @sony @sonyresearch @nasa-jpl
+
+![https://cdn.prod.website-files.com/5fa2390512311822025e21dc/609b69144102b16b5dc5e25c_Halfbrick__Website_S.png](https://cdn.prod.website-files.com/5fa2390512311822025e21dc/609b69144102b16b5dc5e25c_Halfbrick__Website_S.png)
+
+
 
 ## Mission name: MRO
 [astrobiology.nasa.gov/missions/mro/](https://astrobiology.nasa.gov/missions/mro/)
@@ -61,10 +72,6 @@ first Mars flyby & photos [`WATCH` - https://youtu.be/RKVzepl-2zY?t=53 NASA docu
 [@deptofwar militaryaerospace.com/commercial-aerospace/article/14228855/ @nasa -asks-industry-for-`new-mars-orbiter-design-concepts`](https://www.militaryaerospace.com/commercial-aerospace/article/14228855/nasa-asks-industry-for-new-mars-orbiter-design-concepts)
 ![https://img.militaryaerospace.com/files/base/ebm/mae/image/2016/04/mars_orbiter.png](https://img.militaryaerospace.com/files/base/ebm/mae/image/2016/04/mars_orbiter.png)
 
-## halfbrick
-@vita3k we are still having issues loading major releases like Wipeout 2048 and ridge racer.. so we decided to try some more of the small games. jetpack and fruit Ninja from [halfbrick](https://www.halfbrick.com/) both load into the playlist but have touch screen issues. fruit Ninja freezes at a save screen before gameplay starts and jetpack you have to flip to the back touch screen and there is no clear way to guide the character another hardware configuration issues in the software. I don't know how to see The blacklist that I have that won't let me install major releases @blackgirlscode @sony @sonyresearch @nasa-jpl
-
-![https://cdn.prod.website-files.com/5fa2390512311822025e21dc/609b69144102b16b5dc5e25c_Halfbrick__Website_S.png](https://cdn.prod.website-files.com/5fa2390512311822025e21dc/609b69144102b16b5dc5e25c_Halfbrick__Website_S.png)
 
 
 ## LA SnoW
