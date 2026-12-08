@@ -5,7 +5,8 @@ mathjax: true
 
 {% include hgroup.md %}
 
-
+[@deptofwar @nasa we have mailers running here! @nasa-jpl https://www.proofpoint.com/au/blog/email-and-cloud-threats/elon-musk-wants-send-you-to-mars-recent-odd-lures](https://www.proofpoint.com/au/blog/email-and-cloud-threats/elon-musk-wants-send-you-to-mars-recent-odd-lures) @cbs-news-data 
+<img   alt="image" src="https://github.com/user-attachments/assets/84b14314-67a1-4d85-9820-1d1342cc055a" />
 
 ## San Bernardino @stateofcalifornia
 <img alt="2026-12-08-00_00_2026-12-08-23_59_Sentinel-2_L2A_False_color" src="https://github.com/user-attachments/assets/64f3fbe5-1fba-4564-90aa-65a2db92ca8a" />
