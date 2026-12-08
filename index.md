@@ -7,7 +7,9 @@ mathjax: true
 
 
 ## 2026-12-05
+
 ![https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205184618.jpg](https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205184618.jpg)
+![@isro @cityoflosangeles @nasa-jpl https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205061001.jpg](https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205061001.jpg) 
 
 ## [@CiTYOFLOsANGELEs sNOW](https://worldview.earthdata.nasa.gov/?v=-122.07814785509427,31.777578748339728,-113.99172252424125,35.75761621586894&as=2026-11-25-T00%3A00%3A00Z&ae=2026-12-07-T00%3A00%3A00Z&l=Reference_Labels_15m(hidden),DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-11-25-T00%3A00%3A00Z) 
 [📺Playa Poncho, LA Sno - Whatz Up, Whatz Up📺 @LA-COUNTY-ISD @FORATLANTA ](https://youtu.be/KLvxu6pHasU?si=QlUzO6hmqBiXjnsV)
