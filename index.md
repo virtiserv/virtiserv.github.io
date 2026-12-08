@@ -5,6 +5,9 @@ mathjax: true
 
 {% include hgroup.md %}
 
+## halfbrick
+@vita3kwe are still having issues loading major releases like Wipeout 2048 and ridge racer.. so we decided to try some more of the small games. jetpack and fruit Ninja from [halfbrick](https://www.halfbrick.com/) both load into the playlist but have touch screen issues. fruit Ninja freezes at a save screen before gameplay starts and jetpack you have to flip to the back touch screen and there is no clear way to guide the character another hardware configuration issues in the software. I don't know how to see The blacklist that I have that won't let me install major releases @blackgirlscode
+![https://cdn.prod.website-files.com/5fa2390512311822025e21dc/609b69144102b16b5dc5e25c_Halfbrick__Website_S.png](https://cdn.prod.website-files.com/5fa2390512311822025e21dc/609b69144102b16b5dc5e25c_Halfbrick__Website_S.png)
 
 
 ## LA SnoW
