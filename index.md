@@ -5,6 +5,58 @@ mathjax: true
 
 {% include hgroup.md %}
 
+
+
+
+## Mission name: MRO
+[astrobiology.nasa.gov/missions/mro/](https://astrobiology.nasa.gov/missions/mro/)
+![https://d2pn8kiwq2w21t.cloudfront.net/images/27-mission-current-MRO.height-700.png](https://d2pn8kiwq2w21t.cloudfront.net/images/27-mission-current-MRO.height-700.png)
+
+[<img src="https://web.archive.org/web/20060104192812im_/http://mars.jpl.nasa.gov/mro/images/mro_banner.jpg">]( https://web.archive.org/web/20060108092026/http://mars.jpl.nasa.gov/mro/)
+### [Mars Reconnaissance Orbiter - hirise-pds.lpl.arizona.edu/PDS/CATALOG/`MISSION.CAT`](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT) :
+ [Mission Objectives](https://mars.nasa.gov/internal_resources/819/) NASA's Mars Reconnaissance Orbiter searches for evidence that water persisted on the surface of Mars for a long period of time. [`ReadMore`](https://science.nasa.gov/mission/mars-reconnaissance-orbiter/)  
+ 
+@nasa-pds hi I'm being burned in the library @cityoflosangeles @nasa-jpl I'm not sure who is mad this morning but I'm being attacked [MRO](https://pds-imaging.jpl.nasa.gov/portal/mro_mission.html) is transmitting at 6 megs a second, all time high for that machine in my monitoring [DSN Network monitoring](https://scan-now.gsfc.nasa.gov/scan) @nasa-pds / @nasa-giss @doug-newman-nasa [Roman](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/) is slower than normal, and it could be related to the pictures being distributed for **28mb/s** is normal for that unit and its holding a **DATA RATE** of **354.5 kb/sec** in [Madrid](https://www.mdscc.nasa.gov/index.php/en/start/) @usarmyresearchlab @la-county-isd
+
+### DOWN SIGNAL : DEC 9, 6:31 AM
+[🇦🇺🦘🪃🐨🌏 _CanBERRA_D.S.N._](https://www.cdscc.nasa.gov/) : [DSS 43 @nasa](https://www.cdscc.nasa.gov/Pages/Antennas/dss43.html)
+**Address**: 421 Discovery Dr, Yaouk ACT 2620, Australia
+**Phone**: +61 2 6201 7880
+**SOURCE**:MARS RECONNAISSANCE ORBITER
+**FREQUENCY BAND**:X
+**DATA RATE** :6.000 Mb/sec
+**POWER RECEIVED**:-110 dBm (1.0 x 10-17 kW)
+<img  alt="image" src="https://github.com/user-attachments/assets/d5c37b70-0c3a-42a2-940d-ebae37903f5b" />
+
+![https://www.cdscc.nasa.gov/Images/Gallery/site1_fs.jpg @howard-university-web-services @newshour @nbcnews @nasa-jpl](https://www.cdscc.nasa.gov/Images/Gallery/site1_fs.jpg)
+
+
+@la-county-isd i work with a lot of data stored in arizona @LACMTA 
+[HollyMitchell](https://archive.senate.ca.gov/member-archives/2015-16/holly-j-mitchell-d-district-30) / [MsKamlagerDov](https://www.congress.gov/member/sydney-kamlager-dove/K000400) < CONGRESSMEMBERS [MayorBass](https://www.congress.gov/member/karen-bass/B001270) @cityoflosangeles [Mars Reconnaissance Orbiter - hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT)
+
+<embed
+  type="text/html"
+  src="https://themis.asu.edu/livefrommars"
+  width="100%"
+  height="400px" />
+
+
+  ```html
+<embed
+  type="text/html"
+  src="https://themis.asu.edu/livefrommars"
+  width="100%"
+  height="400px" />
+```
+
+# MEN ENCOUNTER MARS (1965) - Mariner 4,
+first Mars flyby & photos [`WATCH` - https://youtu.be/RKVzepl-2zY?t=53 NASA documentary](https://youtu.be/RKVzepl-2zY?t=53)
+ [MarsBlogOnRack - Codepen dev area @blackgirlscode](https://codepen.io/ricoThaka/pen/gbYXxNr) [MissionTimeline](https://europa.nasa.gov/mission/timeline/) [MarsFlyby](https://en.wikipedia.org/wiki/Mars_flyby)  is a movement of spacecraft passing in the vicinity of the planet Mars, but not entering orbit or landing on it.[1] Uncrewed space probes have used this method to collect data on Mars, as opposed to orbiting or landing.[2] A spacecraft designed for a flyby is also known as a "flyby bus" or "flyby spacecraft".[3] [Wiki](https://en.wikipedia.org/wiki/Mars_flyby) [Basics of Spaceflight - Chapter 16: Encounter](https://science.nasa.gov/learn/basics-of-space-flight/chapter16-1/) [Europa Clipper Sticker (White - English)](https://europa.nasa.gov/resources/389/europa-clipper-sticker-white-english/)
+
+
+[@deptofwar militaryaerospace.com/commercial-aerospace/article/14228855/ @nasa -asks-industry-for-`new-mars-orbiter-design-concepts`](https://www.militaryaerospace.com/commercial-aerospace/article/14228855/nasa-asks-industry-for-new-mars-orbiter-design-concepts)
+![https://img.militaryaerospace.com/files/base/ebm/mae/image/2016/04/mars_orbiter.png](https://img.militaryaerospace.com/files/base/ebm/mae/image/2016/04/mars_orbiter.png)
+
 ## halfbrick
 @vita3k we are still having issues loading major releases like Wipeout 2048 and ridge racer.. so we decided to try some more of the small games. jetpack and fruit Ninja from [halfbrick](https://www.halfbrick.com/) both load into the playlist but have touch screen issues. fruit Ninja freezes at a save screen before gameplay starts and jetpack you have to flip to the back touch screen and there is no clear way to guide the character another hardware configuration issues in the software. I don't know how to see The blacklist that I have that won't let me install major releases @blackgirlscode @sony @sonyresearch @nasa-jpl
 
