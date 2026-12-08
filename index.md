@@ -10,10 +10,28 @@ mathjax: true
 ## San Bernardino @stateofcalifornia
 <img alt="2026-12-08-00_00_2026-12-08-23_59_Sentinel-2_L2A_False_color" src="https://github.com/user-attachments/assets/64f3fbe5-1fba-4564-90aa-65a2db92ca8a" />
 
+### BEAR LAKE
+
+[@NASA STREAM](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=15.99/-13010521.20/4063938.19&layers=AQV202610_tss_20261205_sentinel:1.00:0.00:30.00:default) // [COPERNiCUS @esa @eu-cdse ](https://browser.dataspace.copernicus.eu/?zoom=12&lat=34.2304&lng=-116.91685&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1989yTFy09hwPbHkCLYRviaKyCyX%2BQsWzRYSL%2BapCpHvh%2FKLtY%2B6h%2FAClfVJevRZ4VajWm4Ya4U1WAwM%2Fs6OVC9g%2BW4VNG9GEZYdvwxDVUF1NHDpMyXt%2FhR&datasetId=S2_L2A_CDAS&fromTime=2026-12-08T00%3A00%3A00.000Z&toTime=2026-12-08T23%3A59%3A59.999Z&layerId=2_FALSE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers) Big Bear Lake is a four-season mountain lake destination in the San Bernardino Mountains of Southern California - [@GOOGLE Ai](https://share.google/aimode/DIsQaKAmKOdhTiuQz)
+<img alt="image" src="https://github.com/user-attachments/assets/390095ae-6088-4ea5-88a9-309f6a58e7ab" />
+
+
+[bigbear.com/](https://www.bigbear.com/)
+<img   alt="image" src="https://github.com/user-attachments/assets/b06cbabb-f67a-4ed5-9252-97bddaef929d" />
+
+[EMIT_L2A_RFL_001_20260813T211042_2622514_013.png @cityoflosangeles](https://search.earthdata.nasa.gov/search/granules?p=C2408750690-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4281412407-LPCLOUD&q=emit&sb[0]=-117.19101%2C34.25128%2C-117.1749%2C34.26786&lat=33.7290802&long=-117.09878201433447&zoom=9.45911628567707)
+<img  alt="image" src="https://github.com/user-attachments/assets/688bfe6f-d24c-43e5-82c5-b6f5fab731fd" />
+
+
+@nasa-jpl @blackgirlscode @ucla I think the black I s snowpack @la-county-isd 
+<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/ce701070-0b2b-40b1-b957-6ff1f95e5c8a" />
+
+@usgs @emit-sds EMIT_L2A_RFL_001_20260821T180059_2623312_014 @ucla
+<img  alt=" @usgs @emit-sds EMIT_L2A_RFL_001_20260821T180059_2623312_014" src="https://github.com/user-attachments/assets/bcda8ac1-c81d-4ea2-828d-e4bd68fd4089" />
 
 ### Los Angeles Area Snofall for Mayor Nithiya Raman / Mayor KAren
 
-
++ [Lake arrowhead](https://aviris.jpl.nasa.gov/ql/03qlook/f031028t01p00r03_geo.jpeg)
 @cityoflosangeles 
 <img alt="image" src="https://github.com/user-attachments/assets/8ce0c9e1-eb37-4a31-b06c-b3bd35039b32" />
 
