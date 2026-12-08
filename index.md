@@ -11,6 +11,9 @@ mathjax: true
 [@CiTYOFLOSANGELES @NBCNEWS worldview.earthdata.nasa.gov/ @blackgirlscode](https://worldview.earthdata.nasa.gov/?v=-119.56846934876062,33.201597697668205,-115.92561094115594,34.994567070161125&as=2026-11-27-T00%3A00%3A00Z&ae=2026-12-07-T00%3A00%3A00Z&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m,MODIS_Aqua_L3_NDSI_Snow_Cover_Daily,MODIS_Aqua_NDSI_Snow_Cover,OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&ab=on&t=2026-12-07-T00%3A00%3A00Z)
 <img   alt="nasa-worldview-2026 NOV 27-to-2026 DEC 07" src="https://github.com/user-attachments/assets/35938912-4e22-443f-8a2c-bef07d2cd5b3" />
 
+<img  alt="snapshot-2026-12-07" src="https://github.com/user-attachments/assets/2b699611-f159-4c83-8b82-76a8ddb3c7ba" />
+
+
 ## 2026-12-05
 
 ![https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205184618.jpg](https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205184618.jpg)
