@@ -16,6 +16,14 @@ mathjax: true
 <iframe title="KTLA 5 News Los Angeles" height="200" width="100%" src="https://www.iheart.com/live/ktla-5-news-los-angeles-6927/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
 <iframe title="Radio Free 102.3" height="200" width="100%" src="https://www.iheart.com/live/radio-free-1023-12911/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
 
+## Los Angeles 
+
+
+## Santa barbara
+[@esa https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=11.22/-13280946.13/4065198.52&layers=AQV202610_rgb_20261206_sentinel:1.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=11.22/-13280946.13/4065198.52&layers=AQV202610_rgb_20261206_sentinel:1.00:default)
+[Vandenberg Space Force Base](https://www.vandenberg.spaceforce.mil/)
+<img   alt="image" src="https://github.com/user-attachments/assets/51bdd6ae-fe09-4e7d-a0fc-e2bf39ff418c" />
+
 
 ## San Bernardino @stateofcalifornia
 <img alt="2026-12-08-00_00_2026-12-08-23_59_Sentinel-2_L2A_False_color" src="https://github.com/user-attachments/assets/64f3fbe5-1fba-4564-90aa-65a2db92ca8a" />
