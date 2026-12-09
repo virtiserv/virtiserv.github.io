@@ -10,7 +10,10 @@ mathjax: true
 
 [@CiTYOFLOSANGELES ](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=13.65/-13148395.66/3996089.81&layers=AQV202610_chla_20261208_sentinel:1.00:0.00:30.00:default)
 
+[<video controls    loading="lazy"   src="https://archive.org/download/saa2-master/secciWaterTransparencyDiscussionNASAJPLVirtiserVVID_20261209_112807167.mp4" type="video/mp4" />](https://archive.org/download/saa2-master/secciWaterTransparencyDiscussionNASAJPLVirtiserVVID_20261209_112807167.mp4)
+
 <img  alt="image" src="https://github.com/user-attachments/assets/b10c28d9-5a7c-4a6a-aa33-0a818ad1c990" />
+
 
 Top view snow [Link @EOSdis-NASA](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=9.87/-13069233.41/4039965.84&layers=AQV202610_rgb_20261208_sentinel:1.00:default)
 <img  alt="image" src="https://github.com/user-attachments/assets/8a973a1c-fcc2-4911-81ad-252137fbbb3f" />
