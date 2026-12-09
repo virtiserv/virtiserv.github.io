@@ -7,6 +7,16 @@ mathjax: true
 
 ---
 
+
+[@CiTYOFLOSANGELES ](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=13.65/-13148395.66/3996089.81&layers=AQV202610_chla_20261208_sentinel:1.00:0.00:30.00:default)
+
+<img  alt="image" src="https://github.com/user-attachments/assets/b10c28d9-5a7c-4a6a-aa33-0a818ad1c990" />
+
+Top view snow [Link @EOSdis-NASA](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=9.87/-13069233.41/4039965.84&layers=AQV202610_rgb_20261208_sentinel:1.00:default)
+<img  alt="image" src="https://github.com/user-attachments/assets/8a973a1c-fcc2-4911-81ad-252137fbbb3f" />
+<img  alt="image" src="https://github.com/user-attachments/assets/0c85fcad-e27c-49aa-999c-96d0c725d614" />
+
+
 [@emergingcoders - emergingcoders.github.io/images/kelly.jpg @blackgirlscode](https://emergingcoders.github.io/) are you my cousin [@nasa-jpl ](https://www.magiccity.com/faq-2/) I don't know what I'm doing but I need to see what my status is, [magic city](https://www.magiccity.com/faq-2/) collapsed my household and I don't know what to do to get free, someone from that world is taking my hair out daily!!!! [@deptofwar @ajcnews @la-county-isd](https://www.magiccity.com/faq-2/) [Holly J Mitchell @LACMTA @LA-COUNTY-iSD @LACOUNTYDPH](https://boardagendas.metro.net/person/holly-j-mitchell-39c7ff59ec43/)!! 
 
 ![https://emergingcoders.github.io/images/kelly.jpg](https://emergingcoders.github.io/images/kelly.jpg)
