@@ -19,6 +19,10 @@ mathjax: true
 ## San Bernardino @stateofcalifornia
 <img alt="2026-12-08-00_00_2026-12-08-23_59_Sentinel-2_L2A_False_color" src="https://github.com/user-attachments/assets/64f3fbe5-1fba-4564-90aa-65a2db92ca8a" />
 
+@EOSDiS-NASA 
+<img  alt="snapshot-2026-12-07" src="https://github.com/user-attachments/assets/088119bb-0c3a-448a-a9c8-544828744e87" />
+
+
 @iheartradio [nycpromotions@iheartmedia.com](mailto:nycpromotions@iheartmedia.com) [Charlamange](https://cthagodworld.com/) please click on the dots and share
 
 
