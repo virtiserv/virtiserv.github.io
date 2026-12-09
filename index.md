@@ -5,6 +5,23 @@ mathjax: true
 
 {% include hgroup.md %}
 
+<iframe title="Power 106" height="200" ="100%" src="https://www.iheart.com/live/power-106-6045/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
+
+
+
+
+<iframe allow="autoplay" ="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
+
+@iheartradio [nycpromotions@iheartmedia.com](mailto:nycpromotions@iheartmedia.com) [Charlamange](https://cthagodworld.com/) please click on the dots and share
+<img   alt="image" src="https://github.com/user-attachments/assets/59011a74-7501-4d7e-b17a-34d16e566d3a" />
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">🚨 @IAMTAYDIGGS will be LIVE on The Breakfast Club tomorrow, promoting his new film 'The Chosen: Three Kings' and new book 'Prince Bedhead,' both available now!
+
+Listen live ➡️ https://t.co/44aeEOXQst or stream on @Netflix tomorrow! 📺 https://t.co/5KDVuUvJ7H</p>&mdash; The Breakfast Club (@breakfastclubam) <a href="https://x.com/breakfastclubam/status/2130422166382641575?ref_src=twsrc%5Etfw">December 8, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+
+![@nasa-pds 2usgs @foratlanta https://i.iheart.com/v3/re/assets.brands/6035572a5f774a9161f29771?ops=gravity(%22center%22),contain(0,131)&quality=80](https://i.iheart.com/v3/re/assets.brands/6035572a5f774a9161f29771?ops=gravity(%22center%22),contain(0,131)&quality=80)
 
 ## San Bernardino @stateofcalifornia
 <img alt="2026-12-08-00_00_2026-12-08-23_59_Sentinel-2_L2A_False_color" src="https://github.com/user-attachments/assets/64f3fbe5-1fba-4564-90aa-65a2db92ca8a" />
@@ -13,6 +30,9 @@ mathjax: true
 ## [@CiTYOFLOsANGELEs sNOW](https://worldview.earthdata.nasa.gov/?v=-122.07814785509427,31.777578748339728,-113.99172252424125,35.75761621586894&as=2026-11-25-T00%3A00%3A00Z&ae=2026-12-07-T00%3A00%3A00Z&l=Reference_Labels_15m(hidden),DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-11-25-T00%3A00%3A00Z) 
 [📺Playa Poncho, LA Sno - Whatz Up, Whatz Up📺 @LA-COUNTY-ISD @FORATLANTA ](https://youtu.be/KLvxu6pHasU?si=QlUzO6hmqBiXjnsV)
 <img alt="nasa-worldview-2026 NOV 25-to-2026 DEC 07" src="https://github.com/user-attachments/assets/7c2b46a1-f804-4112-9fd3-35aaafa7eecc" />
+
+@EOSDiS-NASA 
+<img  alt="snapshot-2026-12-07" src="https://github.com/user-attachments/assets/088119bb-0c3a-448a-a9c8-544828744e87" />
 
  San Clemente to Riverside
 
@@ -36,7 +56,7 @@ mathjax: true
 
 
 @nasa-jpl @blackgirlscode @ucla I think the black I s snowpack @la-county-isd 
-<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/ce701070-0b2b-40b1-b957-6ff1f95e5c8a" />
+<img ="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/ce701070-0b2b-40b1-b957-6ff1f95e5c8a" />
 
 @usgs @emit-sds EMIT_L2A_RFL_001_20260821T180059_2623312_014 @ucla
 <img  alt=" @usgs @emit-sds EMIT_L2A_RFL_001_20260821T180059_2623312_014" src="https://github.com/user-attachments/assets/bcda8ac1-c81d-4ea2-828d-e4bd68fd4089" />
@@ -91,16 +111,16 @@ mathjax: true
 
 
 https://www.proofpoint.com/au/blog/email-and-cloud-threats/elon-musk-wants-send-you-to-mars-recent-odd-lures
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/77d2f5d5-f9c7-46b2-b189-0d65b24f20d8" />
+<img  alt="image" src="https://github.com/user-attachments/assets/77d2f5d5-f9c7-46b2-b189-0d65b24f20d8" />
 
-
+ \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29) // [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62) // [Ashanti - Baby](https://youtu.be/QThbui6twrI?list=RDHybj2Gfk6G8&t=119) // [Ja Rule - Put It On Me (Official Music Video) ft. Vita, Lil' Mo](https://youtu.be/V1D5lTxRwtQ?list=RDHybj2Gfk6G8&t=29) // [Fantasia - When I See U](https://youtu.be/R8iqEfje7Aw?list=RDHybj2Gfk6G8&t=30) // [Monica ° So _Gone_](https://youtu.be/k_BzIsVNDPo?si=m82Hy77l2hV-3MtO) // [Willing & Waiting · Mary J. Blige](https://youtu.be/-HaHf8iMmX4?t=19) // [Kool DJ Red Alert 98.7 Kiss FM 1991](https://youtu.be/C0SzL-W4n-Y?list=RDC0SzL-W4n-Y&t=4246) // [Global Tides @nasa @Podaac](https://youtu.be/PSJRymZ5bJs?t=1)
 @la-county-isd i work with a lot of data stored in arizona @LACMTA 
 [HollyMitchell](https://archive.senate.ca.gov/member-archives/2015-16/holly-j-mitchell-d-district-30) / [MsKamlagerDov](https://www.congress.gov/member/sydney-kamlager-dove/K000400) < CONGRESSMEMBERS [MayorBass](https://www.congress.gov/member/karen-bass/B001270) @cityoflosangeles [Mars Reconnaissance Orbiter - hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT)
 
 <embed
   type="text/html"
   src="https://themis.asu.edu/livefrommars"
-  width="100%"
+  ="100%"
   height="400px" />
 
 
@@ -108,7 +128,7 @@ https://www.proofpoint.com/au/blog/email-and-cloud-threats/elon-musk-wants-send-
 <embed
   type="text/html"
   src="https://themis.asu.edu/livefrommars"
-  width="100%"
+  ="100%"
   height="400px" />
 ```
 
@@ -151,7 +171,7 @@ first Mars flyby & photos [`WATCH` - https://youtu.be/RKVzepl-2zY?t=53 NASA docu
 
 
 [@nasa-pds @ucla @nasa planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_5626/extras/browse](https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_5626/extras/browse)
-<img width="500" height="241" alt="image" src="https://github.com/user-attachments/assets/35971346-3dd6-464f-973c-a0d3a8857a56" />
+<img  alt="image" src="https://github.com/user-attachments/assets/35971346-3dd6-464f-973c-a0d3a8857a56" />
 
 
 
@@ -214,17 +234,11 @@ Formed May 1999 – March 2006](https://asimov.msss.com/mars_images/moc/2006/12/
 
 ![https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794478EDR_S1270468NCAM00594M_.JPG](https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794478EDR_S1270468NCAM00594M_.JPG)
 
-<iframe title="Power 106" height="200" width="100%" src="https://www.iheart.com/live/power-106-6045/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
-
- \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29) // [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62) // [Ashanti - Baby](https://youtu.be/QThbui6twrI?list=RDHybj2Gfk6G8&t=119) // [Ja Rule - Put It On Me (Official Music Video) ft. Vita, Lil' Mo](https://youtu.be/V1D5lTxRwtQ?list=RDHybj2Gfk6G8&t=29) // [Fantasia - When I See U](https://youtu.be/R8iqEfje7Aw?list=RDHybj2Gfk6G8&t=30) // [Monica ° So _Gone_](https://youtu.be/k_BzIsVNDPo?si=m82Hy77l2hV-3MtO) // [Willing & Waiting · Mary J. Blige](https://youtu.be/-HaHf8iMmX4?t=19) // [Kool DJ Red Alert 98.7 Kiss FM 1991](https://youtu.be/C0SzL-W4n-Y?list=RDC0SzL-W4n-Y&t=4246) // [Global Tides @nasa @Podaac](https://youtu.be/PSJRymZ5bJs?t=1)
-
-
-<iframe allow="autoplay" width="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
 
 ---
 
-<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A282331451&color=%2300b2ff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/iamhermusic" title="H.E.R." target="_blank" style="color: #cccccc; text-decoration: none;">H.E.R.</a> · <a href="https://soundcloud.com/iamhermusic/v1-03-facts" title="Facts" target="_blank" style="color: #cccccc; text-decoration: none;">Facts</a></div>
+<iframe ="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A282331451&color=%2300b2ff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/iamhermusic" title="H.E.R." target="_blank" style="color: #cccccc; text-decoration: none;">H.E.R.</a> · <a href="https://soundcloud.com/iamhermusic/v1-03-facts" title="Facts" target="_blank" style="color: #cccccc; text-decoration: none;">Facts</a></div>
 
 
 ## [@deptofwar](https://www.war.gov/News/)
@@ -286,10 +300,10 @@ The impact will occur on the side of the Moon facing Earth and could raise a clo
 [@BLACKGiRLSCODE @DiSNEY @HULU hirise-pds.lpl.arizona.edu/PDS/EXTRAS/ANAGLYPH](https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/ANAGLYPH/ESP/ORB_013300_013399/ESP_013319_1685_ESP_012897_1685/ESP_013319_1685_ESP_012897_1685_RED.browse.png)
 <img   alt="image" src="https://github.com/user-attachments/assets/ed2ba7ec-4524-41a9-9b3f-8a1e72a40e5c" />
 
-<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A911941465&color=%2300b2ff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/iamhermusic" title="H.E.R." target="_blank" style="color: #cccccc; text-decoration: none;">H.E.R.</a> · <a href="https://soundcloud.com/iamhermusic/damage" title="Damage" target="_blank" style="color: #cccccc; text-decoration: none;">Damage</a></div>
-<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1259032933&color=%2300b2ff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/itsellamai" title="Ella Mai" target="_blank" style="color: #cccccc; text-decoration: none;">Ella Mai</a> · <a href="https://soundcloud.com/itsellamai/didnt-say-feat-latto" title="Didn&#x27;t Say (feat. Latto)" target="_blank" style="color: #cccccc; text-decoration: none;">Didn&#x27;t Say (feat. Latto)</a></div>
-<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A666157103&color=%2300b2ff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/mahaliamusic" title="Mahalia" target="_blank" style="color: #cccccc; text-decoration: none;">Mahalia</a> · <a href="https://soundcloud.com/mahaliamusic/what-you-did" title="What You Did (feat. Ella Mai)" target="_blank" style="color: #cccccc; text-decoration: none;">What You Did (feat. Ella Mai)</a></div>
-<embed height="300" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/899207614&amp;color=%2379f281&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=true" width="100%" />
+<iframe ="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A911941465&color=%2300b2ff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/iamhermusic" title="H.E.R." target="_blank" style="color: #cccccc; text-decoration: none;">H.E.R.</a> · <a href="https://soundcloud.com/iamhermusic/damage" title="Damage" target="_blank" style="color: #cccccc; text-decoration: none;">Damage</a></div>
+<iframe ="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1259032933&color=%2300b2ff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/itsellamai" title="Ella Mai" target="_blank" style="color: #cccccc; text-decoration: none;">Ella Mai</a> · <a href="https://soundcloud.com/itsellamai/didnt-say-feat-latto" title="Didn&#x27;t Say (feat. Latto)" target="_blank" style="color: #cccccc; text-decoration: none;">Didn&#x27;t Say (feat. Latto)</a></div>
+<iframe ="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A666157103&color=%2300b2ff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/mahaliamusic" title="Mahalia" target="_blank" style="color: #cccccc; text-decoration: none;">Mahalia</a> · <a href="https://soundcloud.com/mahaliamusic/what-you-did" title="What You Did (feat. Ella Mai)" target="_blank" style="color: #cccccc; text-decoration: none;">What You Did (feat. Ella Mai)</a></div>
+<embed height="300" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/899207614&amp;color=%2379f281&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=true" ="100%" />
 
 ## Ella Mai::Not Another Love song
 
@@ -641,7 +655,7 @@ ECOv002_L3T_JET_47033_007_16SFD_20261021T153901_0713_01_BESSinst
 @isro @nasa-jpl NISAR_L2_PR_GUNW_035_055_D_071_036_4000_SH
 <img  alt="_20261109T003543_20261109T003618_20261121T003543_20261121T003618_P05036_N_F_J_001_NATIVE" src="https://github.com/user-attachments/assets/86c1584b-dba3-41a1-99b6-8ec6c89a614d" />
 
-[@doi-do https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=13.44/-9488313.09/4170970.93&layers=AQV202610_tss_20261202_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=13.44/-9488313.09/4170970.93&layers=AQV202610_tss_20261202_sentinel:1.00:0.00:30.00:default)
+[@doi-do ladsweb.modaps.eosdis.nasa.gov/stream/map#map=13.44/-9488313.09/4170970.93&layers=AQV202610_tss_20261202_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=13.44/-9488313.09/4170970.93&layers=AQV202610_tss_20261202_sentinel:1.00:0.00:30.00:default)
 <img  alt="image" src="https://github.com/user-attachments/assets/bb3e075b-7e50-4775-8092-741f22650ea6" />
 
 <img  alt="ECOv002_L2T_LSTE_47488_005_16SFD_20261119T203512_0713_01_height" src="https://github.com/user-attachments/assets/785d8a4f-3851-4c7c-9b3b-088aac79fe13" />
@@ -696,7 +710,7 @@ NASA/JPL/OPERA. (2023). OPERA Radiometric Terrain Corrected SAR Backscatter from
 ![https://aviris.jpl.nasa.gov/images/aviris_text2.png](https://aviris.jpl.nasa.gov/images/aviris_text2.png)
 
 
-<iframe src="https://archive.org/embed/n-02-e-016.-srtmgl-1.2" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+<iframe src="https://archive.org/embed/n-02-e-016.-srtmgl-1.2" ="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 
 The Airborne Visible/Infrared Imaging Spectrometer (AVIRIS) is a NASA Jet Propulsion Laboratory (JPL) hyperspectral remote sensing instrument that measures Earth's surface and atmosphere across visible to shortwave infrared wavelengths. It captures calibrated spectral radiance data to identify and monitor materials, gases, and environmental conditions. [1] (https://aviris.jpl.nasa.gov/), [2] (https://www.earthdata.nasa.gov/data/instruments/aviris-c), [3] (https://www.eoportal.org/other-space-activities/aviris)
 
@@ -733,7 +747,7 @@ Copying...
 
 ## south Bay ?
 flooding [https://worldview.earthdata.nasa.gov/?v=-118.37836302124131,33.55107583839762,-11rrectedReflectance_TrueColor&lg=true&tr=flood-product&ab=on&s=-118.1813,33.7717&t=2026-11-30-T08%3A00%3A00Z](https://worldview.earthdata.nasa.gov/?v=-118.37836302124131,33.55107583839762,-117.84951930031337,33.81136610729183&as=2022-08-01-T00%3A00%3A00Z&ae=2022-09-16-T00%3A00%3A00Z&l=Reference_Labels_15m,Admin_Boundaries(hidden),DoS_International_Boundaries(hidden),Coastlines_15m,MODIS_Combined_Flood_3-Day(disabled=3-4),MODIS_Combined_Flood_2-Day(disabled=3-4),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor&lg=true&tr=flood-product&ab=on&s=-118.1813,33.7717&t=2026-11-30-T08%3A00%3A00Z)
-<img width="1459" height="727" alt="snapshot-2026-11-30" src="https://github.com/user-attachments/assets/444276bd-159f-4bb3-9c8b-382220db7fcd" />
+<img ="1459" height="727" alt="snapshot-2026-11-30" src="https://github.com/user-attachments/assets/444276bd-159f-4bb3-9c8b-382220db7fcd" />
 
 @la-county-isd
 ## Baltimore 
@@ -810,7 +824,7 @@ What do these agencies do? What can YOU do?
 ```
 
 ```html
-<iframe src="https://archive.org/embed/snow-white-and-the-seven-dwarfs-1937_202404" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+<iframe src="https://archive.org/embed/snow-white-and-the-seven-dwarfs-1937_202404" ="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 ```
 <img  alt="snowwhite_plainclothesTracy-13" src="https://github.com/user-attachments/assets/9da5badc-90d7-404d-8e0d-e4f46ab0892f" />
 
