@@ -7,7 +7,9 @@ mathjax: true
 
 ---
 
+[@emergingcoders - emergingcoders.github.io/images/kelly.jpg @blackgirlscode](https://emergingcoders.github.io/) are you my cousin @nasa-jpl I don't know what I'm doing but I need to see what my status is, magic city collapsed my household and I don't know what to do to get free, someone from that world is taking my hair out daily!!!! @deptofwar @ajcnews @la-county-isd [Holly J Mitchell @LACMTA @LA-COUNTY-iSD @LACOUNTYDPH](https://boardagendas.metro.net/person/holly-j-mitchell-39c7ff59ec43/)!! 
 
+![https://emergingcoders.github.io/images/kelly.jpg](https://emergingcoders.github.io/images/kelly.jpg)
 
 ## Los Angeles 
 
