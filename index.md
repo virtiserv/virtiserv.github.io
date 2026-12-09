@@ -10,6 +10,13 @@ mathjax: true
 <img alt="2026-12-08-00_00_2026-12-08-23_59_Sentinel-2_L2A_False_color" src="https://github.com/user-attachments/assets/64f3fbe5-1fba-4564-90aa-65a2db92ca8a" />
 
 
+## [@CiTYOFLOsANGELEs sNOW](https://worldview.earthdata.nasa.gov/?v=-122.07814785509427,31.777578748339728,-113.99172252424125,35.75761621586894&as=2026-11-25-T00%3A00%3A00Z&ae=2026-12-07-T00%3A00%3A00Z&l=Reference_Labels_15m(hidden),DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-11-25-T00%3A00%3A00Z) 
+[📺Playa Poncho, LA Sno - Whatz Up, Whatz Up📺 @LA-COUNTY-ISD @FORATLANTA ](https://youtu.be/KLvxu6pHasU?si=QlUzO6hmqBiXjnsV)
+<img alt="nasa-worldview-2026 NOV 25-to-2026 DEC 07" src="https://github.com/user-attachments/assets/7c2b46a1-f804-4112-9fd3-35aaafa7eecc" />
+
+ San Clemente to Riverside
+
+<img  alt="EMIT_L1B_RAD_001_20250923T213503_2526614_003 (1)" src="https://github.com/user-attachments/assets/a0751f37-848d-44a7-89bb-e040a1298a6c" />
 
 [S1C_IW_GRDH_1SDV_20261207T135136_20261207T135201_010669_015572_E902 @asfadmin @ESA](https://search.asf.alaska.edu/#/?zoom=8.284&center=-117.896,33.172&polygon=POLYGON((-117.5869%2033.8156,-117.1906%2033.8156,-117.1906%2034.0235,-117.5869%2034.0235,-117.5869%2033.8156))&resultsLoaded=true&granule=S1C_IW_GRDH_1SDV_20261207T135136_20261207T135201_010669_015572_E902-METADATA_GRD_HD&dataset=SENTINEL-1) 
 <img  alt="S1C_IW_GRDH_1SDV_20261207T135136_20261207T135201_010669_015572_E902" src="https://github.com/user-attachments/assets/56958fda-4862-49b6-94ba-64ac1f012510" />
@@ -34,7 +41,8 @@ mathjax: true
 @usgs @emit-sds EMIT_L2A_RFL_001_20260821T180059_2623312_014 @ucla
 <img  alt=" @usgs @emit-sds EMIT_L2A_RFL_001_20260821T180059_2623312_014" src="https://github.com/user-attachments/assets/bcda8ac1-c81d-4ea2-828d-e4bd68fd4089" />
 
-### Los Angeles Area Snofall for Mayor Nithiya Raman / Mayor KAren
+### Los Angeles Area Snofall
+- for Mayor Nithiya Raman / Mayor KAren
 
 + [Lake arrowhead](https://aviris.jpl.nasa.gov/ql/03qlook/f031028t01p00r03_geo.jpeg)
 @cityoflosangeles 
@@ -126,9 +134,7 @@ first Mars flyby & photos [`WATCH` - https://youtu.be/RKVzepl-2zY?t=53 NASA docu
 ![https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205184618.jpg](https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205184618.jpg)
 ![@isro @cityoflosangeles @nasa-jpl https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205061001.jpg](https://epic.gsfc.nasa.gov/archive/natural/2026/12/05/jpg/epic_1b_20261205061001.jpg) 
 
-## [@CiTYOFLOsANGELEs sNOW](https://worldview.earthdata.nasa.gov/?v=-122.07814785509427,31.777578748339728,-113.99172252424125,35.75761621586894&as=2026-11-25-T00%3A00%3A00Z&ae=2026-12-07-T00%3A00%3A00Z&l=Reference_Labels_15m(hidden),DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-11-25-T00%3A00%3A00Z) 
-[📺Playa Poncho, LA Sno - Whatz Up, Whatz Up📺 @LA-COUNTY-ISD @FORATLANTA ](https://youtu.be/KLvxu6pHasU?si=QlUzO6hmqBiXjnsV)
-<img alt="nasa-worldview-2026 NOV 25-to-2026 DEC 07" src="https://github.com/user-attachments/assets/7c2b46a1-f804-4112-9fd3-35aaafa7eecc" />
+
 
 <script src="https://gist.github.com/rashard/57d7874e695debf31ffe933855fd5b01.js"></script>
 
@@ -245,11 +251,12 @@ I was using the word bubblegum pop as a naming convention for the girls I made f
 <img   alt="image [Visit @nasa-pds @nasa-jpl @disney](https://rashardmro.tumblr.com/)" src="https://github.com/user-attachments/assets/3de1e5ad-1366-42c8-a359-d40886c85cac" />
 
 
-### [ @CityoFSANTAMONiCA santamonicashaadi.tumblr.com/](https://santamonicashaadi.tumblr.com/)
+[ @CityoFSANTAMONiCA santamonicashaadi.tumblr.com/](https://santamonicashaadi.tumblr.com/)
 <img  alt="image  @cia I'm willing to discuss professionally @nasa-jpl @whitehouse in  adignified way image @CityOFLOSANGELES @NASA-JPL rashardlanasa.tumblr.com/ @nassa-giss @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/1024cf93-00dc-4cff-a5cf-00cb8b6d5bac" />
 
 
-## [@CityOFLOsANGELEs @NAsA-JPL rashardlanasa.tumblr.com/](https://rashardlanasa.tumblr.com/)
+## [@CityOFLOsANGELEs @NAsA-JPL[ 
+[rashardlanasa.tumblr.com/](https://rashardlanasa.tumblr.com/)
 <img   alt=" @cia I'm willing to discuss professionally @nasa-jpl @whitehouse in  adignified way image @CityOFLOSANGELES @NASA-JPL rashardlanasa.tumblr.com/ @nassa-giss @whitehouse" src="https://github.com/user-attachments/assets/6a7e5c40-5e28-4cbd-9786-d1cf7fa86657" />
 
 [@nasa-jpl interscope records in in @CityOFSantaMonica](https://interscope.com/?srsltid=AY6E963XpZmbZMFxek3HsKQ8huUr9RDIUnPfpfQKziGIRHvmUSpRQPT-) and I think [Kendrick Lamar](https://youtu.be/H58vbez_m4E?si=Y9_5MkSDwPK3K802) is angry at me... [Rubi Rose](https://www.tiktok.com/@lanajharris/video/7098335979173465386) is from Eritrea and started telling me my family history while in Atlanta. . . That's how I got to [Mogadishu](https://www.google.com/search?sca_esv=de33d6cdb95f1e3c&rlz=1CASLJZ_enUS1243&sxsrf=AKL5yDifgz-8JX3c85uZaL8uRX8RJIP1ww:1796515923492&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVdLmrLcUHX_SwxOCJnubtIIHVRoe-tT9uyqq1HrjHtbcjz2fIwxA3Pd6XyB0CWiK_054Kf_oPpPmkhrXOz_-qlsrJMZxQuMHz2gxCJZfbW-vMMmSXUznLfFP3yPr8AWh912s31-uYrh8UYaJikiWKtIi3gZgD8aVGIGX4b57zWAVXoxw4Q&q=mogadishu+woman&sa=X&ved=2ahUKEwins8-rv72YAxXhOEQIHZdmIBgQtKgLegQIKxAB&biw=1920&bih=945&dpr=1)! @CityOfLosAngeles Nithyia Raman @La-county-isd Holly Mitchell I think she is also [LanaJHarris](https://www.instagram.com/lanajharris/?hl=en) and we both got played but she is in a political position where its healthiest to be his partner, I just got dumped and really need need my benefits cleared. She is sexually tied to something other than him and I am just looking not to be poisoned any further and for masturbation patrols to stop [Peeping Tom Laws in California  Penal Code 647(i) & 647(j)](https://www.egattorneys.com/peeping-tom-laws-in-california) @Hulu I think she is Teyana Taylor as well @deptofwar he is unstable politically from some sort of radio movement that is detached from the forward moving health of the North American continent. He is young @nasa I just need safe boundaries because something is wrong, and most ppl into porn so don't hurt them there @nasa-pds you hired me bc I don't participate and warned me against contamination @deptofwar while on campus I had some exposure @cia I'm willing to discuss professionally @nasa-jpl @whitehouse in  adignified way if anything I saw online Is limiting my access to my child @blackgirlscode we can cover intentful viewing as well, 85-90% of all of it was because a partner wanted to share just saying! @cisagov and that's less than 30hours my whole life 
