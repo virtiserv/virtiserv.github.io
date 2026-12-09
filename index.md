@@ -18,6 +18,31 @@ mathjax: true
 
 ## Los Angeles 
 
+[@abcnews @disney @hulu](https://www.hulu.com/series/alls-fair-65e808bd-2703-452d-bf62-d941d9d799fd) good morning its @ra5hard your San Gabriel valley La County Neighbor from [@nasa-jpl](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/) / @eosdis-nasa, I made a page for [Lana](https://www.instagram.com/lanajharris/?hl=en) or [Latrice](https://www.zola.com/registry/robandtricedominicanrepublic) called [radio📻](https://virtiserv.github.io/radio) after a sonic weapon argument where I called whoever it was an "M'f-er @BlaCKGIRLSCODE  for my hairloss and her association with [dead nigger asociation](https://youtu.be/NLZRYQMLDW4?t=199)... for this domain as a template and since it was clean I added a feed from my job because this is my notebook, and she is my bookkeeper thus its a template for her and I ran into some issues. Im trying to use non deprecated tags and having an issue getting the object tag to work with this embed and a lot of her audience is on foot after COVID and regrouping so it makes a great tool to be normal in the absence of the old living room tele. 
+[@codepen .io/virtiserv/pen/zxwJBYy](https://codepen.io/virtiserv/pen/zxwJBYy) <~ I may have been being blocked... But Im under assault and have other tasks to complete
+
+```html
+<object
+  type="audio/x-mpegurl"
+    data="https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/7c7a6abe4d604faca4d6b91f6567558f/index.m3u8?hdnea=st=1790714302~exp=1790715202~acl=/*~hmac=31a975efd498f88ce78a84af7403d76fdf4b0df2f444e2bb2af6b0509abda78b"
+      width="250"
+        height="200"></object>
+```
+```html
+<object
+  type="video/mp4"
+    data=="https://abcnews.com/video/embed?id=abc_live11" 
+    width="640" 
+    height="360" 
+    allow="encrypted-media" 
+    allowFullScreen 
+    frameBorder="0"></object>
+```
+<img   alt="image" src="https://github.com/user-attachments/assets/72b9455f-b91b-4e5d-bbaf-baf702fb07be" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/35db8be3-d48b-43d2-ae10-ec2e4d4fea9b" />
+
+
 <object
   type="audio/x-mpegurl"
     data="https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/7c7a6abe4d604faca4d6b91f6567558f/index.m3u8?hdnea=st=1790714302~exp=1790715202~acl=/*~hmac=31a975efd498f88ce78a84af7403d76fdf4b0df2f444e2bb2af6b0509abda78b"
