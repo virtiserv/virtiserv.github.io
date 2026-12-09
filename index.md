@@ -12,19 +12,20 @@ mathjax: true
 
 <iframe allow="autoplay" ="100%" height="200" src="https://www.iheart.com/live/961-the-beat-741/?embed=true" frameborder="0"></iframe>
 
-@iheartradio [nycpromotions@iheartmedia.com](mailto:nycpromotions@iheartmedia.com) [Charlamange](https://cthagodworld.com/) please click on the dots and share
-<img   alt="image" src="https://github.com/user-attachments/assets/59011a74-7501-4d7e-b17a-34d16e566d3a" />
-
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">🚨 @IAMTAYDIGGS will be LIVE on The Breakfast Club tomorrow, promoting his new film 'The Chosen: Three Kings' and new book 'Prince Bedhead,' both available now!
-
-Listen live ➡️ https://t.co/44aeEOXQst or stream on @Netflix tomorrow! 📺 https://t.co/5KDVuUvJ7H</p>&mdash; The Breakfast Club (@breakfastclubam) <a href="https://x.com/breakfastclubam/status/2130422166382641575?ref_src=twsrc%5Etfw">December 8, 2026</a></blockquote>
-<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
 
-![@nasa-pds 2usgs @foratlanta https://i.iheart.com/v3/re/assets.brands/6035572a5f774a9161f29771?ops=gravity(%22center%22),contain(0,131)&quality=80](https://i.iheart.com/v3/re/assets.brands/6035572a5f774a9161f29771?ops=gravity(%22center%22),contain(0,131)&quality=80)
+
 
 ## San Bernardino @stateofcalifornia
 <img alt="2026-12-08-00_00_2026-12-08-23_59_Sentinel-2_L2A_False_color" src="https://github.com/user-attachments/assets/64f3fbe5-1fba-4564-90aa-65a2db92ca8a" />
+
+@iheartradio [nycpromotions@iheartmedia.com](mailto:nycpromotions@iheartmedia.com) [Charlamange](https://cthagodworld.com/) please click on the dots and share
+
+
+[@nasa-jpl @blackgirlscode worldview.earthdata.nasa.gov/](https://worldview.earthdata.nasa.gov/?v=-121.23551985562887,16.627127588687046,-67.94636608108712,55.00994033025866&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),GRanD_Reservoirs,GRanD_Dams,VIIRS_NOAA21_Chlorophyll_a,S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,VIIRS_NOAA20_DayNightBand_At_Sensor_Radiance,VIIRS_NOAA21_DayNightBand_At_Sensor_Radiance,OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&t=2026-12-07-T00%3A07%3A26Z)
+<img   alt="image" src="https://github.com/user-attachments/assets/0de166c3-30e6-45f9-a485-10203793f06a" />
+![https://i.iheart.com/v3/re/assets.brands/6035572a5f774a9161f29771?ops=gravity(%22center%22),contain(0,131)&quality=80](https://i.iheart.com/v3/re/assets.brands/6035572a5f774a9161f29771?ops=gravity(%22center%22),contain(0,131)&quality=80)
+
 
 
 ## [@CiTYOFLOsANGELEs sNOW](https://worldview.earthdata.nasa.gov/?v=-122.07814785509427,31.777578748339728,-113.99172252424125,35.75761621586894&as=2026-11-25-T00%3A00%3A00Z&ae=2026-12-07-T00%3A00%3A00Z&l=Reference_Labels_15m(hidden),DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-11-25-T00%3A00%3A00Z) 
