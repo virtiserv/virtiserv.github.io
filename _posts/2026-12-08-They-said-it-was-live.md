@@ -3,7 +3,7 @@ layout: default
 mermaid: true
 published: true
 tags:  live news events stories
-title: They Said iT Was Live
+title: They Said iT Was Live📺
 image: post_computinsg.PNG
 author: RashardKelly @nasa-jpl
 ---
