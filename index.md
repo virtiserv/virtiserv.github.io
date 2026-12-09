@@ -7,6 +7,7 @@ mathjax: true
 
 ---
 
+@hulu lana J HArris can you fwd to Latrice mom? its a gmail account OUTLOOK ius super comprimised right now [@howard-university-web-services @emergingcoders @nasa-jpl @disney @blackgirlscode https://ia601606.us.archive.org/16/items/SPACEBEACH/emailGMAiLvirtiserv_For_HowardUniversityLATRiCELANANORMANivaldostaScreen%20recording%202026-12-09%203.16.22%20PM.webm](https://ia601606.us.archive.org/16/items/SPACEBEACH/emailGMAiLvirtiserv_For_HowardUniversityLATRiCELANANORMANivaldostaScreen%20recording%202026-12-09%203.16.22%20PM.webm) <~ account creation @whitehouse @deptofwar I ended up finishing on a nother machine @ajcnews @bbc @washingtonpost @usatoday
 
 [@CiTYOFLOSANGELES ](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=13.65/-13148395.66/3996089.81&layers=AQV202610_chla_20261208_sentinel:1.00:0.00:30.00:default) 
 
