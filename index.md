@@ -8,7 +8,12 @@ mathjax: true
 ---
 
 
-[@CiTYOFLOSANGELES ](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=13.65/-13148395.66/3996089.81&layers=AQV202610_chla_20261208_sentinel:1.00:0.00:30.00:default)
+[@CiTYOFLOSANGELES ](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=13.65/-13148395.66/3996089.81&layers=AQV202610_chla_20261208_sentinel:1.00:0.00:30.00:default) 
+
+```html
+
+<script src="https://gist.github.com/rashard/57d7874e695debf31ffe933855fd5b01.js"></script>
+```
 
 [<video controls    loading="lazy"   src="https://archive.org/download/saa2-master/secciWaterTransparencyDiscussionNASAJPLVirtiserVVID_20261209_112807167.mp4" type="video/mp4" />](https://archive.org/download/saa2-master/secciWaterTransparencyDiscussionNASAJPLVirtiserVVID_20261209_112807167.mp4)
 
@@ -205,7 +210,7 @@ https://www.proofpoint.com/au/blog/email-and-cloud-threats/elon-musk-wants-send-
 <embed
   type="text/html"
   src="https://themis.asu.edu/livefrommars"
-  ="100%"
+  width="400px"
   height="400px" />
 
 
@@ -241,7 +246,6 @@ first Mars flyby & photos [`WATCH` - https://youtu.be/RKVzepl-2zY?t=53 NASA docu
 
 
 
-<script src="https://gist.github.com/rashard/57d7874e695debf31ffe933855fd5b01.js"></script>
 
 ## Mars [DataRelease79](https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_5585/extras/browse/)
 @nasa-jpl my ip = 155.190.9.6 from @DenverDev cisagov @deptofwar I'm getting a lot of 500 errors on data release 79 [@UCLA https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/mrox_5626/extras/browse/W13_094186_1252_XI_54S109W.IMG.jpeg @blackgirlscode](https://planetarydata.jpl.nasa.gov/img/data/mro/ctx/)
