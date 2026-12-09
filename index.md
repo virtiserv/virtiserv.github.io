@@ -5,11 +5,15 @@ mathjax: true
 
 {% include hgroup.md %}
 
-[@deptofwar @nasa we have mailers running here! @nasa-jpl https://www.proofpoint.com/au/blog/email-and-cloud-threats/elon-musk-wants-send-you-to-mars-recent-odd-lures](https://www.proofpoint.com/au/blog/email-and-cloud-threats/elon-musk-wants-send-you-to-mars-recent-odd-lures) @cbs-news-data 
-<img   alt="image" src="https://github.com/user-attachments/assets/84b14314-67a1-4d85-9820-1d1342cc055a" />
 
 ## San Bernardino @stateofcalifornia
 <img alt="2026-12-08-00_00_2026-12-08-23_59_Sentinel-2_L2A_False_color" src="https://github.com/user-attachments/assets/64f3fbe5-1fba-4564-90aa-65a2db92ca8a" />
+
+
+
+[S1C_IW_GRDH_1SDV_20261207T135136_20261207T135201_010669_015572_E902 @asfadmin @ESA](https://search.asf.alaska.edu/#/?zoom=8.284&center=-117.896,33.172&polygon=POLYGON((-117.5869%2033.8156,-117.1906%2033.8156,-117.1906%2034.0235,-117.5869%2034.0235,-117.5869%2033.8156))&resultsLoaded=true&granule=S1C_IW_GRDH_1SDV_20261207T135136_20261207T135201_010669_015572_E902-METADATA_GRD_HD&dataset=SENTINEL-1) 
+<img  alt="S1C_IW_GRDH_1SDV_20261207T135136_20261207T135201_010669_015572_E902" src="https://github.com/user-attachments/assets/56958fda-4862-49b6-94ba-64ac1f012510" />
+
 
 ### BEAR LAKE
 
@@ -39,6 +43,9 @@ mathjax: true
 @esa @eu-cdse 
 <img  alt="2026-12-08-00_00_2026-12-08-23_59_Sentinel-2_L2A_True_color" src="https://github.com/user-attachments/assets/b7fb2fd0-dcc5-4745-bde3-932aaff31441" />
 
+
+[@deptofwar @nasa we have mailers running here! @nasa-jpl https://www.proofpoint.com/au/blog/email-and-cloud-threats/elon-musk-wants-send-you-to-mars-recent-odd-lures](https://www.proofpoint.com/au/blog/email-and-cloud-threats/elon-musk-wants-send-you-to-mars-recent-odd-lures) @cbs-news-data 
+<img   alt="image" src="https://github.com/user-attachments/assets/84b14314-67a1-4d85-9820-1d1342cc055a" />
 
 ## minecraft
 @vita3k , on the subject of blacklists @mojang's [Minecraft](https://minecraft.wiki/w/PlayStation_Vita_Edition) loaded into the playlist but does not play past the splashscreen  @blackgirlscode @sony @sonyresearch @nasa-jpl
