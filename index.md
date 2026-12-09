@@ -7,19 +7,34 @@ mathjax: true
 
 ---
 
-<iframe title="Power 106" height="200" width="100%" src="https://www.iheart.com/live/power-106-6045/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
 
- \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29) // [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62) // [Ashanti - Baby](https://youtu.be/QThbui6twrI?list=RDHybj2Gfk6G8&t=119) // [Ja Rule - Put It On Me (Official Music Video) ft. Vita, Lil' Mo](https://youtu.be/V1D5lTxRwtQ?list=RDHybj2Gfk6G8&t=29) // [Fantasia - When I See U](https://youtu.be/R8iqEfje7Aw?list=RDHybj2Gfk6G8&t=30) // [Monica ° So _Gone_](https://youtu.be/k_BzIsVNDPo?si=m82Hy77l2hV-3MtO) // [Willing & Waiting · Mary J. Blige](https://youtu.be/-HaHf8iMmX4?t=19) // [Kool DJ Red Alert 98.7 Kiss FM 1991](https://youtu.be/C0SzL-W4n-Y?list=RDC0SzL-W4n-Y&t=4246) // [Global Tides @nasa @Podaac](https://youtu.be/PSJRymZ5bJs?t=1)
-
-
-<iframe title="Hot 107.9" height="200" width="100%" src="https://www.iheart.com/live/hot-1079-8936/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
-<iframe title="KTLA 5 News Los Angeles" height="200" width="100%" src="https://www.iheart.com/live/ktla-5-news-los-angeles-6927/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
-<iframe title="Radio Free 102.3" height="200" width="100%" src="https://www.iheart.com/live/radio-free-1023-12911/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
 
 ## Los Angeles 
 
+  <iframe src="https://abcnews.com/video/embed?id=abc_live11" width="640" height="360" allow="encrypted-media" allowFullScreen frameBorder="0"></iframe>
+
+  ```html
+  <iframe src="https://abcnews.com/video/embed?id=abc_live11" width="640" height="360" allow="encrypted-media" allowFullScreen frameBorder="0"></iframe>
+```
+
+<img alt="image" src="https://github.com/user-attachments/assets/2ff2bf1f-a82a-455c-ae07-32d149c16ec0" />
+
 [@abcnews @disney @hulu](https://www.hulu.com/series/alls-fair-65e808bd-2703-452d-bf62-d941d9d799fd) good morning its @ra5hard your San Gabriel valley La County Neighbor from [@nasa-jpl](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/) / @eosdis-nasa, I made a page for [Lana](https://www.instagram.com/lanajharris/?hl=en) or [Latrice](https://www.zola.com/registry/robandtricedominicanrepublic) called [radio📻](https://virtiserv.github.io/radio) after a sonic weapon argument where I called whoever it was an "M'f-er @BlaCKGIRLSCODE  for my hairloss and her association with [dead nigger asociation](https://youtu.be/NLZRYQMLDW4?t=199)... for this domain as a template and since it was clean I added a feed from my job because this is my notebook, and she is my bookkeeper thus its a template for her and I ran into some issues. Im trying to use non deprecated tags and having an issue getting the object tag to work with this embed and a lot of her audience is on foot after COVID and regrouping so it makes a great tool to be normal in the absence of the old living room tele. 
-[@codepen .io/virtiserv/pen/zxwJBYy](https://codepen.io/virtiserv/pen/zxwJBYy) <~ I may have been being blocked... But Im under assault and have other tasks to complete
+[@codepen .io/virtiserv/pen/zxwJBYy](https://codepen.io/virtiserv/pen/zxwJBYy) <~ I may have been being blocked... But Im under assault and have other tasks to complete /// [developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/embed](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/embed)
+
+@doug-newman-nasa I will work on this later, its for our live feeds s well , iframe are monitored at a degree we need to see how embed and object perform for reducing interruptions @cbs-news-data @nbcnews I'm using the iframe now 
+
+<img   alt="image" src="https://github.com/user-attachments/assets/72b9455f-b91b-4e5d-bbaf-baf702fb07be" />
+
+
+```html
+<embed
+  type="video/mp4"
+  src="https://abcnews.com/video/embed?id=abc_live11"
+  width="250"
+  height="200" />
+```
+<img alt="image" src="https://github.com/user-attachments/assets/cb7fd499-caa9-4eca-998f-a417b6a7a0a8" />
 
 ```html
 <object
@@ -38,8 +53,6 @@ mathjax: true
     allowFullScreen 
     frameBorder="0"></object>
 ```
-<img   alt="image" src="https://github.com/user-attachments/assets/72b9455f-b91b-4e5d-bbaf-baf702fb07be" />
-
 <img  alt="image" src="https://github.com/user-attachments/assets/35db8be3-d48b-43d2-ae10-ec2e4d4fea9b" />
 
 
@@ -51,6 +64,16 @@ mathjax: true
 
 <img  alt="image @washingtonpost @guardian @nasa-jpl @douig-newman-nasa I got heckled by a sex party person that is from Atlanta @LACMTA @nasa @CiTYOFLOSANGELEs 🍜🍜🍜🍜🍜🍜🍜🍜🍜 @la-county-isd [@abcnews @disney @hulu](https://www.hulu.com/series/alls-fair-65e808bd-2703-452d-bf62-d941d9d799fd) good morning its @ra5hard your San Gabriel valley La County Neighbor from [@nasa-jpl](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/) / @eosdis-nasa, I made a page for [Lana](https://www.instagram.com/lanajharris/?hl=en) or [Latrice](https://www.zola.com/registry/robandtricedominicanrepublic) called [radio📻](https://virtiserv.github.io/radio) after a sonic weapon argument where I called whoever it was an M-f-er @BlaCKGIRLSCODE  for my hairloss and her association with [dead nigger asociation](https://youtu.be/NLZRYQMLDW4?t=199)... for this domain as a template and since it was clean I added a feed from my job because this is my notebook, and she is my bookkeeper thus its a template for her and I ran into some issues. Im trying to use non deprecated tags and having an issue getting the object tag to work with this embed and a lot of her audience is on foot after COVID and regrouping so it makes a great tool to be normal in the absence of the old living room tele. 
 [@codepen .io/virtiserv/pen/zxwJBYy](https://codepen.io/virtiserv/pen/zxwJBYy) <~ I may have been being blocked... But Im under assault and have other tasks to complete" src="https://github.com/user-attachments/assets/c1fbabeb-d5cf-4dc4-8713-fbdbe49c89ef" />
+
+
+<iframe title="Power 106" height="200" width="100%" src="https://www.iheart.com/live/power-106-6045/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
+
+ \\ [Mary J. Blige - Not Gon Cry](https://youtu.be/Xxk4e59M8og?si=SRnOB_AhD7x7oRJu) \\ [Telling The Truth · Mary J. Blige](https://youtu.be/ci8k4r1Ltlg?si=kIxyKn3b41p0Ueh-) // [Empty · Janet Jackson](https://youtu.be/m9rIjjGmJhM?list=RDm9rIjjGmJhM&t=17) // [Floetry - Say Yes](https://youtu.be/PCCGIXME164?list=RDm9rIjjGmJhM&t=19) // [Jill Scott – A Long Walk-Who Is Jill Scott?](https://youtu.be/5SK48Bk_RnI?si=NrlLBo3QbNqX78ok) // [Big Pun - It’s So Hard](https://youtu.be/eMIzWh1yhCA?list=RDDB_QSvLWFE4) // [The Offspring - The Kids Aren't Alright @nbcnews @bbc](https://youtu.be/7iNbnineUCI?t=98) // [AC/DC - Thunderstruck](https://youtu.be/v2AC41dglnM?t=64) //  [Keyshia Cole - Let It Go ft. Missy Elliott, Lil' Kim `latto/KenyaShoals`](https://youtu.be/Hybj2Gfk6G8?list=RDHybj2Gfk6G8&t=33) // [Lloyd - You - ft. Lil Wayne](https://youtu.be/YVLHaqeJzEk?list=RDHybj2Gfk6G8&t=29) // [Keyshia Cole - Shoulda Let You Go ft. Amina](https://youtu.be/23JYMuS_oEo?list=RDHybj2Gfk6G8&t=62) // [Ashanti - Baby](https://youtu.be/QThbui6twrI?list=RDHybj2Gfk6G8&t=119) // [Ja Rule - Put It On Me (Official Music Video) ft. Vita, Lil' Mo](https://youtu.be/V1D5lTxRwtQ?list=RDHybj2Gfk6G8&t=29) // [Fantasia - When I See U](https://youtu.be/R8iqEfje7Aw?list=RDHybj2Gfk6G8&t=30) // [Monica ° So _Gone_](https://youtu.be/k_BzIsVNDPo?si=m82Hy77l2hV-3MtO) // [Willing & Waiting · Mary J. Blige](https://youtu.be/-HaHf8iMmX4?t=19) // [Kool DJ Red Alert 98.7 Kiss FM 1991](https://youtu.be/C0SzL-W4n-Y?list=RDC0SzL-W4n-Y&t=4246) // [Global Tides @nasa @Podaac](https://youtu.be/PSJRymZ5bJs?t=1)
+
+
+<iframe title="Hot 107.9" height="200" width="100%" src="https://www.iheart.com/live/hot-1079-8936/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
+<iframe title="KTLA 5 News Los Angeles" height="200" width="100%" src="https://www.iheart.com/live/ktla-5-news-los-angeles-6927/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
+<iframe title="Radio Free 102.3" height="200" width="100%" src="https://www.iheart.com/live/radio-free-1023-12911/?embed=true" allow="autoplay; clipboard-write" frameborder="0"></iframe>
 
 ## Santa barbara
 [@esa https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=11.22/-13280946.13/4065198.52&layers=AQV202610_rgb_20261206_sentinel:1.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=11.22/-13280946.13/4065198.52&layers=AQV202610_rgb_20261206_sentinel:1.00:default)
