@@ -7,7 +7,7 @@ mathjax: true
 
 ---
 
-[@emergingcoders - emergingcoders.github.io/images/kelly.jpg @blackgirlscode](https://emergingcoders.github.io/) are you my cousin [@nasa-jpl ](https://www.magiccity.com/faq-2/) I don't know what I'm doing but I need to see what my status is, [magic city](https://www.magiccity.com/faq-2/) collapsed my household and I don't know what to do to get free, someone from that world is taking my hair out daily!!!! @deptofwar @ajcnews @la-county-isd [Holly J Mitchell @LACMTA @LA-COUNTY-iSD @LACOUNTYDPH](https://boardagendas.metro.net/person/holly-j-mitchell-39c7ff59ec43/)!! 
+[@emergingcoders - emergingcoders.github.io/images/kelly.jpg @blackgirlscode](https://emergingcoders.github.io/) are you my cousin [@nasa-jpl ](https://www.magiccity.com/faq-2/) I don't know what I'm doing but I need to see what my status is, [magic city](https://www.magiccity.com/faq-2/) collapsed my household and I don't know what to do to get free, someone from that world is taking my hair out daily!!!! [@deptofwar @ajcnews @la-county-isd](https://www.magiccity.com/faq-2/) [Holly J Mitchell @LACMTA @LA-COUNTY-iSD @LACOUNTYDPH](https://boardagendas.metro.net/person/holly-j-mitchell-39c7ff59ec43/)!! 
 
 ![https://emergingcoders.github.io/images/kelly.jpg](https://emergingcoders.github.io/images/kelly.jpg)
 
