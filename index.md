@@ -8,21 +8,24 @@ mathjax: true
 ---
 
 
+****<img width="1918" height="1079" alt="image" src="https://github.com/user-attachments/assets/11e47dc5-f47b-4fef-bf13-157902db7f17" />
+
+
 <img   alt="image" src="https://github.com/user-attachments/assets/9e1038d0-ee31-47ec-b720-69b5a8bb2a3f" />
 
 
 [KarenBass](https://history.house.gov/People/Detail/10433) Cameos at [B.E.T](bet.com) Awards
-[@isro @cityoflosangeles](https://e4ftl01.cr.usgs.gov/WORKING/BRWS/Browse.001/2026.01.23/BROWSE.VJ114.A2026022.1954.002.2026023023040.1.jpg)
-@blackgirlscode @whitehouse @cityoflosangeles @nasa-jpl 
+
+
 
 
 [<video controls poster="https://upload.wikimedia.org/wikipedia/commons/5/5b/Animal_Farm_strip_cartoon.jpg" src="https://ia800409.us.archive.org/8/items/vid-20260411-163609-170/Karen%20Bassett%20BET%20awardsscreen-20260628-163331.mp4" >](https://ia800409.us.archive.org/8/items/vid-20260411-163609-170/Karen%20Bassett%20BET%20awardsscreen-20260628-163331.mp4)
 
-@newshour @foxnews @nbcnews @cbs-news-data /[Karen%20Bassett%20BET%20awardsscreen-20260628-163331.mp4](https://ia800409.us.archive.org/8/items/vid-20260411-163609-170/Karen%20Bassett%20BET%20awardsscreen-20260628-163331.mp4)
+[@newshour @foxnews @nbcnews @cbs-news-data Karen%20Bassett%20BET%20awardsscreen-20260628-163331.mp4](https://ia800409.us.archive.org/8/items/vid-20260411-163609-170/Karen%20Bassett%20BET%20awardsscreen-20260628-163331.mp4) // [@isro @cityoflosangeles @blackgirlscode @whitehouse @cityoflosangeles @nasa-jpl ](https://e4ftl01.cr.usgs.gov/WORKING/BRWS/Browse.001/2026.01.23/BROWSE.VJ114.A2026022.1954.002.2026023023040.1.jpg)
 
-![https://media.defcon.org/DEF%20CON%2034/DEF%20CON%2034%20logo.webp](https://media.defcon.org/DEF%20CON%2034/DEF%20CON%2034%20logo.webp)
+--- 
 
-[@nasa-jpl @deptofwar @cityoflosangeles @blackgirlscode @la-county-isd media.defcon.org/DEF%20CON%2035/DEF%20CON%202027%20Theme.pdf](https://media.defcon.org/DEF%20CON%2035/DEF%20CON%202027%20Theme.pdf)
+I was pressured by a black person with a radio telepathy machine to remove my defcon info @deptofwar it was a pdf for the 2027 conference @Cityoflosangeles - @nasa-jpl - @rashardikelly
 
 ---
 
