@@ -8,6 +8,10 @@ mathjax: true
 ---
 
 
+<img   alt="image" src="https://github.com/user-attachments/assets/8cfaddbd-6511-48c9-8f1c-67ff4e767263" />
+
+![https://developers.google.com/static/community/nvidia/images/flow.png](https://developers.google.com/static/community/nvidia/images/flow.png) 
+
 ## @nasa-jpl @nasa-pds
 [@howard-university-web-services @blackgirlscode @google](https://www.youtube.com/hashtag/google) , I don't know how to clear this @googleworkspace I get [deceptive site ahead](https://www.contentstack.com/docs/launch/troubleshooting-browser-dangerous-site-warnings) ... @nasa-giss @doug-newman-nasa I found a couple of youtube vids I will try to work through Ana n article on HubSpot [🔥FIXED: Deceptive Site Ahead Warning How to Remove a Deceptive Site Warning from your Website Fast](https://youtu.be/eG65WUJSVQ4?t=59) // [Step-by-Step Guide on how to remove Deceptive Site Ahead Error from Google Chrome](https://youtu.be/mxZS2hv9Kik?si=LjNIu-xb6toAo7Sa) - 
 ::warning:: This site is unsafe
