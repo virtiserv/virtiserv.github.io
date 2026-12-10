@@ -382,7 +382,7 @@ p::first-letter {
     display: flex;
     flex-flow: column;
     padding: 5px;
-    max-width: content;
+    width: max-content;
     margin: auto;
     background: #454b1b50;
   }
@@ -881,9 +881,9 @@ nav {
     li {
       padding: 5px 0px;
       line-height: 16px;
-      // padding-right:17px;
+    /*  // padding-right:17px;
       // position:relative;
-      // right:-12px;
+      // right:-12px; */
 
       &.tag-h1 {
         font-size: 1em;
@@ -918,10 +918,10 @@ nav {
 
 
 
-    // .active {
+  /*  // .active {
     //   border-right:solid 4px #39C;
     //   padding-right:13px;
-    // }
+    // } */
   }
 }
 
@@ -5576,7 +5576,7 @@ animation: 1s ease-out 0s 1 slideInFromLeft;
 .gullies div:nth-child(5) {
   background: #3df28b;
 
-    animation: 3s infinite alternate 0s 1 slideInFromLeft;  
+    animation: .9s ease-out 0s 1 slideInFromLeft;
 
 }
 
