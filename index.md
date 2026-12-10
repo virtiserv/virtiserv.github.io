@@ -7,14 +7,12 @@ mathjax: true
 
 ---
 
-## Rashard Kelly 
-MRO JUNO iSS [_ECOSTRESS_](https://ecostress.jpl.nasa.gov/gallerylist) [ALt - github.com/kellyrashardiman/kellyrashardiman.github.io](https://github.com/kellyrashardiman/kellyrashardiman.github.io/tree/master) + [homepage alt - kellyrashardiman.github.io](https://kellyrashardiman.github.io/) . . . @ucla hi from [Remote @Nasa-JPL](https://holetoanotheruniverse40.github.io/compiling/) 
 
-![mc](https://web.archive.org/web/20060622000110im_/http://mpfwww.jpl.nasa.gov/martianchronicle/martianchron5/masthead5.gif)
+<img   alt="image" src="https://github.com/user-attachments/assets/9e1038d0-ee31-47ec-b720-69b5a8bb2a3f" />
 
 
-
-# KarenBass Cameos at [B.E.T](bet.com) Awards [@isro](https://e4ftl01.cr.usgs.gov/WORKING/BRWS/Browse.001/2026.01.23/BROWSE.VJ114.A2026022.1954.002.2026023023040.1.jpg)
+# KarenBass Cameos at [B.E.T](bet.com) Awards
+[@isro @cityoflosangeles](https://e4ftl01.cr.usgs.gov/WORKING/BRWS/Browse.001/2026.01.23/BROWSE.VJ114.A2026022.1954.002.2026023023040.1.jpg)
 @blackgirlscode @whitehouse @cityoflosangeles @nasa-jpl 
 
 
@@ -55,6 +53,11 @@ Top view snow [Link @EOSdis-NASA](https://ladsweb.modaps.eosdis.nasa.gov/stream/
 <img  alt="image" src="https://github.com/user-attachments/assets/8a973a1c-fcc2-4911-81ad-252137fbbb3f" />
 <img  alt="image" src="https://github.com/user-attachments/assets/0c85fcad-e27c-49aa-999c-96d0c725d614" />
 
+
+## Rashard Kelly 
+MRO JUNO iSS [_ECOSTRESS_](https://ecostress.jpl.nasa.gov/gallerylist) [ALt - github.com/kellyrashardiman/kellyrashardiman.github.io](https://github.com/kellyrashardiman/kellyrashardiman.github.io/tree/master) + [homepage alt - kellyrashardiman.github.io](https://kellyrashardiman.github.io/) . . . @ucla hi from [Remote @Nasa-JPL](https://holetoanotheruniverse40.github.io/compiling/) 
+
+![mc](https://web.archive.org/web/20060622000110im_/http://mpfwww.jpl.nasa.gov/martianchronicle/martianchron5/masthead5.gif)
 
 [@emergingcoders - emergingcoders.github.io/images/kelly.jpg @blackgirlscode](https://emergingcoders.github.io/) are you my cousin [@nasa-jpl ](https://www.magiccity.com/faq-2/) I don't know what I'm doing but I need to see what my status is, [magic city](https://www.magiccity.com/faq-2/) collapsed my household and I don't know what to do to get free, someone from that world is taking my hair out daily!!!! [@deptofwar @ajcnews @la-county-isd](https://www.magiccity.com/faq-2/) [Holly J Mitchell @LACMTA @LA-COUNTY-iSD @LACOUNTYDPH](https://boardagendas.metro.net/person/holly-j-mitchell-39c7ff59ec43/)!! 
 
