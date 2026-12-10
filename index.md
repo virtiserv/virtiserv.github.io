@@ -8,6 +8,9 @@ mathjax: true
 ---
 
 
+@foratlanta I will figure out savannah later @doug-newman-nasa, @whitehouse said I owe some districts work back east [@doi-do @usgs https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=12.07/-9007257.10/3766692.21&layers=AQV202610_chla_20261208_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=12.07/-9007257.10/3766692.21&layers=AQV202610_chla_20261208_sentinel:1.00:0.00:30.00:default)
+
+<img   alt="image" src="https://github.com/user-attachments/assets/6e500340-9bf2-4868-8e3e-71fc89ac9e22" />
 
 # Dangerous site
 hi [@deptofwar I removed some defon docs I'm not dangerous @rashardikelly @nasa-jpl @eosdis-nasa @doug-newman-nasa @CityOfLosAngeles](https://history.house.gov/People/Detail/10433)
