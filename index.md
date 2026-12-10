@@ -8,6 +8,16 @@ mathjax: true
 ---
 
 
+## @nasa-jpl @nasa-pds
+[@howard-university-web-services @blackgirlscode @google](https://www.youtube.com/hashtag/google) , I don't know how to clear this @googleworkspace I get [deceptive site ahead](https://www.contentstack.com/docs/launch/troubleshooting-browser-dangerous-site-warnings) ... @nasa-giss @doug-newman-nasa I found a couple of youtube vids I will try to work through Ana n article on HubSpot [🔥FIXED: Deceptive Site Ahead Warning How to Remove a Deceptive Site Warning from your Website Fast](https://youtu.be/eG65WUJSVQ4?t=59) // [Step-by-Step Guide on how to remove Deceptive Site Ahead Error from Google Chrome](https://youtu.be/mxZS2hv9Kik?si=LjNIu-xb6toAo7Sa) - 
+::warning:: This site is unsafe
+The site [https://virtiserv.github.io/](https://virtiserv.github.io/) contains harmful content, including pages that:
+
+Try to trick visitors into sharing personal info or downloading software
+
+<img  alt="image" src="https://github.com/user-attachments/assets/38cbabff-d068-4b76-a3c8-9c9576c23271" />
+
+
 @foratlanta I will figure out savannah later @doug-newman-nasa, @whitehouse said I owe some districts work back east [@doi-do @usgs https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=12.07/-9007257.10/3766692.21&layers=AQV202610_chla_20261208_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=12.07/-9007257.10/3766692.21&layers=AQV202610_chla_20261208_sentinel:1.00:0.00:30.00:default)
 
 <img   alt="image" src="https://github.com/user-attachments/assets/6e500340-9bf2-4868-8e3e-71fc89ac9e22" />
