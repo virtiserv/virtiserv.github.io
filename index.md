@@ -11,7 +11,7 @@ mathjax: true
 <img   alt="image" src="https://github.com/user-attachments/assets/9e1038d0-ee31-47ec-b720-69b5a8bb2a3f" />
 
 
-# KarenBass Cameos at [B.E.T](bet.com) Awards
+[KarenBass](https://history.house.gov/People/Detail/10433) Cameos at [B.E.T](bet.com) Awards
 [@isro @cityoflosangeles](https://e4ftl01.cr.usgs.gov/WORKING/BRWS/Browse.001/2026.01.23/BROWSE.VJ114.A2026022.1954.002.2026023023040.1.jpg)
 @blackgirlscode @whitehouse @cityoflosangeles @nasa-jpl 
 
