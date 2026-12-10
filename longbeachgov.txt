@@ -1,0 +1,35 @@
+5625705091
+citymanager@longbeach.gov
+==LONGBEACH.GOV
+nslookup -type=mx longbeach.gov 
+nslookup -type=mx longbeach.gov 
+longbeach.gov	mail exchanger = 10 mxa-00539a01.gslb.pphosted.com.
+longbeach.gov	mail exchanger = 10 mxb-00539a01.gslb.pphosted.com.
+~/.../virtiserv/virtiserv.github.io $ nslookup -type=mx  mxa-00539a01.gslb.pphosted.com                  Server:         8.8.8.8            Address:        8.8.8.8#53     ddd                                       Non-authoritative answer:          *** Can't find mxa-00539a01.gslb.pphosted.com: No answer                                                 Authoritative answers can be found from:                              gslb.pphosted.com                          origin = ns-sc4.proofpoint.com                                        mail addr = ops.proofpoint.com                                        serial = 2026121084                refresh = 10800                    retry = 3600                       expire = 604800                    minimum = 60                                                  ~/.../virtiserv/virtiserv.github.io
+
+
+==JPL.NASA.GOV
+jpl.nasa.gov	mail exchanger = 20 mxa-0020b901.gslb.pphosted.com.
+jpl.nasa.gov	mail exchanger = 20 mxb-0020b901.gslb.pphosted.com.
+*** Can't find mxb-0020b901.gslb.pphosted.com.: No answer                                                Authoritative answers can be found from:                              gslb.pphosted.com                          origin = ns-sc4.proofpoint.com
+        mail addr = ops.proofpoint.com                                        serial = 2026121090                refresh = 10800
+        retry = 3600                       expire = 604800                    minimum = 60
+
+
+
+==SPACEX.COM
+spacex.com	mail exchanger = 5 mxa-003ea501.gslb.gpphosted.com.
+spacex.com	mail exchanger = 5 mxb-003ea501.gslb.gpphosted.com.
+Non-authoritative answer:
+*** Can't find mxb-003ea501.gslb.gpphosted.com: No answer
+
+Authoritative answers can be found from:
+gslb.gpphosted.com
+	origin = ns-sc4.proofpoint.com
+	mail addr = hostmaster.ns-sc4.proofpoint.com
+	serial = 2026120724
+	refresh = 10800
+	retry = 3600
+	expire = 604800
+	minimum = 60
+
