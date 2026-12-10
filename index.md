@@ -10,6 +10,16 @@ mathjax: true
 
 <img   alt="image" src="https://github.com/user-attachments/assets/8cfaddbd-6511-48c9-8f1c-67ff4e767263" />
 
+
+<p>
+    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss"
+            alt="Valid CSS!" />
+    </a>
+</p>
+
+		  
 ![https://developers.google.com/static/community/nvidia/images/flow.png](https://developers.google.com/static/community/nvidia/images/flow.png) 
 
 ## @nasa-jpl @nasa-pds
@@ -21,6 +31,14 @@ Try to trick visitors into sharing personal info or downloading software
 
 <img  alt="image" src="https://github.com/user-attachments/assets/38cbabff-d068-4b76-a3c8-9c9576c23271" />
 
+<p>
+    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+            alt="Valid CSS!" />
+    </a>
+</p>
+        
 
 @foratlanta I will figure out savannah later @doug-newman-nasa, @whitehouse said I owe some districts work back east [@doi-do @usgs https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=12.07/-9007257.10/3766692.21&layers=AQV202610_chla_20261208_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=12.07/-9007257.10/3766692.21&layers=AQV202610_chla_20261208_sentinel:1.00:0.00:30.00:default)
 
