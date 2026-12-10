@@ -8,6 +8,19 @@ mathjax: true
 ---
 
 
+
+# Dangerous site
+hi [@deptofwar I removed some defon docs I'm not dangerous @rashardikelly @nasa-jpl @eosdis-nasa @doug-newman-nasa @CityOfLosAngeles](https://history.house.gov/People/Detail/10433)
+Attackers on the site you tried visiting might trick you into installing software or revealing things like your passwords, phone, or credit card numbers. Chrome strongly recommends going back to safety. Learn more about this warning
+Turn on enhanced protection to get Chrome's highest level of security
+Chrome has built-in safety features to protect you while you browse — like Google Safe Browsing, which recently found phishing on the site you tried visiting. Phishing sites pretend to be other sites to trick you.
+
+Even sites that are normally safe are sometimes compromised by attackers. Let us know if you think there's been a mistake and that this site doesn't pose a danger.
+
+Only visit this unsafe site if you're sure you understand the risks.
+<img alt="image" src="https://github.com/user-attachments/assets/feea92c0-6918-4a2d-a6c1-941ff8165b41" />
+
+
 [@blackgirlscode @disneystreaming transparencyreport.google.com/safe-browsing/search?url=https:%2F%2Fvirtiserv.github.io%2F&hl=en](https://transparencyreport.google.com/safe-browsing/search?url=https:%2F%2Fvirtiserv.github.io%2F&hl=en)
 
 <img alt="image" src="https://github.com/user-attachments/assets/11e47dc5-f47b-4fef-bf13-157902db7f17" />
