@@ -9,7 +9,7 @@ mathjax: true
 
 
 [@nasa](https://e4ftl01.cr.usgs.gov//ASTT/AST_L1AE.003/2026.04.20/AST_L1AE_00304202026135904_20260420102233_1767025.hdf) ///////
-Hello @Deptofwar @NASA-JPL I'm going to try [DirBuster](https://sectools.org/tool/dirbuster/) soon on some @USGS file structures @doug-newman-nasa I don't want my phone to get bricked by a vigilante ... The Dir `WORKING` is hidden from the [DocumentRoot](https://docs.oracle.com/cd/E19857-01/820-5704/bhapq/index.html) @doi-do @nasa-pds @eosdis-nasa the `ASTT` Dir might be the @USGS side of [Aster - asterweb.jpl.nasa.gov/](https://asterweb.jpl.nasa.gov/) , if I could figure out this @github hash I could get to what I'm searching for 
+Hello @Deptofwar @NASA-JPL I'm going to try [DirBuster](https://sectools.org/tool/dirbuster/) soon on some @USGS file structures @doug-newman-nasa I don't want my phone to get bricked by a vigilante ... The Dir `WORKING` is hidden from the [DocumentRoot](https://docs.oracle.com/cd/E19857-01/820-5704/bhapq/index.html) @doi-do @nasa-pds @eosdis-nasa the `ASTT` Dir might be the @USGS side of [Aster - asterweb.jpl.nasa.gov/](https://asterweb.jpl.nasa.gov/) , if I could figure out this @github hash I could get to what I'm searching for [https://e4ftl01.cr.usgs.gov/WORKING/BRWS/Browse.001/ @blackgirlscode ](https://e4ftl01.cr.usgs.gov/WORKING/BRWS/Browse.001/)
 `github.com/user-attachments/assets/581dd4c5-a746-43c5-bc84-dd0d0a700639`
 <img width="1024" height="943" alt="image" src="https://github.com/user-attachments/assets/581dd4c5-a746-43c5-bc84-dd0d0a700639" />
 
