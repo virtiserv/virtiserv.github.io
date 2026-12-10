@@ -6,19 +6,24 @@
 @import url('https://fonts.googleapis.com/css?family=Architects+Daughter');
 @import url('https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Ubuntu+Sans:ital,wght@0,100..800;1,100..800&display=swap');
 @import url("https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&display=swap");
-
-@font-face {
-  font-family: Cluster;
-  src: url(https://raw.githubusercontent.com/ThakaRashard/thakarashardOLD/master/assets/fonts/clusrg__.ttf);
-}
-
-@font-face {
-  font-family: Cluster;
-  src: url(https://raw.githubusercontent.com/ThakaRashard/thakarashardOLD/master/assets/fonts/clusrg__.ttf);
-}
 @import "fonts";
-/* @import "rouge-base16-dark";@import "normalize"; */
 @import url("https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&display=swap");
+
+@font-face {
+  font-family: Cluster;
+  src: url(https://raw.githubusercontent.com/ThakaRashard/thakarashardOLD/master/assets/fonts/clusrg__.ttf);
+}
+
+@font-face {
+  font-family: Cluster;
+  src: url(https://raw.githubusercontent.com/ThakaRashard/thakarashardOLD/master/assets/fonts/clusrg__.ttf);
+}
+
+@font-face {
+  font-family: ScienceGothic;
+  src: url(https://github.com/virtiserv/thakarashard/raw/refs/heads/master/assets/fonts/ScienceGothic.ttf);
+}
+
 
 html {
   color: white;
@@ -39,10 +44,10 @@ html {
 }
 
 body {
-  width: 100vw;
+  width: 95vw;
   height: 100vh;
   margin:auto;
-  object-fit: contain;
+
 }
 
 /*
