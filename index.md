@@ -9,7 +9,10 @@ mathjax: true
 
 [YMA SUMAC](https://rashardkelly.tumblr.com/post/835562943322210304/yma-sumac-mambo-1955-latin-folk-jazz?is_related_post=1) /// [@CityOfLosAngeles @deptofwar @nsa-jpl @blackgirlscode ](https://rashardkelly.tumblr.com/post/835612508043804672/super-dimension-fortress-macross-do-you-remember?is_related_post=1)
  <div class="tumblr-post" data-href="https://embed.tumblr.com/embed/post/VUJK5OHIXNdU-sRMI--LOw/835562943322210304" data-did="6c79423f5aafef00fbfc0f15de2e47f74bbc8b4b"><a href="https://rashardkelly.tumblr.com/post/835562943322210304/yma-sumac-mambo-1955-latin-folk-jazz">https://rashardkelly.tumblr.com/post/835562943322210304/yma-sumac-mambo-1955-latin-folk-jazz</a></div>  <script async src="https://assets.tumblr.com/post.js"></script>
- 
+
+[@deptofwar @nasa-pds @howard-university-web-services @whitehouse https://www.proofpoint.com/us/blog/email-and-cloud-threats/elon-musk-wants-send-you-to-mars-recent-odd-lures](https://www.proofpoint.com/us/blog/email-and-cloud-threats/elon-musk-wants-send-you-to-mars-recent-odd-lures)
+ <img  alt="image" src="https://github.com/user-attachments/assets/64799262-76a0-45a6-9fb6-732217a0e220" />
+
 
 [https://rashardkelly.tumblr.com/post/835659863011049472](https://rashardkelly.tumblr.com/post/835659863011049472)
 <img   alt="tumblr_c7983cc35bdafdf1208d3a9c53f101ab_c34087c2_1280" src="https://github.com/user-attachments/assets/cd0a5593-e818-4eac-93eb-e7dd0d627801" />
