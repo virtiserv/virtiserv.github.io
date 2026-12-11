@@ -7,6 +7,21 @@ mathjax: true
 
 ---
 
+[YMA SUMAC](https://rashardkelly.tumblr.com/post/835562943322210304/yma-sumac-mambo-1955-latin-folk-jazz?is_related_post=1) /// [@CityOfLosAngeles @deptofwar @nsa-jpl @blackgirlscode ](https://rashardkelly.tumblr.com/post/835612508043804672/super-dimension-fortress-macross-do-you-remember?is_related_post=1)
+ <div class="tumblr-post" data-href="https://embed.tumblr.com/embed/post/VUJK5OHIXNdU-sRMI--LOw/835562943322210304" data-did="6c79423f5aafef00fbfc0f15de2e47f74bbc8b4b"><a href="https://rashardkelly.tumblr.com/post/835562943322210304/yma-sumac-mambo-1955-latin-folk-jazz">https://rashardkelly.tumblr.com/post/835562943322210304/yma-sumac-mambo-1955-latin-folk-jazz</a></div>  <script async src="https://assets.tumblr.com/post.js"></script>
+ 
+
+[https://rashardkelly.tumblr.com/post/835659863011049472](https://rashardkelly.tumblr.com/post/835659863011049472)
+<img   alt="tumblr_c7983cc35bdafdf1208d3a9c53f101ab_c34087c2_1280" src="https://github.com/user-attachments/assets/cd0a5593-e818-4eac-93eb-e7dd0d627801" />
+
+<img  alt="tumblr_c2eacf7bcb2a7608a40d8fee153bcbdc_03bfdcdb_1280" src="https://github.com/user-attachments/assets/1b02d8ad-0bbb-4119-a0c1-e145115e745b" />
+
+[<video controls    loading="lazy"   src="https://archive.org/download/saa2-master/secciWaterTransparencyDiscussionNASAJPLVirtiserVVID_20261209_112807167.mp4" type="video/mp4" />](https://archive.org/download/saa2-master/secciWaterTransparencyDiscussionNASAJPLVirtiserVVID_20261209_112807167.mp4)
+
+[<video controls    loading="lazy"   src="https://ia600802.us.archive.org/20/items/saa2-master/VID_20261210_153701098.mp4" type="video/mp4" />](https://ia600802.us.archive.org/20/items/saa2-master/VID_20261210_153701098.mp4)
+
+[https://rashardkelly.tumblr.com/post/835666398400462848/power106la-nice-acoustics-megantheestallion](https://rashardkelly.tumblr.com/post/835666398400462848/power106la-nice-acoustics-megantheestallion)
+<img  alt="image" src="https://github.com/user-attachments/assets/f0f26886-83ac-4aa6-a906-8b6de540914d" />
 
 ## mayor Raman
 @cityoflosangeles
@@ -179,7 +194,7 @@ Hello @Deptofwar @NASA-JPL I'm going to try [DirBuster](https://sectools.org/too
 <script src="https://gist.github.com/rashard/57d7874e695debf31ffe933855fd5b01.js"></script>
 ```
 
-[<video controls    loading="lazy"   src="https://archive.org/download/saa2-master/secciWaterTransparencyDiscussionNASAJPLVirtiserVVID_20261209_112807167.mp4" type="video/mp4" />](https://archive.org/download/saa2-master/secciWaterTransparencyDiscussionNASAJPLVirtiserVVID_20261209_112807167.mp4)
+
 
 <img  alt="image" src="https://github.com/user-attachments/assets/b10c28d9-5a7c-4a6a-aa33-0a818ad1c990" />
 
