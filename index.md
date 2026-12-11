@@ -7,9 +7,14 @@ mathjax: true
 
 ---
 
+
+[https://images.squarespace-cdn.com/content/v1/603d5307619ec655aab8c728/a5437f8a-5e74-45b0-8418-861438619cf7/LogoTitleWhiteColor.png?format=300w](https://images.squarespace-cdn.com/content/v1/603d5307619ec655aab8c728/a5437f8a-5e74-45b0-8418-861438619cf7/LogoTitleWhiteColor.png?format=300w) 
+
 [YMA SUMAC](https://rashardkelly.tumblr.com/post/835562943322210304/yma-sumac-mambo-1955-latin-folk-jazz?is_related_post=1) /// [@CityOfLosAngeles @deptofwar @nsa-jpl @blackgirlscode ](https://rashardkelly.tumblr.com/post/835612508043804672/super-dimension-fortress-macross-do-you-remember?is_related_post=1)
  <div class="tumblr-post" data-href="https://embed.tumblr.com/embed/post/VUJK5OHIXNdU-sRMI--LOw/835562943322210304" data-did="6c79423f5aafef00fbfc0f15de2e47f74bbc8b4b"><a href="https://rashardkelly.tumblr.com/post/835562943322210304/yma-sumac-mambo-1955-latin-folk-jazz">https://rashardkelly.tumblr.com/post/835562943322210304/yma-sumac-mambo-1955-latin-folk-jazz</a></div>  <script async src="https://assets.tumblr.com/post.js"></script>
 
+
+![https://images.squarespace-cdn.com/content/v1/603d5307619ec655aab8c728/a5437f8a-5e74-45b0-8418-861438619cf7/LogoTitleWhiteColor.png?format=300w](https://images.squarespace-cdn.com/content/v1/603d5307619ec655aab8c728/a5437f8a-5e74-45b0-8418-861438619cf7/LogoTitleWhiteColor.png?format=300w) 
 [@deptofwar @nasa-pds @howard-university-web-services @whitehouse https://www.proofpoint.com/us/blog/email-and-cloud-threats/elon-musk-wants-send-you-to-mars-recent-odd-lures](https://www.proofpoint.com/us/blog/email-and-cloud-threats/elon-musk-wants-send-you-to-mars-recent-odd-lures)
  <img  alt="image" src="https://github.com/user-attachments/assets/64799262-76a0-45a6-9fb6-732217a0e220" />
 
