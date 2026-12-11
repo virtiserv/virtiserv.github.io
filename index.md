@@ -8,6 +8,8 @@ mathjax: true
 ---
 
 
+![https://d1ejlg980osaur.cloudfront.net/pdsimg-atlas/atlas:pds4:mars_2020:perseverance:/mars2020_navcam_ops_mosaic/browse/sol/00002/ids/rdr/mosaic/N_LRGB_0002_RASF0010052_CYP_S_STERONVJ01.png::0:lg.webp](https://d1ejlg980osaur.cloudfront.net/pdsimg-atlas/atlas:pds4:mars_2020:perseverance:/mars2020_navcam_ops_mosaic/browse/sol/00002/ids/rdr/mosaic/N_LRGB_0002_RASF0010052_CYP_S_STERONVJ01.png::0:lg.webp)
+
 <img   alt="image" src="https://github.com/user-attachments/assets/8cfaddbd-6511-48c9-8f1c-67ff4e767263" />
 
 
