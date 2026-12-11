@@ -9,7 +9,7 @@ mathjax: true
 
 [@nasa-pds, The Mosaics are amazing! @nasa-jpl](https://pds-imaging.jpl.nasa.gov/tools/atlas/archive-explorer?mission=mars_2020&bundle=mars2020_navcam_ops_mosaic&pds=4&uri=atlas:pds4:mars_2020:perseverance:/mars2020_navcam_ops_mosaic/browse/sol/00002/ids/rdr/mosaic/N_LRGB_0002_RZS_0010052_POL_L_AUTOGENJ02.png-)
 
-![https://pds-imaging.jpl.nasa.gov/api/data/atlas:pds4:mars_2020:perseverance:/mars2020_navcam_ops_mosaic/browse/sol/00002/ids/rdr/mosaic/N_LRGB_0002_RZS_0010052_POL_L_AUTOGENJ02.png::0:lg](https://pds-imaging.jpl.nasa.gov/api/data/atlas:pds4:mars_2020:perseverance:/mars2020_navcam_ops_mosaic/browse/sol/00002/ids/rdr/mosaic/N_LRGB_0002_RZS_0010052_POL_L_AUTOGENJ02.png::0:lg)
+![https://pds-imaging.jpl.nasa.gov/api/data/atlas:pds4:mars_2020:perseverance:/mars2020_navcam_ops_mosaic/browse/sol/00002/ids/rdr/mosaic/N_LRGB_0002_RZS_0010052_POL_L_AUTOGENJ02.png::0:lg](https://d1ejlg980osaur.cloudfront.net/pdsimg-atlas/atlas:pds4:mars_2020:perseverance:/mars2020_navcam_ops_mosaic/browse/sol/00002/ids/rdr/mosaic/N_LRGB_0002_RZS_0010052_POL_L_AUTOGENJ02.png::0:md.webp)
 
 
 ![https://d1ejlg980osaur.cloudfront.net/pdsimg-atlas/atlas:pds4:mars_2020:perseverance:/mars2020_navcam_ops_mosaic/browse/sol/00002/ids/rdr/mosaic/N_LRGB_0002_RASF0010052_CYP_S_STERONVJ01.png::0:lg.webp](https://d1ejlg980osaur.cloudfront.net/pdsimg-atlas/atlas:pds4:mars_2020:perseverance:/mars2020_navcam_ops_mosaic/browse/sol/00002/ids/rdr/mosaic/N_LRGB_0002_RASF0010052_CYP_S_STERONVJ01.png::0:lg.webp)
