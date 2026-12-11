@@ -11,7 +11,7 @@ mathjax: true
 ## mayor Raman
 @cityoflosangeles
 
-<div class="tupperware">
+<div class="section_2col ">
     
 {% for image in site.static_files %}
     {% if image.path contains 'assets/images/gallery-mayor-raman-latimes' | sort: 'date' | reverse %} 
