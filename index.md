@@ -7,6 +7,51 @@ mathjax: true
 
 ---
 
+
+## mayor Raman
+@cityoflosangeles
+
+<div class="tupperware">
+    
+{% for image in site.static_files %}
+    {% if image.path contains 'assets/images/gallery-mayor-raman-latimes' | sort: 'date' | reverse %} 
+        <a href="{{ site.baseurl }}{{ image.path }}" target="_blank">
+            <img src="{{ site.baseurl }}{{ image.path }}" alt="" class="img-thumbnail" />
+        </a>
+    {% endif %}
+{% endfor %}
+
+</div>
+
+## las vegas
+@emit-sds @nasa-jpl @Blackgirlscode @nbcnews @cbs-news-data
+
+<div class="tupperware">
+    
+{% for image in site.static_files %}
+    {% if image.path contains 'assets/images/gallery-emit-vegas' | sort: 'date'  %} 
+        <a href="{{ site.baseurl }}{{ image.path }}" target="_blank">
+            <img src="{{ site.baseurl }}{{ image.path }}" alt="" class="img-thumbnail" />
+        </a>
+    {% endif %}
+{% endfor %}
+
+</div>
+
+![https://raw.githubusercontent.com/virtiserv/virtiserv.github.io/refs/heads/master/assets/images/gallery-insight01/D_MRGB_0010XCPGH1H100CYL_S__HORIZONM1.PNG](https://raw.githubusercontent.com/virtiserv/virtiserv.github.io/refs/heads/master/assets/images/gallery-insight01/D_MRGB_0010XCPGH1H100CYL_S__HORIZONM1.PNG)
+
+<div class="tupperware">
+    
+{% for image in site.static_files %}
+    {% if image.path contains 'assets/images/gallery-aviris-palisades-eaton' | sort: 'date'  %} 
+        <a href="{{ site.baseurl }}{{ image.path }}" target="_blank">
+            <img src="{{ site.baseurl }}{{ image.path }}" alt="" class="img-thumbnail" />
+        </a>
+    {% endif %}
+{% endfor %}
+
+</div>
+
 [@nasa-pds, The Mosaics are amazing! @nasa-jpl](https://pds-imaging.jpl.nasa.gov/tools/atlas/archive-explorer?mission=mars_2020&bundle=mars2020_navcam_ops_mosaic&pds=4&uri=atlas:pds4:mars_2020:perseverance:/mars2020_navcam_ops_mosaic/browse/sol/00002/ids/rdr/mosaic/N_LRGB_0002_RZS_0010052_POL_L_AUTOGENJ02.png-)
 
 ![https://pds-imaging.jpl.nasa.gov/api/data/atlas:pds4:mars_2020:perseverance:/mars2020_navcam_ops_mosaic/browse/sol/00002/ids/rdr/mosaic/N_LRGB_0002_RZS_0010052_POL_L_AUTOGENJ02.png::0:lg](https://d1ejlg980osaur.cloudfront.net/pdsimg-atlas/atlas:pds4:mars_2020:perseverance:/mars2020_navcam_ops_mosaic/browse/sol/00002/ids/rdr/mosaic/N_LRGB_0002_RZS_0010052_POL_L_AUTOGENJ02.png::0:md.webp)
