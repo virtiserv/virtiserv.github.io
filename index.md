@@ -10,6 +10,9 @@ mathjax: true
 
 <iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 
+[tumblr.com/lacounty @CiSAGOV  @CiTYOFLOSANGELES @NASA-JPL @LA-COUNTY-ISD @tumblr .com/lacounty ](https://www.tumblr.com/lacounty)
+<img  alt="image @CiTYOFLOSANGELES @NASA-JPL @LA-COUNTY-ISD @tumblr .com/lacity " src="https://github.com/user-attachments/assets/eefdf242-fc86-4a57-8cfb-01a7cbce717f" />
+
 [@CiTYOFLOSANGELES @NASA-JPL @LA-COUNTY-ISD @tumblr .com/lacity](https://www.tumblr.com/lacity)
 
 <img  alt="image" src="https://github.com/user-attachments/assets/89cae74e-42e6-4bf1-a936-937a0346b8db" />
