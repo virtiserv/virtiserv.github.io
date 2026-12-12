@@ -11,7 +11,84 @@ mathjax: true
 <iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 
 
+
+[@nasa-jpl @naSA-PDS https://an.rsl.wustl.edu/su/Da8f9T7Ls](https://an.rsl.wustl.edu/su/Da8f9T7Ls) 
+THE SURFACE ACTIVITY OVERVIEW is super helpful! [link @cityoflosangeles](https://an.rsl.wustl.edu/su/Da8f9T7Ls) 
+
+
+<p>
+    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss"
+            alt="Valid CSS!" />
+    </a>
+</p>
+
+
+<div class="section_2col ">
+
+
+<img alt=" @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds image" src="https://github.com/user-attachments/assets/a598f71c-fad5-4bbc-8c62-837d4f5ba590" />
+
+
+    
+<img   alt="image" src="https://github.com/user-attachments/assets/3b316ac6-97c2-47d3-b440-2b13de24e113" />
+
+
+<img alt=" @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds image" src="https://github.com/user-attachments/assets/a598f71c-fad5-4bbc-8c62-837d4f5ba590" />
+
+
+
+<img  alt="D000M0118_607017340RADLF0000_0677M3_0PCT" src="https://github.com/user-attachments/assets/6638118a-c8f2-4909-9799-9deb82bf0d6b" />
+
+
+<img alt=" @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds image" src="https://github.com/user-attachments/assets/a598f71c-fad5-4bbc-8c62-837d4f5ba590" />
+
+
+
+<img alt="D004L0010_597413863CPG_F0002_0080M2" src="https://github.com/user-attachments/assets/42618e26-4422-4f1d-8beb-51ee81e35827" />
+
+
+<img alt="image" src="https://github.com/user-attachments/assets/0db00b2f-2844-48c8-bbe6-195a6d72767f" />
+
+
+<img alt=" @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds image" src="https://github.com/user-attachments/assets/a598f71c-fad5-4bbc-8c62-837d4f5ba590" />
+
+
+
+</div>
+
+
+[@NASA-JPL](https://an.rsl.wustl.edu/su/Da8f9T7Ls) did someone or a blast move the lander ? [https://an.rsl.wustl.edu/su/Da8f9T7Ls](https://an.rsl.wustl.edu/su/Da8f9T7Ls) proof point.com might be onto something
+[Deptofwar](https://www.facebook.com/groups/spaceintel101/posts/1495243864191762/) insight is in safe mode, but its a seismograph the [Mission Ended _Occurred 4 years ago_]() status cant be accurate, its a waste @nasa-jpl is it destructive to retract the solar array to clear it of debris ? [@nasa-giss @nasa](https://share.google/aimode/Gu57AXOefloCd50Vb) . . . @whitehouse [@cisagov @longbeachinnovationteam @la-county-isd @cityoflosangeles @nasa-jpl @Glackgirlscode](https://github.com/rashardikelly/_virtiserv/blob/master/longbeachgov.txt)
+
+[https://science.nasa.gov/mission/insight - ](https://science.nasa.gov/mission/insight/)
+
+
+[@nasa https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:nsyt:insight_lander:/insight_cameras/data/sol/0010/mipl/rdr/idc/D004L0010_597413863CPG_F0002_0080M2.VIC](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:nsyt:insight_lander:/insight_cameras/data/sol/0010/mipl/rdr/idc/D004L0010_597413863CPG_F0002_0080M2.VIC) 
+
+
+[@nasa-pds https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:nsyt:insight_lander:/insight_cameras/data/sol/0004/mipl/rdr/idc/D000M0004_596887679DSG_F0000_0546M1.VIC @nasa-jpl @deptofwar](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:nsyt:insight_lander:/insight_cameras/data/sol/0004/mipl/rdr/idc/D000M0004_596887679DSG_F0000_0546M1.VIC) 
+<img   alt="D000M0004_596887679DSG_F0000_0546M1" src="https://github.com/user-attachments/assets/b96c994e-e263-4c30-900c-59cc6d477c1d" />
+
+[pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds3:mer:spirit:/mer2ho_0xxx/data/sol0001/edr/2r126468012edn0000p1002l0m1.img](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds3:mer:spirit:/mer2ho_0xxx/data/sol0001/edr/2r126468012edn0000p1002l0m1.img)
+<img   alt="2r126468012edn0000p1002l0m1 img @nasa-jpl https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds3:mer:spirit:/mer2ho_0xxx/data/sol0001/edr/2r126468012edn0000p1002l0m1.img @blackgirlscode @hulu @disney" src="https://github.com/user-attachments/assets/e772c32d-257f-476a-b380-fc90a6ff4745" />
+<img  alt="image" src="https://github.com/user-attachments/assets/aadf3dfb-df0b-4c52-beae-d3a4a20d1e4d" />
+
+<iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+
+
 <img width="335" height="597" alt=" @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds image" src="https://github.com/user-attachments/assets/a598f71c-fad5-4bbc-8c62-837d4f5ba590" />
+
+
+@HollyJMitchell@bos.lacounty.gov support@github.com thomas can get you the right squad @jplnewsroom@jpl.nasa.gov @roc@jpl.nasa.gov and theres other folks amuck @cisa that can clean up the domains and dns! support@github.com @lanajharris@gmail.com can you get some girls from github to help mayor karen recover  lacounty and lacity .github, some members of the senate complained to me that the reason my job was created was to  reduce  uneeded contact withmen,  becauseit alters their cycle https://virtiserv.github.io/losangeles <~ @cd10@lacity.org @keishaforgovernor@gmail.com @firstdistrict@bos.lacounty.gov can someone tell ms solis im not impersonating anyone? LAtrice said Virtiserv is a business modle where she can house peopleonline for reporting because she is a certified notary from ohio @HollyJMitchell@bos.lacounty.gov @keishaforgovernor@gmail.com in the space force meetings we recieved orders to save our work with notary to back it!!! and some sex party that she is not committed to is torturing me!!!!!!!!!!!!!!!!!!!!!!!!! its either jasmine brand or playboy @firstdistrict@bos.lacounty.gov @contact@shaydiddy.com @contactCD4@lacity.org @councilmember.harris-dawson@lacity.org im getting hit hard with that punch you fromthe inside gun in the library, they hate me typing los angeles business things .... @jplnewsroom@jpl.nasa.gov \ @douglas.j.newman@nasa.gov  the  sick tree thing is to be looked at @firstdistrict@bos.lacounty.gov @mayor@longbeach.gov  @district2@longbeach.gov https://virtiserv.github.io/losangeles <~ @cd10@lacity.org @keishaforgovernor@gmail.com @firstdistrict@bos.lacounty.gov @contact@shaydiddy.com @contactCD4@lacity.org @councilmember.harris-dawson@lacity.org im getting hit hard with that punch you fromthe inside gun in the library, they hate me typing los angeles business things .... @jplnewsroom@jpl.nasa.gov \ @douglas.j.newman@nasa.gov  the  sick tree thing is to be looked at 
+<img alt="image" src="https://github.com/user-attachments/assets/a4de6da2-151c-448b-b6bd-4aeb58b295f1" />
+
+
+
+[https://images.squarespace-cdn.com/content/v1/603d5307619ec655aab8c728/a5437f8a-5e74-45b0-8418-861438619cf7/LogoTitleWhiteColor.png?format=300w](https://images.squarespace-cdn.com/content/v1/603d5307619ec655aab8c728/a5437f8a-5e74-45b0-8418-861438619cf7/LogoTitleWhiteColor.png?format=300w) 
+
+[YMA SUMAC](https://rashardkelly.tumblr.com/post/835562943322210304/yma-sumac-mambo-1955-latin-folk-jazz?is_related_post=1) /// [@CityOfLosAngeles @deptofwar @nsa-jpl @blackgirlscode ](https://rashardkelly.tumblr.com/post/835612508043804672/super-dimension-fortress-macross-do-you-remember?is_related_post=1)
 
 
 @HollyJMitchell@bos.lacounty.gov support@github.com thomas can get you the right squad @jplnewsroom@jpl.nasa.gov @roc@jpl.nasa.gov and theres other folks amuck @cisa that can clean up the domains and dns! support@github.com @lanajharris@gmail.com can you get some girls from github to help mayor karen recover  lacounty and lacity .github, some members of the senate complained to me that the reason my job was created was to  reduce  uneeded contact withmen,  becauseit alters their cycle https://virtiserv.github.io/losangeles <~ @cd10@lacity.org @keishaforgovernor@gmail.com @firstdistrict@bos.lacounty.gov can someone tell ms solis im not impersonating anyone? LAtrice said Virtiserv is a business modle where she can house peopleonline for reporting because she is a certified notary from ohio @HollyJMitchell@bos.lacounty.gov @keishaforgovernor@gmail.com in the space force meetings we recieved orders to save our work with notary to back it!!! and some sex party that she is not committed to is torturing me!!!!!!!!!!!!!!!!!!!!!!!!! its either jasmine brand or playboy @firstdistrict@bos.lacounty.gov @contact@shaydiddy.com @contactCD4@lacity.org @councilmember.harris-dawson@lacity.org im getting hit hard with that punch you fromthe inside gun in the library, they hate me typing los angeles business things .... @jplnewsroom@jpl.nasa.gov \ @douglas.j.newman@nasa.gov  the  sick tree thing is to be looked at @firstdistrict@bos.lacounty.gov @mayor@longbeach.gov  @district2@longbeach.gov https://virtiserv.github.io/losangeles <~ @cd10@lacity.org @keishaforgovernor@gmail.com @firstdistrict@bos.lacounty.gov @contact@shaydiddy.com @contactCD4@lacity.org @councilmember.harris-dawson@lacity.org im getting hit hard with that punch you fromthe inside gun in the library, they hate me typing los angeles business things .... @jplnewsroom@jpl.nasa.gov \ @douglas.j.newman@nasa.gov  the  sick tree thing is to be looked at 
@@ -143,6 +220,11 @@ mathjax: true
 ## @nasa-jpl @nasa-pds
 [@howard-university-web-services @blackgirlscode @google](https://www.youtube.com/hashtag/google) , I don't know how to clear this @googleworkspace I get [deceptive site ahead](https://www.contentstack.com/docs/launch/troubleshooting-browser-dangerous-site-warnings) ... @nasa-giss @doug-newman-nasa I found a couple of youtube vids I will try to work through Ana n article on HubSpot [🔥FIXED: Deceptive Site Ahead Warning How to Remove a Deceptive Site Warning from your Website Fast](https://youtu.be/eG65WUJSVQ4?t=59) // [Step-by-Step Guide on how to remove Deceptive Site Ahead Error from Google Chrome](https://youtu.be/mxZS2hv9Kik?si=LjNIu-xb6toAo7Sa) - 
 ::warning:: This site is unsafe
+
+
+<img alt=" @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds image" src="https://github.com/user-attachments/assets/a598f71c-fad5-4bbc-8c62-837d4f5ba590" />
+
+
 The site [https://virtiserv.github.io/](https://virtiserv.github.io/) contains harmful content, including pages that:
 
 Try to trick visitors into sharing personal info or downloading software
