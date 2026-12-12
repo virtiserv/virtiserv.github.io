@@ -10,6 +10,8 @@ mathjax: true
 
 <iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 
+[@CiTYOFLOSANGELES @NASA-JPL @LA-COUNTY-ISD rashardmro.tumblr.com/](https://rashardmro.tumblr.com/)
+<img alt="image" src="https://github.com/user-attachments/assets/4a48d9da-cff6-4721-bf6a-d8eac7c47943" />
 
 [@CiTYOFLOSANGELES @NASA-PDS rashardeosdis.tumblr.com/](https://rashardeosdis.tumblr.com/)
 <img  alt="image" src="https://github.com/user-attachments/assets/0dd866bf-2711-4c3a-8604-f5d58733d459" />
