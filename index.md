@@ -7,6 +7,7 @@ mathjax: true
 
 ---
 
+<iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 
 [https://images.squarespace-cdn.com/content/v1/603d5307619ec655aab8c728/a5437f8a-5e74-45b0-8418-861438619cf7/LogoTitleWhiteColor.png?format=300w](https://images.squarespace-cdn.com/content/v1/603d5307619ec655aab8c728/a5437f8a-5e74-45b0-8418-861438619cf7/LogoTitleWhiteColor.png?format=300w) 
 
