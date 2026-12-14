@@ -7,10 +7,29 @@ mathjax: true
 
 ---
 
+<img   alt="image-1 @la-county-isd @CityOFLOSANGELES @STATEOFCALiFORNiA @NASA-JPL @NASA-PDS " src="https://github.com/user-attachments/assets/af17b71a-2fb8-4ecd-86d3-21fb3501ffda" />
+
+@LA-COUNTY-ISD
+
+
+[Lindsey P. Horvath sworn in as new Third District Supervisor - losangelesblade.com/](https://www.losangelesblade.com/2022/12/05/lindsey-p-horvath-sworn-in-as-new-third-district-supervisor/) // [Powerful and a little incognito: What it’s like to become an L.A. County ‘supe’]()
+<img  alt="image" src="https://github.com/user-attachments/assets/b123b5d0-b9e5-4719-aa96-c4bc70330c0a" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/6f71bdf4-0511-46d5-ab98-d9ec89da5b5e" />
+
+![ @la-county-isd @CityOFLOSANGELES @STATEOFCALiFORNiA @NASA-JPL https://lindseyhorvath.lacounty.gov/wp-content/uploads/2023/03/horvath.light_.pink_.v3.png](https://lindseyhorvath.lacounty.gov/wp-content/uploads/2023/03/horvath.light_.pink_.v3.png)
+
+![https://www.losangelesblade.com/content/files/2021/05/lablade_303_145.png](https://www.losangelesblade.com/content/files/2021/05/lablade_303_145.png)
+
+<img alt="image-2 @la-county-isd @CityOFLOSANGELES @STATEOFCALiFORNiA @NASA-JPL " src="https://github.com/user-attachments/assets/abef07e7-feda-4f86-90d1-3ddef7624a30" />
+
+
 ## Jupiter
 
 
 ![@NASA Juno Probes the Depths of Jupite Great Red Spot @blackgirlscode @cityoflosangeles ](https://d2pn8kiwq2w21t.cloudfront.net/images/imagesjuno201712112andy-home.width-768.gif)
+
+<img  alt="image" src="https://github.com/user-attachments/assets/2634a0fb-af0a-4a2d-a369-1c234c32afa0" />
 
 ## Viking1 Orbiter
 
