@@ -1,15 +1,19 @@
 ---
-layout: default
+layout: rt_leap
 mermaid: true
 published: true
 permalink: /changelog
 title: "changelog"
+mathjax: true
 image: Sun_Microsystems_SunFire_X4150_Cluster.jpeg
 ---
 
+{% include hgroup.md %}
 
 ## Rashard Kelly ...
 MRO JUNO iSS [_ECOSTRESS_](https://ecostress.jpl.nasa.gov/gallerylist) [ALt - github.com/kellyrashardiman/kellyrashardiman.github.io](https://github.com/kellyrashardiman/kellyrashardiman.github.io/tree/master) + [homepage alt - kellyrashardiman.github.io](https://kellyrashardiman.github.io/) . . . @ucla hi from [Remote @Nasa-JPL](https://holetoanotheruniverse40.github.io/compiling/) // [virtiserv](https://www.facebook.com/thevirtiservway/)  // @esa @usgs @alphagov ~ @whitehouse @la-county-isd @UKSpaceAgency hi @eSA @blackgirlscode @eu-cdse
+
+
 
 <picture itemprop="productionCompany" itemtype="https://schema.org/Organization">
   
@@ -21,7 +25,26 @@ MRO JUNO iSS [_ECOSTRESS_](https://ecostress.jpl.nasa.gov/gallerylist) [ALt - gi
   
 </picture>
 
+## New Terra Observations Ended on December 1, 2026
+[@CiTYOFLOSANGELES earthdata.nasa.gov/data/alerts-outages/new-terra-observations-ended-december-1-2026](https://www.earthdata.nasa.gov/data/alerts-outages/new-terra-observations-ended-december-1-2026)
+[@doug-newman-nasa](https://www.linkedin.com/in/doug-newman-682037390) do you work for [gsg](https://gsgprotective.com/) on the side ? anyway [@eosdis-nasa](https://eol.jsc.nasa.gov/ExplorePhotos/) :  [Terra](https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/terra) observations are marked as decommed in [earthdata alerts](https://www.earthdata.nasa.gov/data/alerts-outages/new-terra-observations-ended-december-1-2026) [@nasa-pds @nasa-jpl](https://e4ftl01.cr.usgs.gov/WORKING/BRWS/Browse.001/2026.12.02/) I want to confirm that the directory is not populating so the change is in effect! @USGS please verify [@NASA https://e4ftl01.cr.usgs.gov/WORKING/BRWS/Browse.001/2026.12.02/](https://e4ftl01.cr.usgs.gov/WORKING/BRWS/Browse.001/2026.12.02/) // @NASA-GiSS please make sure the map app is not deprecated!!! I need to know where the docRoot is I want to make changes for later port to a newer platform [@Esri https://asterweb.jpl.nasa.gov/map/](https://asterweb.jpl.nasa.gov/map/)  - @Howard-UNiVERSiTY-web-SERVicEs hi [@BLACKGiRLSCode](https://www.wearebgc.org/about-us) plz fwd to [Kim](https://obamawhitehouse.archives.gov/champions/tech-inclusion/kimberly-bryant) [@whitehouse](https://www.whitehouse.gov/contact/) // [ncwit.org/profile/`kimberly-bryant`/](https://ncwit.org/profile/kimberly-bryant/) // [@linkedin .com/in/kimberlybryant](https://www.linkedin.com/in/kimberlybryant)
 
+![https://asterweb.jpl.nasa.gov/gallery/images/LA-Harbor.jpg](https://asterweb.jpl.nasa.gov/gallery/images/LA-Harbor.jpg) 
+
+<img  alt="image" src="https://github.com/user-attachments/assets/0aa1489a-7fd0-4a13-a103-0ed18d9820f5" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/2dcff56e-62fc-4850-9048-051702d1ef31" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/ee893014-dd1d-415d-a1f1-2b5da62652b1" />
+
+
+
+![https://gsgprotective.com/wp-content/uploads/al_opt_content/IMAGE/gsgprotective.com/wp-content/uploads/2022/03/Home-sidebar.png.bv_resized_desktop.png.bv.webp](https://gsgprotective.com/wp-content/uploads/al_opt_content/IMAGE/gsgprotective.com/wp-content/uploads/2022/03/Home-sidebar.png.bv_resized_desktop.png.bv.webp)
+
+![https://gsgprotective.com/wp-content/uploads/al_opt_content/IMAGE/gsgprotective.com/wp-content/uploads/2026/05/logo-gsg.png.bv_resized_desktop.png.bv.webp](https://gsgprotective.com/wp-content/uploads/al_opt_content/IMAGE/gsgprotective.com/wp-content/uploads/2026/05/logo-gsg.png.bv_resized_desktop.png.bv.webp)
+
+## la-natural.jpg [aster](https://asterweb.jpl.nasa.gov/map/)
+![https://asterweb.jpl.nasa.gov/gallery/images/la-natural.jpg](https://asterweb.jpl.nasa.gov/gallery/images/la-natural.jpg) 
 <img   alt="image" src="https://github.com/user-attachments/assets/3e647580-a7d4-4abc-abb5-ac8f0f1812ac" />
 
 
