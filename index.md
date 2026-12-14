@@ -8,11 +8,16 @@ mathjax: true
 ---
 
 <img   alt="image-1 @la-county-isd @CityOFLOSANGELES @STATEOFCALiFORNiA @NASA-JPL @NASA-PDS " src="https://github.com/user-attachments/assets/af17b71a-2fb8-4ecd-86d3-21fb3501ffda" />
+Supervisor Linsey Horovath,
+Good Morning Supervisor, Congratdulations on your new role, Listen... I was sleeping at City Hall as guided by , you know what, My cell got stolen, Im behind but know you work [@weather-gov](https://www.weather.gov/)! Thus you are in my support matrix. It sounds scattered because it is. I keep getting interrupted by [cellphone theives](https://www.tumblr.com/handsetlab/836002723978706944?source=share) connected to my past and present by california law's connection with the sesx tourism world here in Los Angeles.
 
-@LA-COUNTY-ISD
+I wanted to make a public comment to catch you up on my data, Mrs Mitchell too bc she works at Family Services. The Young Woman at the counter helped me big building style! I got a number and called it. But I wanted to know more about how to present my data... `Wildfire` data is a continual thing and so is flood data, here are two pages with some of the disaster mapping I have been keeping track of per my duties @nasa-pds / @nasa-jpl @doung-newman-nasa is my @NAsa Administrator for the moment [@EOSDiS-NASA](https://www.earthdata.nasa.gov/about/esdis/eosdis) and the object of the Mission is to get our data in a digestible manner over to municipal leaders, so I am late but check this out [`2025` Wildfires](LA_COUNTY_FiREDATA
+) and  This [Hurricane Marie page](https://ra5hard.github.io/hurricanemarie) to give e you an overview on where I am with [flood Monitoring]( , we have [a new section in FiRMS for `floods`](https://lance.modaps.eosdis.nasa.gov/flood/viewer/#d:2026-12-14,2026-12-14;@47.8,29.2,4.7z) and I hope ThirdDistrict has been getting my emails from Our Fire Response SSystem
+) and  This [Hurricane Marie page](https://ra5hard.github.io/hurricanemarie) to give e you an overview on where I am with [flood Monitoring]() , we have [a new section in FiRMS for `floods`](https://lance.modaps.eosdis.nasa.gov/flood/viewer/#d:2026-12-14,2026-12-14;@47.8,29.2,4.7z) and I hope [ThirdDistrict ](https://en.wikipedia.org/wiki/Los_Angeles%27s_3rd_City_Council_district) has been getting my emails from Our [Fire Response SSystem](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-100.0,40.0,4.0z)
 
 
-[Lindsey P. Horvath sworn in as new Third District Supervisor - losangelesblade.com/](https://www.losangelesblade.com/2022/12/05/lindsey-p-horvath-sworn-in-as-new-third-district-supervisor/) // [Powerful and a little incognito: What it’s like to become an L.A. County ‘supe’]()
+@LA-COUNTY-ISD @STATE0fCALiFORNiA 
+[Lindsey P. Horvath sworn in as new Third District Supervisor - losangelesblade.com/](https://www.losangelesblade.com/2022/12/05/lindsey-p-horvath-sworn-in-as-new-third-district-supervisor/) // [Powerful and a little incognito: What it’s like to become an L.A. County ‘supe’ @DATADESK of @LATiMES](https://www.latimes.com/california/story/2022-12-07/supervisor-lindsey-horvath-sworn-in)
 <img  alt="image" src="https://github.com/user-attachments/assets/b123b5d0-b9e5-4719-aa96-c4bc70330c0a" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/6f71bdf4-0511-46d5-ab98-d9ec89da5b5e" />
@@ -21,6 +26,10 @@ mathjax: true
 
 ![https://www.losangelesblade.com/content/files/2021/05/lablade_303_145.png](https://www.losangelesblade.com/content/files/2021/05/lablade_303_145.png)
 
+
+![https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005568/Overview_HD.png](https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005568/Overview_HD.png)
+
+![https://earthdata.nasa.gov/s3fs-public/styles/hds_large/public/imported/Earth_Science_Data_Operations_04292019.jpg](https://earthdata.nasa.gov/s3fs-public/styles/hds_large/public/imported/Earth_Science_Data_Operations_04292019.jpg)
 <img alt="image-2 @la-county-isd @CityOFLOSANGELES @STATEOFCALiFORNiA @NASA-JPL " src="https://github.com/user-attachments/assets/abef07e7-feda-4f86-90d1-3ddef7624a30" />
 
 
