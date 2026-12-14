@@ -9,6 +9,71 @@ layout: default
 
 
 
+[@nasa-jpl @naSA-PDS https://an.rsl.wustl.edu/su/Da8f9T7Ls](https://an.rsl.wustl.edu/su/Da8f9T7Ls) 
+THE SURFACE ACTIVITY OVERVIEW is super helpful! [link @cityoflosangeles](https://an.rsl.wustl.edu/su/Da8f9T7Ls) 
+
+
+<p>
+    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss"
+            alt="Valid CSS!" />
+    </a>
+</p>
+
+
+<div class="section_2col ">
+
+
+<img alt=" @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds  github.com/rashardiman/_virtiserv/blob/master/longbeachgov.txt @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds image" src="https://github.com/user-attachments/assets/a598f71c-fad5-4bbc-8c62-837d4f5ba590" />
+
+
+    
+<img   alt="image" src="https://github.com/user-attachments/assets/3b316ac6-97c2-47d3-b440-2b13de24e113" />
+
+
+<img alt=" @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds image" src="https://github.com/user-attachments/assets/a598f71c-fad5-4bbc-8c62-837d4f5ba590" />
+
+
+
+<img  alt="D000M0118_607017340RADLF0000_0677M3_0PCT" src="https://github.com/user-attachments/assets/6638118a-c8f2-4909-9799-9deb82bf0d6b" />
+
+
+<img alt=" @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds image" src="https://github.com/user-attachments/assets/a598f71c-fad5-4bbc-8c62-837d4f5ba590" />
+
+
+
+<img alt="D004L0010_597413863CPG_F0002_0080M2" src="https://github.com/user-attachments/assets/42618e26-4422-4f1d-8beb-51ee81e35827" />
+
+
+<img alt="image" src="https://github.com/user-attachments/assets/0db00b2f-2844-48c8-bbe6-195a6d72767f" />
+
+
+<img alt=" @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds image" src="https://github.com/user-attachments/assets/a598f71c-fad5-4bbc-8c62-837d4f5ba590" />
+
+
+
+</div>
+
+
+[@NASA-JPL](https://an.rsl.wustl.edu/su/Da8f9T7Ls) did someone or a blast move the lander ? [https://an.rsl.wustl.edu/su/Da8f9T7Ls](https://an.rsl.wustl.edu/su/Da8f9T7Ls) proof point.com might be onto something
+[Deptofwar](https://www.facebook.com/groups/spaceintel101/posts/1495243864191762/) insight is in safe mode, but its a seismograph the [Mission Ended _Occurred 4 years ago_]() status cant be accurate, its a waste @nasa-jpl is it destructive to retract the solar array to clear it of debris ? [@nasa-giss @nasa](https://share.google/aimode/Gu57AXOefloCd50Vb) . . . @whitehouse [@cisagov @longbeachinnovationteam @la-county-isd @cityoflosangeles @nasa-jpl @Glackgirlscode](https://github.com/rashardikelly/_virtiserv/blob/master/longbeachgov.txt)
+
+[https://science.nasa.gov/mission/insight - ](https://science.nasa.gov/mission/insight/)
+
+
+[@nasa https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:nsyt:insight_lander:/insight_cameras/data/sol/0010/mipl/rdr/idc/D004L0010_597413863CPG_F0002_0080M2.VIC](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:nsyt:insight_lander:/insight_cameras/data/sol/0010/mipl/rdr/idc/D004L0010_597413863CPG_F0002_0080M2.VIC) 
+
+
+[@nasa-pds https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:nsyt:insight_lander:/insight_cameras/data/sol/0004/mipl/rdr/idc/D000M0004_596887679DSG_F0000_0546M1.VIC @nasa-jpl @deptofwar](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:nsyt:insight_lander:/insight_cameras/data/sol/0004/mipl/rdr/idc/D000M0004_596887679DSG_F0000_0546M1.VIC) 
+<img   alt="D000M0004_596887679DSG_F0000_0546M1" src="https://github.com/user-attachments/assets/b96c994e-e263-4c30-900c-59cc6d477c1d" />
+
+[pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds3:mer:spirit:/mer2ho_0xxx/data/sol0001/edr/2r126468012edn0000p1002l0m1.img](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds3:mer:spirit:/mer2ho_0xxx/data/sol0001/edr/2r126468012edn0000p1002l0m1.img)
+<img   alt="2r126468012edn0000p1002l0m1 img @nasa-jpl https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds3:mer:spirit:/mer2ho_0xxx/data/sol0001/edr/2r126468012edn0000p1002l0m1.img @blackgirlscode @hulu @disney" src="https://github.com/user-attachments/assets/e772c32d-257f-476a-b380-fc90a6ff4745" />
+<img  alt="image" src="https://github.com/user-attachments/assets/aadf3dfb-df0b-4c52-beae-d3a4a20d1e4d" />
+
+<iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+
 
 <div class="tupperware">
     
