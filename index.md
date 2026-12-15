@@ -7,6 +7,47 @@ mathjax: true
 
 ---
 
+## Human Extent And Chlorophyll
+@CiTYOFLOSANGELES / @LA-COUNTY-iSD
+Horavath/Raman 
+The [@LANDSAT](https://science.nasa.gov/mission/landsat/data-overview/) dataset [HBASE @doi-open-data @doi-do](https://www.earthdata.nasa.gov/data/catalog/sedac-ciesin-sedac-ulandsat-hbase-v1-1.0) [[1](https://gis.earthdata.nasa.gov/portal/home/item.html?id=332f65bb124f401c9e465a78c1447198)] is used to track how humans move at a high level . It helps monitor displacement @whitehouse @blackgirlscode . . . 
+<img alt="nasa-worldview-2026 NOV 26-to-2026 DEC 14" src="https://github.com/user-attachments/assets/f66acf1e-8e8a-4f04-81a0-b68d4b49521e" />
+
+
+The Comparison has a settlements dataset added in that you can use to see how settlements central points create metropolitan districts [worldview.earthdata.nasa.gov/?v=-120.00205410606083,32.99169410017496,-116.11092257764906,34.90686039931513&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden)](https://worldview.earthdata.nasa.gov/?v=-120.00205410606083,32.99169410017496,-116.11092257764906,34.90686039931513&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&l1=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,GRUMP_Settlements,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),VIIRS_NOAA20_DayNightBand_At_Sensor_Radiance,OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg1=true&ca=false&cv=48&t=2026-12-13-T02%3A49%3A21Z&t1=2026-12-06-T02%3A49%3A21Z)
+<img  alt="image" src="https://github.com/user-attachments/assets/b22a41de-99c2-4638-b005-f4b08a1e29ee" />
+
+
+
+[worldview.earthdata.nasa.gov/?v=-127.06076093158364,31.27764336487896](https://worldview.earthdata.nasa.gov/?v=-127.06076093158364,31.27764336487896,-109.28364876279917,40.02731576045256&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&t=2026-12-13-T02%3A49%3A21Z)
+
+<img   alt="image" src="https://github.com/user-attachments/assets/95afdc9f-f1b7-4c94-b654-f61ce812c36f" />
+
+<img  alt="nasa-worldview-2026 NOV 26-to-2026 DEC 06" src="https://github.com/user-attachments/assets/762b55b1-61f2-431a-9bc9-f14336c143ce" />
+
+<img   alt="snapshot-2026-12-08" src="https://github.com/user-attachments/assets/1117ecf9-0baf-4641-9539-bc2c3464a701" />
+
+We acknowledge the use of imagery from the NASA Worldview application (https://worldview.earthdata.nasa.gov), part of the NASA Earth Science Data and Information System (ESDIS).
+
+## Daily Los Angeles herald 
+
+(@CiTYOFLOSANGELES [Calif.]), April 14, 1883
+[loc.gov/resource/sn85042459/1883-04-14/ed-1/?st=gallery](https://www.loc.gov/resource/sn85042459/1883-04-14/ed-1/?st=gallery) // [Los Angeles daily herald  December 31, 1889](https://www.loc.gov/item/sn85042460/1889-12-31/ed-1/)
+
+![https://tile.loc.gov/image-services/iiif/serviull/pct:12.5/0/default.jpg](https://tile.loc.gov/image-services/iiif/service:ndnp:curiv:batch_curiv_keswick_ver01:data:sn85042460:00280769290:1889123101:0552/full/pct:12.5/0/default.jpg)
+
+Time Averaged Map of Multi-satellite precipitation estimate with climatological gauge calibration - Early Run half-hourly 0.1 deg. [GPM GPM_3IMERGHHE v07] mm/hr
+over 2026-12-01 00:00:00Z - 2026-12-14 22:00:00Z
+<img   alt="GIOVANNI-outputa1q0HBvo" src="https://github.com/user-attachments/assets/74f8d694-7057-4c81-a940-89207564d179" />
+
+
+[@CityOFLOSANGELES @NBCNEWS @disney jplopensourcerover.com/#!/signup](https://jplopensourcerover.com/#!/signup) /// [VirTUAL TOUR @BBC @ISRO](https://www.jpl.nasa.gov/virtual-tour/)
+<img   alt="image" src="https://github.com/user-attachments/assets/1ad9056e-6c6b-4df3-b0c2-6ff2bce4455e" />
+
+[VirTUAL TOUR @BBC @ISRO](https://www.jpl.nasa.gov/virtual-tour/) /// [@CityOFLOSANGELES @NBCNEWS @disney jplopensourcerover.com/#!/signup](https://jplopensourcerover.com/#!/signup) /// 
+<img  alt="image" src="https://github.com/user-attachments/assets/6e0e4b29-6245-4574-a8a6-82d4b134a6df" />
+
+
 [@cbs-news-data @doug-newman-nasa @latimes](https://github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf)
 [@nfl github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf](https://github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf)
 <img alt="image" src="https://github.com/user-attachments/assets/77306d80-6138-44ae-a790-3d9032100153" />
