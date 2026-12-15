@@ -7,6 +7,10 @@ mathjax: true
 
 ---
 
+Time Averaged Map of Multi-satellite precipitation estimate with climatological gauge calibration - Early Run half-hourly 0.1 deg. [GPM GPM_3IMERGHHE v07] mm/hr
+over 2026-12-01 00:00:00Z - 2026-12-14 22:00:00Z
+<img   alt="GIOVANNI-outputa1q0HBvo" src="https://github.com/user-attachments/assets/74f8d694-7057-4c81-a940-89207564d179" />
+
 4th St. at Los Angeles St., Los Angeles
 [loc.gov/item/2020702195/](https://www.loc.gov/item/2020702195/)
 ![https://tile.loc.gov/storage-services/service/pnp/vrg/09400/09433v.jpg](https://tile.loc.gov/storage-services/service/pnp/vrg/09400/09433v.jpg)
