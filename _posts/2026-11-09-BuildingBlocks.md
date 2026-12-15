@@ -1,5 +1,5 @@
 ---
-layout: rt_leap
+layout: default
 mermaid: true
 published: true
 permalink: /changelog
@@ -7,8 +7,6 @@ title: "changelog"
 mathjax: true
 image: Sun_Microsystems_SunFire_X4150_Cluster.jpeg
 ---
-
-{% include hgroup.md %}
 
 ## Rashard Kelly ...
 MRO JUNO iSS [_ECOSTRESS_](https://ecostress.jpl.nasa.gov/gallerylist) [ALt - github.com/kellyrashardiman/kellyrashardiman.github.io](https://github.com/kellyrashardiman/kellyrashardiman.github.io/tree/master) + [homepage alt - kellyrashardiman.github.io](https://kellyrashardiman.github.io/) . . . @ucla hi from [Remote @Nasa-JPL](https://holetoanotheruniverse40.github.io/compiling/) // [virtiserv](https://www.facebook.com/thevirtiservway/)  // @esa @usgs @alphagov ~ @whitehouse @la-county-isd @UKSpaceAgency hi @eSA @blackgirlscode @eu-cdse
