@@ -11,8 +11,9 @@ mathjax: true
 @CiTYOFLOSANGELES / @LA-COUNTY-iSD
 Horavath/Raman 
 The [@LANDSAT](https://science.nasa.gov/mission/landsat/data-overview/) dataset [HBASE @doi-open-data @doi-do](https://www.earthdata.nasa.gov/data/catalog/sedac-ciesin-sedac-ulandsat-hbase-v1-1.0) [[1](https://gis.earthdata.nasa.gov/portal/home/item.html?id=332f65bb124f401c9e465a78c1447198)] is used to track how humans move at a high level . It helps monitor displacement @whitehouse @blackgirlscode . . . 
+<img alt="nasa-worldview-2026 NOV 26-to-2026 DEC 14" src="https://github.com/user-attachments/assets/f66acf1e-8e8a-4f04-81a0-b68d4b49521e" />
 
-<img  alt="nasa-worldview-2026 NOV 26-to-2026 DEC 06" src="https://github.com/user-attachments/assets/762b55b1-61f2-431a-9bc9-f14336c143ce" />
+
 The Comparison has a settlements dataset added in that you can use to see how settlements central points create metropolitan districts [worldview.earthdata.nasa.gov/?v=-120.00205410606083,32.99169410017496,-116.11092257764906,34.90686039931513&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden)](https://worldview.earthdata.nasa.gov/?v=-120.00205410606083,32.99169410017496,-116.11092257764906,34.90686039931513&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&l1=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,GRUMP_Settlements,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),VIIRS_NOAA20_DayNightBand_At_Sensor_Radiance,OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg1=true&ca=false&cv=48&t=2026-12-13-T02%3A49%3A21Z&t1=2026-12-06-T02%3A49%3A21Z)
 <img  alt="image" src="https://github.com/user-attachments/assets/b22a41de-99c2-4638-b005-f4b08a1e29ee" />
 
@@ -22,6 +23,7 @@ The Comparison has a settlements dataset added in that you can use to see how se
 
 <img   alt="image" src="https://github.com/user-attachments/assets/95afdc9f-f1b7-4c94-b654-f61ce812c36f" />
 
+<img  alt="nasa-worldview-2026 NOV 26-to-2026 DEC 06" src="https://github.com/user-attachments/assets/762b55b1-61f2-431a-9bc9-f14336c143ce" />
 
 We acknowledge the use of imagery from the NASA Worldview application (https://worldview.earthdata.nasa.gov), part of the NASA Earth Science Data and Information System (ESDIS).
 
