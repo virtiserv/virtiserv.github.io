@@ -7,6 +7,42 @@ mathjax: true
 
 ---
 
+[@cbs-news-data @doug-newman-nasa @latimes](https://github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf)
+[@nfl github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf](https://github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf)
+<img alt="image" src="https://github.com/user-attachments/assets/77306d80-6138-44ae-a790-3d9032100153" />
+
+
+
+[https://bubblegumfm01.tumblr.com/](https://bubblegumfm01.tumblr.com/)
+@nasa-pds I think Latrice r Lana did the theme
+[https://bubblegumfm01.tumblr.com/](https://bubblegumfm01.tumblr.com/)
+
+<img alt="image" src="https://github.com/user-attachments/assets/8919bbe0-9a2e-4d7d-a968-e4270ffa90f3" />
+
+
+### [bubblegumpop01.tumblr.com/](https://bubblegumpop01.tumblr.com/)
+[bubblegumpop01.tumblr.com/](https://bubblegumpop01.tumblr.com/)
+
+<img  alt="image" src="https://github.com/user-attachments/assets/0983c496-c92d-4884-81f4-3c1a03a4b988" />
+
+
+## rashardmro.tumblr.com/ [Visit\]](https://rashardmro.tumblr.com/)
+<img   alt="image [Visit @nasa-pds @nasa-jpl @disney](https://rashardmro.tumblr.com/)" src="https://github.com/user-attachments/assets/3de1e5ad-1366-42c8-a359-d40886c85cac" />
+
+
+[ @CityoFSANTAMONiCA santamonicashaadi.tumblr.com/](https://santamonicashaadi.tumblr.com/)
+<img  alt="image  @cia I'm willing to discuss professionally @nasa-jpl @whitehouse in  adignified way image @CityOFLOSANGELES @NASA-JPL rashardlanasa.tumblr.com/ @nassa-giss @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/1024cf93-00dc-4cff-a5cf-00cb8b6d5bac" />
+
+
+## [@CityOFLOsANGELEs @NAsA-JPL 
+[rashardlanasa.tumblr.com/](https://rashardlanasa.tumblr.com/)
+<img   alt=" @cia I'm willing to discuss professionally @nasa-jpl @whitehouse in  adignified way image @CityOFLOSANGELES @NASA-JPL rashardlanasa.tumblr.com/ @nassa-giss @whitehouse" src="https://github.com/user-attachments/assets/6a7e5c40-5e28-4cbd-9786-d1cf7fa86657" />
+
+[@NASA-JPL @LA-COUNTY-iSD @HOWARD-UNiVERSiTY-WEB-services  @codepen .io/Rashardkelly-Nasajpl/pen/JoNqWwm](https://codepen.io/Rashardkelly-Nasajpl/pen/JoNqWwm)
+<img   alt="image" src="https://github.com/user-attachments/assets/be94233b-a55b-4582-8441-9b69fc8bf9b0" />
+
+
+
 <img   alt="image-1 @la-county-isd @CityOFLOSANGELES @STATEOFCALiFORNiA @NASA-JPL @NASA-PDS " src="https://github.com/user-attachments/assets/af17b71a-2fb8-4ecd-86d3-21fb3501ffda" />
 
 Supervisor Linsey Horovath,
@@ -20,6 +56,12 @@ I wanted to make a public comment to catch you up on my data, Mrs Mitchell too b
 @LA-COUNTY-ISD @STATE0fCALiFORNiA 
 [Lindsey P. Horvath sworn in as new Third District Supervisor - losangelesblade.com/](https://www.losangelesblade.com/2022/12/05/lindsey-p-horvath-sworn-in-as-new-third-district-supervisor/) // [Powerful and a little incognito: What it’s like to become an L.A. County ‘supe’ @DATADESK of @LATiMES](https://www.latimes.com/california/story/2022-12-07/supervisor-lindsey-horvath-sworn-in)
 <img  alt="image" src="https://github.com/user-attachments/assets/b123b5d0-b9e5-4719-aa96-c4bc70330c0a" />
+
+[@cbs-news-data @doug-newman-nasa @latimes](https://github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf)
+[@nfl github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf](https://github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf)
+<img alt="image" src="https://github.com/user-attachments/assets/77306d80-6138-44ae-a790-3d9032100153" />
+
+
 
 <img alt="image" src="https://github.com/user-attachments/assets/6f71bdf4-0511-46d5-ab98-d9ec89da5b5e" />
 
