@@ -25,6 +25,8 @@ The Comparison has a settlements dataset added in that you can use to see how se
 
 <img  alt="nasa-worldview-2026 NOV 26-to-2026 DEC 06" src="https://github.com/user-attachments/assets/762b55b1-61f2-431a-9bc9-f14336c143ce" />
 
+<img   alt="snapshot-2026-12-08" src="https://github.com/user-attachments/assets/1117ecf9-0baf-4641-9539-bc2c3464a701" />
+
 We acknowledge the use of imagery from the NASA Worldview application (https://worldview.earthdata.nasa.gov), part of the NASA Earth Science Data and Information System (ESDIS).
 
 ## Daily Los Angeles herald 
