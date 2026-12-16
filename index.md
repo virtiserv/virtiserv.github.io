@@ -7,6 +7,22 @@ mathjax: true
 
 ---
 
+
+
+## elnino contrib @weather-gov
+
+[@hulu @ESA gpm.nasa.gov/data/imerg](https://gpm.nasa.gov/data/imerg) + [An Ocean in Bloom - WATCH](https://svs.gsfc.nasa.gov/14648/)
+![https://svs.gsfc.nasa.gov/vis/a000000/a004200/a004285/imergert_1080p.now.png](https://svs.gsfc.nasa.gov/vis/a000000/a004200/a004285/imergert_1080p.now.png) 
+
+@cbs-news-data @Nbcnews @newshour
+![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/FD/Sandwich/20263500320_GOES18-ABI-FD-Sandwich-1808x1808.jpg](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/FD/Sandwich/20263500320_GOES18-ABI-FD-Sandwich-1808x1808.jpg)
+
+<img   alt="G18_meso_11S-165W_band15_30fr_20261215-2244 (1)" src="https://github.com/user-attachments/assets/ceaf18a3-8590-4f89-bca0-af2f3c9b7ee5" />
+
+![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/Sandwich/GOES18-CONUS-Sandwich-625x375.gif](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/Sandwich/GOES18-CONUS-Sandwich-625x375.gif) 
+
+![@latimes @datadesk @nasa-jpl @eosdis-nasa https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213190500.jpg](https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213190500.jpg)
+
 @nasa @nasa-jpl @eosids-nasa @deptofwar I'm going to play a little bit, someone stole my phone [@libretro @sonyresearch @nintendo](https://archive.org/details/screen-20261129-212313) and I realize that I have healthier sessions at the library when I can play my retro gaming setup [@vita3k](https://codepen.io/Rashardkelly-Nasajpl/pen/JoNqWwm) I hope y'all get that blacklist issue resolved [ベイビーボニーフード/ベビー・ボニー・フッド Bebī bonī fuddo](https://darkstalkers.fandom.com/wiki/Baby_Bonnie_Hood) // [PLAY @blackgirlscode](https://www.retrogames.cc/arcade-games/vampire-savior-the-lord-of-vampire-970519-usa.html)
 
 @blackgirlscode I saw normani, and I know I saw someone else . . . what3ever is going on in the world just know I'm healthy and happy to see you and wish I could chill, but we all working now 💯💯💯 @hulu @disney from @nasa-jpl @rashardikelly @eosdis-nasa @nasa-pds // @CiTYOFLOSANGELES I'm going to follow up on @Latimes / @DATADESK [ELNiNOREPORT](https://www.earthdata.nasa.gov/learn/data-in-action/tracking-2026-el-nino-from-open-ocean-coast) @cbs-news-data @NBCNEWS
