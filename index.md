@@ -10,6 +10,9 @@ mathjax: true
 
 
 ## elnino contrib @weather-gov
+
+![https://svs.gsfc.nasa.gov/vis/a000000/a004200/a004285/imergert_1080p.now.png](https://svs.gsfc.nasa.gov/vis/a000000/a004200/a004285/imergert_1080p.now.png) 
+
 @cbs-news-data @Nbcnews @newshour
 ![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/FD/Sandwich/20263500320_GOES18-ABI-FD-Sandwich-1808x1808.jpg](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/FD/Sandwich/20263500320_GOES18-ABI-FD-Sandwich-1808x1808.jpg)
 
