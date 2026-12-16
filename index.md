@@ -8,6 +8,10 @@ mathjax: true
 ---
 
 
+
+## elnino contrib @weather-gov
+@cbs-news-data @Nbcnews @newshour
+![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/FD/Sandwich/20263500320_GOES18-ABI-FD-Sandwich-1808x1808.jpg](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/FD/Sandwich/20263500320_GOES18-ABI-FD-Sandwich-1808x1808.jpg)
 ![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/Sandwich/GOES18-CONUS-Sandwich-625x375.gif](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/Sandwich/GOES18-CONUS-Sandwich-625x375.gif) 
 
 ![@latimes @datadesk @nasa-jpl @eosdis-nasa https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213190500.jpg](https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213190500.jpg)
