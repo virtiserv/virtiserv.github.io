@@ -7,6 +7,9 @@ mathjax: true
 
 ---
 
+
+![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/Sandwich/GOES18-CONUS-Sandwich-625x375.gif](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/Sandwich/GOES18-CONUS-Sandwich-625x375.gif) 
+
 ![@latimes @datadesk @nasa-jpl @eosdis-nasa https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213190500.jpg](https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213190500.jpg)
 
 @nasa @nasa-jpl @eosids-nasa @deptofwar I'm going to play a little bit, someone stole my phone [@libretro @sonyresearch @nintendo](https://archive.org/details/screen-20261129-212313) and I realize that I have healthier sessions at the library when I can play my retro gaming setup [@vita3k](https://codepen.io/Rashardkelly-Nasajpl/pen/JoNqWwm) I hope y'all get that blacklist issue resolved [ベイビーボニーフード/ベビー・ボニー・フッド Bebī bonī fuddo](https://darkstalkers.fandom.com/wiki/Baby_Bonnie_Hood) // [PLAY @blackgirlscode](https://www.retrogames.cc/arcade-games/vampire-savior-the-lord-of-vampire-970519-usa.html)
