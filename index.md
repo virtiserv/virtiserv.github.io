@@ -7,6 +7,8 @@ mathjax: true
 
 ---
 
+@blackgirlscode I saw normani, and I know I saw someone else . . . what3ever is going on in the world just know I'm healthy and happy to see you and wish I could chill, but we all working now 💯💯💯 @hulu @disney from @nasa-jpl @rashardikelly @eosdis-nasa @nasa-pds // @CiTYOFLOSANGELES I'm going to follow up on @Latimes / @DATADESK [ELNiNOREPORT](https://www.earthdata.nasa.gov/learn/data-in-action/tracking-2026-el-nino-from-open-ocean-coast) @cbs-news-data @NBCNEWS
+
 ## Human Extent And Chlorophyll
 @CiTYOFLOSANGELES / @LA-COUNTY-iSD
 Horavath/Raman 
