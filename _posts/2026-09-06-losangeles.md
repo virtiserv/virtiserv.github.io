@@ -15,7 +15,7 @@ On September 4, 1781, the eleven men, eleven women, and twenty-two children recr
 
 
 
-[@CiTYOFLOSANGELES](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=9.65/-13048572.22/4024462.81&layers=AQV202610_rgb_20261213_sentinel:1.00:default)
+[@CiTYOFLOSANGELES](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=9.65/-13048572.22/4024462.81&layers=AQV202610_rgb_20261213_sentinel:1.00:default) True Color Composite (RGB) 12/13 [@la-county-isd @STATEOFCALiFORNiA @EOSDiS-NASA @NASA-OPENSCAPES](https://ladsweb.modaps.eosdis.nasa.gov/stream/coverage/11SLT?version=AQV202610)
 <img  alt="image" src="https://github.com/user-attachments/assets/e38ab7f4-c2ee-4c2c-aba2-9d579472f425" />
 
 
