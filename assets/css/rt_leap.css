@@ -79,13 +79,14 @@ HGROUP {
   
   
 }
+
 HGROUP h1 {
   max-width: 70vw;
-	max-height: 80px;
+	height: 100px;
   display: block;
   z-index: 5;
   line-height: 1rem;
-  font-size: 2.7rem;
+  font-size: 2.3rem;
   word-break: break-all;
   font-weight: 900;
   /* font-style: italic; object-fit: contain;*/
@@ -113,11 +114,8 @@ HGROUP h1 {
 
 #header {
   display: block;
-  padding: 0px;
   align-content: center;
   border-radius: 31px 0px 31px 0px;
-  margin-bottom: -27px;
-  padding: 15px;
   margin-right: auto;
   margin-left: auto;
   width: 75vw;
