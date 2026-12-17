@@ -72,21 +72,21 @@ pre {
 }
 
 HGROUP {
-  padding-top:0px;
+/*  padding-top:0px;
   margin:  auto;
   
-  
+  */
   
   
 }
 
 HGROUP h1 {
   max-width: 70vw;
-	height: 100px;
+	height: 40px;
   display: block;
   z-index: 5;
   line-height: 1rem;
-  font-size: 2.3rem;
+  font-size: 2rem;
   word-break: break-all;
   font-weight: 900;
   /* font-style: italic; object-fit: contain;*/
@@ -146,6 +146,8 @@ section {
   background: hsla(0,0%,100%,.9) border-box;
 }
 
+
+/*
 section::before {
 	content: '';
 	position: absolute;
@@ -155,7 +157,7 @@ section::before {
 	-webkit-filter: blur(10px);
 	filter: blur(2px);
 }
-
+*/
 /*
 section {
   
