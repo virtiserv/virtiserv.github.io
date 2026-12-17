@@ -6,6 +6,14 @@ mathjax: true
 {% include hgroup.md %}
 
 ---
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb62a931-9463-435d-aeb4-ddb66b3ad575" />
+
+<img  alt="GIOVANNI-output86VAXa7D" src="https://github.com/user-attachments/assets/8b6d2037-7bb1-4ad6-a31e-41a88a23a5fe" />
+
+
+<img class="ic" alt="GIOVANNI-output4a1Xkk0M" src="https://github.com/user-attachments/assets/0755a8a6-5994-489d-9938-b2efbf825639" />
+
+<img   alt="GIOVANNI-outputnuW3q3Zc" src="https://github.com/user-attachments/assets/7baa982f-3ac4-4e4d-b54e-845cf6c026b0" />
 
 ## mro down to 3mb/s
 
