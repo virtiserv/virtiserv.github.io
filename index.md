@@ -6,6 +6,24 @@ mathjax: true
 {% include hgroup.md %}
 
 ---
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb62a931-9463-435d-aeb4-ddb66b3ad575" />
+
+<img  alt="GIOVANNI-output86VAXa7D" src="https://github.com/user-attachments/assets/8b6d2037-7bb1-4ad6-a31e-41a88a23a5fe" />
+
+
+<img class="ic" alt="GIOVANNI-output4a1Xkk0M" src="https://github.com/user-attachments/assets/0755a8a6-5994-489d-9938-b2efbf825639" />
+
+<img   alt="GIOVANNI-outputnuW3q3Zc" src="https://github.com/user-attachments/assets/7baa982f-3ac4-4e4d-b54e-845cf6c026b0" />
+
+## mro down to 3mb/s
+
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02070/ids/edr/browse/ncam/NLF_2070_0850717589_351ECM_N0930254NCAM00347_07_195J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02070/ids/edr/browse/ncam/NLF_2070_0850717589_351ECM_N0930254NCAM00347_07_195J01_1200.jpg)
+![https://mars.nasa.gov/msl-raw-images/msss/05105/mhli/5105MH0001630001900654R00_DXXX.jpg](https://mars.nasa.gov/msl-raw-images/msss/05105/mhli/5105MH0001630001900654R00_DXXX.jpg)
+ 
+![https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05105/opgs/edr/ncam/NLB_850693435EDR_F1271500NCAM00263M_.JPG](https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05105/opgs/edr/ncam/NLB_850693435EDR_F1271500NCAM00263M_.JPG)
+
+[@nasa-pds web.archive.org/web/20060108092026/http://mars.jpl.nasa.gov/mro/](https://web.archive.org/web/20060108092026/http://mars.jpl.nasa.gov/mro/) /// [@CiTYOFLOSANGELES @iSRO @NAWSA-JPL hi @BLACKGiRLSCODE ](https://eyes.nasa.gov/apps/dsn-now/dsn.html)
+<img alt="image" src="https://github.com/user-attachments/assets/51f9c217-a304-4d06-acce-d65dbc2c23cb" />
 
 ## L.A.X.
 [@CiTYOFLOSANGELES @NASA-JPL  longbeach.gov/lgb](https://www.longbeach.gov/lgb/) Hi its rashard, [MAyor Raman @la-county-isd](https://www.nytimes.com/2026/10/30/us/raman-nithya-husband-vali-chandrasekaran-hollywood.html) Im trying to map lax, if forgot y, [Ms Bass](https://www.congress.gov/member/karen-bass/B001270) know a lot of things I am working on, but its mostly disaster response . . . There's 5 Airfields here and I'm supposed to keep up with the land health via mapping and send it to Municipal Leadership /// [@NASA-JPL I ate here today @nasa-pds midnightmission.org/holidaywithamission/](https://www.midnightmission.org/holidaywithamission/)
@@ -17,6 +35,12 @@ mathjax: true
 [@raytheonbbn](https://www.rtx.com/news/media-resources#gdpr) 
 <img  alt="image" src="https://github.com/user-attachments/assets/94a5b54d-00ce-4e53-a856-4a58d2d9f8c0" />
 
+<img alt="image @CiTYOFLOSANGELES MAyor Raman @la-county-isd  " src="https://github.com/user-attachments/assets/331bf270-3bd8-40a7-8542-4cca8012677e" />
+
+[<img src="https://web.archive.org/web/20060104192812im_/http://mars.jpl.nasa.gov/mro/images/mro_banner.jpg" alt="image @CiTYOFLOSANGELES MAyor Raman @la-county-isd" >]( https://web.archive.org/web/20060108092026/http://mars.jpl.nasa.gov/mro/)
+
+### [Mars Reconnaissance Orbiter - hirise-pds.lpl.arizona.edu/PDS/CATALOG/`MISSION.CAT`](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT) :  
+## [Mission Objectives](https://mars.nasa.gov/internal_resources/819/) NASA's Mars Reconnaissance Orbiter searches for evidence that water persisted on the surface of Mars for a long period of time. [`ReadMore`](https://science.nasa.gov/mission/mars-reconnaissance-orbiter/)  
 
 ## elnino contrib @weather-gov
 
