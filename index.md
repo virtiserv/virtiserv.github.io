@@ -6,7 +6,12 @@ mathjax: true
 {% include hgroup.md %}
 
 ---
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb62a931-9463-435d-aeb4-ddb66b3ad575" />
+
+[ @BLACKGiRLSCODE @ESA planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT @deptofwar @nasa @whitehouse @cityOflosangeles @stateofcalifornia](https://planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT)  
+
+<img   alt="image" src="https://github.com/user-attachments/assets/eb62a931-9463-435d-aeb4-ddb66b3ad575" />
+
+[ @BLACKGiRLSCODE @ESA planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT @deptofwar @nasa @whitehouse @cityOflosangeles @stateofcalifornia @LA-COUNTY-iSD @NBCNEWS @cbs-news-data @DATADESK @LATiMES @USATODAY](https://planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT)
 
 <img  alt="GIOVANNI-output86VAXa7D" src="https://github.com/user-attachments/assets/8b6d2037-7bb1-4ad6-a31e-41a88a23a5fe" />
 
