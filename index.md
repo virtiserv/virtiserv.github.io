@@ -7,6 +7,10 @@ mathjax: true
 
 ---
 
+## L.A.X.
+[@CiTYOFLOSANGELES @NASA-JPL  longbeach.gov/lgb](https://www.longbeach.gov/lgb/) Hi its rashard, [MAyor Raman @la-county-isd](https://www.nytimes.com/2026/10/30/us/raman-nithya-husband-vali-chandrasekaran-hollywood.html) Im trying to map lax, if forgot y, [Ms Bass](https://www.congress.gov/member/karen-bass/B001270) know a lot of things I am working on, but its mostly disaster response . . . There's 5 Airfields here and I'm supposed to keep up with the land health via mapping and send it to Municipal Leadership [@CiTYOFLOSANGELES MAyor Raman @la-county-isd `TRYThiSMAP`COUNCiL! search.earthdata.nasa.gov/search?lat=33.94317025715382&long=-118.40754924322098&zoom=14.73007755907129](https://search.earthdata.nasa.gov/search?lat=33.94317025715382&long=-118.40754924322098&zoom=14.73007755907129)
+[@raytheonbbn](https://www.rtx.com/news/media-resources#gdpr) 
+<img  alt="image" src="https://github.com/user-attachments/assets/94a5b54d-00ce-4e53-a856-4a58d2d9f8c0" />
 
 
 ## elnino contrib @weather-gov
@@ -23,7 +27,7 @@ mathjax: true
 
 ![@latimes @datadesk @nasa-jpl @eosdis-nasa https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213190500.jpg](https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213190500.jpg)
 
-@nasa @nasa-jpl @eosids-nasa @deptofwar I'm going to play a little bit, someone stole my phone [@libretro @sonyresearch @nintendo](https://archive.org/details/screen-20261129-212313) and I realize that I have healthier sessions at the library when I can play my retro gaming setup [@vita3k](https://codepen.io/Rashardkelly-Nasajpl/pen/JoNqWwm) I hope y'all get that blacklist issue resolved [ベイビーボニーフード/ベビー・ボニー・フッド Bebī bonī fuddo](https://darkstalkers.fandom.com/wiki/Baby_Bonnie_Hood) // [PLAY @blackgirlscode](https://www.retrogames.cc/arcade-games/vampire-savior-the-lord-of-vampire-970519-usa.html)
+[@nasa @nasa-jpl @eosids-nasa @deptofwar](https://prd-sc102-cdn.rtx.com/-/media/rtx/c/calio/christopher-calio-biography.pdf?rev=3d07292fc40340538953050012ff42ad&sc_lang=en&rid=967f8165c7c14f028a18a70009ffec5a) I'm going to play a little bit, someone stole my phone [@libretro @sonyresearch @nintendo](https://archive.org/details/screen-20261129-212313) and I realize that I have healthier sessions at the library when I can play my retro gaming setup [@vita3k](https://codepen.io/Rashardkelly-Nasajpl/pen/JoNqWwm) I hope y'all get that blacklist issue resolved [ベイビーボニーフード/ベビー・ボニー・フッド Bebī bonī fuddo](https://darkstalkers.fandom.com/wiki/Baby_Bonnie_Hood) // [PLAY @blackgirlscode](https://www.retrogames.cc/arcade-games/vampire-savior-the-lord-of-vampire-970519-usa.html)
 
 @blackgirlscode I saw normani, and I know I saw someone else . . . what3ever is going on in the world just know I'm healthy and happy to see you and wish I could chill, but we all working now 💯💯💯 @hulu @disney from @nasa-jpl @rashardikelly @eosdis-nasa @nasa-pds // @CiTYOFLOSANGELES I'm going to follow up on @Latimes / @DATADESK [ELNiNOREPORT](https://www.earthdata.nasa.gov/learn/data-in-action/tracking-2026-el-nino-from-open-ocean-coast) @cbs-news-data @NBCNEWS
 
