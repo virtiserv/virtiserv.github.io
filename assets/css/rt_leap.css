@@ -1096,7 +1096,8 @@ img[alt="whiteslavery40"] { max-width: 40%; transform: rotate(45deg);}
 }
 
 .swatch div {
-  flex: 1 1 auto;
+   flex: 0 0 10px;
+  padding: 2px;
   
 }
 
