@@ -5444,13 +5444,6 @@ grid-template-columns: 1fr 1fr 1fr 1fr 1fr; */
 
 #header {
   display: block;
-  padding: 0px;
-  align-content: center;
-  border-radius: 31px 0px 31px 0px;
-  margin-bottom: -27px;
-  padding: 15px;
-  margin-right: auto;
-  margin-left: auto;
   width: 75vw;
   text-align: left;
 }
@@ -5492,11 +5485,9 @@ display: flex;
 	position: relative;
    scrollbar-color: #595959 #262626;
 	margin: 0 auto;
-	padding: 2em;
+
 	max-width: 800px;
-	border-radius: .3em;
-    border-radius: .3px;
-    margin: 190px auto 20px;
+
   }
 	
 section::before {
@@ -5528,7 +5519,7 @@ section::before {
   }
 
   header {
-    padding: 20px 20px;
+    
     margin: 0;
 
     h1 {
@@ -5560,12 +5551,9 @@ display: flex;
   flex-wrap: wrap;
 	position: relative;
    scrollbar-color: #595959 #262626;
-	margin: 0 auto;
-	padding: 2em;
+
 	max-width: 800px;
-	border-radius: .3em;
-    border-radius: .3px;
-    margin: 190px auto 20px;
+
   }
 	
 section::before {
@@ -5616,9 +5604,7 @@ display: flex;
 	margin: 0 auto;
 	padding: 2em;
 	max-width: 800px;
-	border-radius: .3em;
-    border-radius: .3px;
-    margin: 190px auto 20px;
+
   }
 	
 section::before {
