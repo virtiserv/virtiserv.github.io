@@ -8,7 +8,7 @@ mathjax: true
 ---
 
 ## L.A.X.
-[@CiTYOFLOSANGELES @NASA-JPL  longbeach.gov/lgb](https://www.longbeach.gov/lgb/) Hi its rashard, [MAyor Raman @la-county-isd](https://www.nytimes.com/2026/10/30/us/raman-nithya-husband-vali-chandrasekaran-hollywood.html) Im trying to map lax, if forgot y, [Ms Bass](https://www.congress.gov/member/karen-bass/B001270) know a lot of things I am working on, but its mostly disaster response . . . There's 5 Airfields here and I'm supposed to keep up with the land health via mapping and send it to Municipal Leadership 
+[@CiTYOFLOSANGELES @NASA-JPL  longbeach.gov/lgb](https://www.longbeach.gov/lgb/) Hi its rashard, [MAyor Raman @la-county-isd](https://www.nytimes.com/2026/10/30/us/raman-nithya-husband-vali-chandrasekaran-hollywood.html) Im trying to map lax, if forgot y, [Ms Bass](https://www.congress.gov/member/karen-bass/B001270) know a lot of things I am working on, but its mostly disaster response . . . There's 5 Airfields here and I'm supposed to keep up with the land health via mapping and send it to Municipal Leadership /// [@NASA-JPL I ate here today @nasa-pds midnightmission.org/holidaywithamission/](https://www.midnightmission.org/holidaywithamission/)
 
 [@CiTYOFLOSANGELES MAyor Raman @la-county-isd `TRYThiSMAP`COUNCiL! ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.59/-13180552.74/4021196.99](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.59/-13180552.74/4021196.99)
 <img  alt="image" src="https://github.com/user-attachments/assets/f8084a8b-9c1f-4780-9248-2fa687a90f6e" />
