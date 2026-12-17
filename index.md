@@ -17,6 +17,8 @@ mathjax: true
 [@raytheonbbn](https://www.rtx.com/news/media-resources#gdpr) 
 <img  alt="image" src="https://github.com/user-attachments/assets/94a5b54d-00ce-4e53-a856-4a58d2d9f8c0" />
 
+<img alt="image @CiTYOFLOSANGELES MAyor Raman @la-county-isd  " src="https://github.com/user-attachments/assets/331bf270-3bd8-40a7-8542-4cca8012677e" />
+
 
 ## elnino contrib @weather-gov
 
