@@ -7,10 +7,185 @@ mathjax: true
 
 ---
 
+[https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT @nasa-pds @cityoflosangeles re: dataangels](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT) //// @blackgirlscode @disney [@deptofwar  planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT](https://planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT)
+
+<img  alt="image" src="https://github.com/user-attachments/assets/f5bb934c-0f54-4391-a47b-b861afc6ebf2" />
+
+[ @BLACKGiRLSCODE @ESA planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT @deptofwar @nasa @whitehouse @cityOflosangeles @stateofcalifornia](https://planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT)  
+
+<img   alt="image" src="https://github.com/user-attachments/assets/eb62a931-9463-435d-aeb4-ddb66b3ad575" />
+
+[ @BLACKGiRLSCODE @ESA planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT @deptofwar @nasa @whitehouse @cityOflosangeles @stateofcalifornia @LA-COUNTY-iSD @NBCNEWS @cbs-news-data @DATADESK @LATiMES @USATODAY](https://planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT)
+
+<img  alt="GIOVANNI-output86VAXa7D" src="https://github.com/user-attachments/assets/8b6d2037-7bb1-4ad6-a31e-41a88a23a5fe" />
+
+
+<img class="ic" alt="GIOVANNI-output4a1Xkk0M" src="https://github.com/user-attachments/assets/0755a8a6-5994-489d-9938-b2efbf825639" />
+
+<img   alt="GIOVANNI-outputnuW3q3Zc" src="https://github.com/user-attachments/assets/7baa982f-3ac4-4e4d-b54e-845cf6c026b0" />
+
+## mro down to 3mb/s
+
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02070/ids/edr/browse/ncam/NLF_2070_0850717589_351ECM_N0930254NCAM00347_07_195J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02070/ids/edr/browse/ncam/NLF_2070_0850717589_351ECM_N0930254NCAM00347_07_195J01_1200.jpg)
+![https://mars.nasa.gov/msl-raw-images/msss/05105/mhli/5105MH0001630001900654R00_DXXX.jpg](https://mars.nasa.gov/msl-raw-images/msss/05105/mhli/5105MH0001630001900654R00_DXXX.jpg)
+ 
+![https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05105/opgs/edr/ncam/NLB_850693435EDR_F1271500NCAM00263M_.JPG](https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05105/opgs/edr/ncam/NLB_850693435EDR_F1271500NCAM00263M_.JPG)
+
+[@nasa-pds web.archive.org/web/20060108092026/http://mars.jpl.nasa.gov/mro/](https://web.archive.org/web/20060108092026/http://mars.jpl.nasa.gov/mro/) /// [@CiTYOFLOSANGELES @iSRO @NAWSA-JPL hi @BLACKGiRLSCODE ](https://eyes.nasa.gov/apps/dsn-now/dsn.html)
+<img alt="image" src="https://github.com/user-attachments/assets/51f9c217-a304-4d06-acce-d65dbc2c23cb" />
+
+## L.A.X.
+[@CiTYOFLOSANGELES @NASA-JPL  longbeach.gov/lgb](https://www.longbeach.gov/lgb/) Hi its rashard, [MAyor Raman @la-county-isd](https://www.nytimes.com/2026/10/30/us/raman-nithya-husband-vali-chandrasekaran-hollywood.html) Im trying to map lax, if forgot y, [Ms Bass](https://www.congress.gov/member/karen-bass/B001270) know a lot of things I am working on, but its mostly disaster response . . . There's 5 Airfields here and I'm supposed to keep up with the land health via mapping and send it to Municipal Leadership /// [@NASA-JPL I ate here today @nasa-pds midnightmission.org/holidaywithamission/](https://www.midnightmission.org/holidaywithamission/)
+
+[@CiTYOFLOSANGELES MAyor Raman @la-county-isd `TRYThiSMAP`COUNCiL! ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.59/-13180552.74/4021196.99](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.59/-13180552.74/4021196.99)
+<img  alt="image" src="https://github.com/user-attachments/assets/f8084a8b-9c1f-4780-9248-2fa687a90f6e" />
+
+[@CiTYOFLOSANGELES MAyor Raman @la-county-isd `TRYThiSMAP`COUNCiL! search.earthdata.nasa.gov/search?lat=33.94317025715382&long=-118.40754924322098&zoom=14.73007755907129](https://search.earthdata.nasa.gov/search?lat=33.94317025715382&long=-118.40754924322098&zoom=14.73007755907129)
+[@raytheonbbn](https://www.rtx.com/news/media-resources#gdpr) 
+<img  alt="image" src="https://github.com/user-attachments/assets/94a5b54d-00ce-4e53-a856-4a58d2d9f8c0" />
+
+<img alt="image @CiTYOFLOSANGELES MAyor Raman @la-county-isd  " src="https://github.com/user-attachments/assets/331bf270-3bd8-40a7-8542-4cca8012677e" />
+
+[<img src="https://web.archive.org/web/20060104192812im_/http://mars.jpl.nasa.gov/mro/images/mro_banner.jpg" alt="image @CiTYOFLOSANGELES MAyor Raman @la-county-isd" >]( https://web.archive.org/web/20060108092026/http://mars.jpl.nasa.gov/mro/)
+
+### [Mars Reconnaissance Orbiter - hirise-pds.lpl.arizona.edu/PDS/CATALOG/`MISSION.CAT`](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT) :  
+## [Mission Objectives](https://mars.nasa.gov/internal_resources/819/) NASA's Mars Reconnaissance Orbiter searches for evidence that water persisted on the surface of Mars for a long period of time. [`ReadMore`](https://science.nasa.gov/mission/mars-reconnaissance-orbiter/)  
+
+## elnino contrib @weather-gov
+
+[@hulu @ESA gpm.nasa.gov/data/imerg](https://gpm.nasa.gov/data/imerg) + [An Ocean in Bloom - WATCH](https://svs.gsfc.nasa.gov/14648/)
+![https://svs.gsfc.nasa.gov/vis/a000000/a004200/a004285/imergert_1080p.now.png](https://svs.gsfc.nasa.gov/vis/a000000/a004200/a004285/imergert_1080p.now.png) 
+
+@cbs-news-data @Nbcnews @newshour
+![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/FD/Sandwich/20263500320_GOES18-ABI-FD-Sandwich-1808x1808.jpg](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/FD/Sandwich/20263500320_GOES18-ABI-FD-Sandwich-1808x1808.jpg)
+
+<img   alt="G18_meso_11S-165W_band15_30fr_20261215-2244 (1)" src="https://github.com/user-attachments/assets/ceaf18a3-8590-4f89-bca0-af2f3c9b7ee5" />
+
+![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/Sandwich/GOES18-CONUS-Sandwich-625x375.gif](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/Sandwich/GOES18-CONUS-Sandwich-625x375.gif) 
+
+![@latimes @datadesk @nasa-jpl @eosdis-nasa https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213190500.jpg](https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/jpg/epic_1b_20261213190500.jpg)
+
+[@nasa @nasa-jpl @eosids-nasa @deptofwar](https://prd-sc102-cdn.rtx.com/-/media/rtx/c/calio/christopher-calio-biography.pdf?rev=3d07292fc40340538953050012ff42ad&sc_lang=en&rid=967f8165c7c14f028a18a70009ffec5a) I'm going to play a little bit, someone stole my phone [@libretro @sonyresearch @nintendo](https://archive.org/details/screen-20261129-212313) and I realize that I have healthier sessions at the library when I can play my retro gaming setup [@vita3k](https://codepen.io/Rashardkelly-Nasajpl/pen/JoNqWwm) I hope y'all get that blacklist issue resolved [ベイビーボニーフード/ベビー・ボニー・フッド Bebī bonī fuddo](https://darkstalkers.fandom.com/wiki/Baby_Bonnie_Hood) // [PLAY @blackgirlscode](https://www.retrogames.cc/arcade-games/vampire-savior-the-lord-of-vampire-970519-usa.html)
+
+@blackgirlscode I saw normani, and I know I saw someone else . . . what3ever is going on in the world just know I'm healthy and happy to see you and wish I could chill, but we all working now 💯💯💯 @hulu @disney from @nasa-jpl @rashardikelly @eosdis-nasa @nasa-pds // @CiTYOFLOSANGELES I'm going to follow up on @Latimes / @DATADESK [ELNiNOREPORT](https://www.earthdata.nasa.gov/learn/data-in-action/tracking-2026-el-nino-from-open-ocean-coast) @cbs-news-data @NBCNEWS
+
+## Human Extent And Chlorophyll
+@CiTYOFLOSANGELES / @LA-COUNTY-iSD
+Horavath/Raman 
+The [@LANDSAT](https://science.nasa.gov/mission/landsat/data-overview/) dataset [HBASE @doi-open-data @doi-do](https://www.earthdata.nasa.gov/data/catalog/sedac-ciesin-sedac-ulandsat-hbase-v1-1.0) [[1](https://gis.earthdata.nasa.gov/portal/home/item.html?id=332f65bb124f401c9e465a78c1447198)] is used to track how humans move at a high level . It helps monitor displacement @whitehouse @blackgirlscode . . . 
+<img alt="nasa-worldview-2026 NOV 26-to-2026 DEC 14" src="https://github.com/user-attachments/assets/f66acf1e-8e8a-4f04-81a0-b68d4b49521e" />
+
+
+The Comparison has a settlements dataset added in that you can use to see how settlements central points create metropolitan districts [worldview.earthdata.nasa.gov/?v=-120.00205410606083,32.99169410017496,-116.11092257764906,34.90686039931513&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden)](https://worldview.earthdata.nasa.gov/?v=-120.00205410606083,32.99169410017496,-116.11092257764906,34.90686039931513&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&l1=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,GRUMP_Settlements,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),VIIRS_NOAA20_DayNightBand_At_Sensor_Radiance,OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg1=true&ca=false&cv=48&t=2026-12-13-T02%3A49%3A21Z&t1=2026-12-06-T02%3A49%3A21Z)
+<img  alt="image" src="https://github.com/user-attachments/assets/b22a41de-99c2-4638-b005-f4b08a1e29ee" />
+
+
+
+[worldview.earthdata.nasa.gov/?v=-127.06076093158364,31.27764336487896](https://worldview.earthdata.nasa.gov/?v=-127.06076093158364,31.27764336487896,-109.28364876279917,40.02731576045256&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&t=2026-12-13-T02%3A49%3A21Z)
+
+<img   alt="image" src="https://github.com/user-attachments/assets/95afdc9f-f1b7-4c94-b654-f61ce812c36f" />
+
+<img  alt="nasa-worldview-2026 NOV 26-to-2026 DEC 06" src="https://github.com/user-attachments/assets/762b55b1-61f2-431a-9bc9-f14336c143ce" />
+
+<img   alt="snapshot-2026-12-08" src="https://github.com/user-attachments/assets/1117ecf9-0baf-4641-9539-bc2c3464a701" />
+
+We acknowledge the use of imagery from the NASA Worldview application (https://worldview.earthdata.nasa.gov), part of the NASA Earth Science Data and Information System (ESDIS).
+
+## Daily Los Angeles herald 
+
+(@CiTYOFLOSANGELES [Calif.]), April 14, 1883
+[loc.gov/resource/sn85042459/1883-04-14/ed-1/?st=gallery](https://www.loc.gov/resource/sn85042459/1883-04-14/ed-1/?st=gallery) // [Los Angeles daily herald  December 31, 1889](https://www.loc.gov/item/sn85042460/1889-12-31/ed-1/)
+
+![https://tile.loc.gov/image-services/iiif/serviull/pct:12.5/0/default.jpg](https://tile.loc.gov/image-services/iiif/service:ndnp:curiv:batch_curiv_keswick_ver01:data:sn85042460:00280769290:1889123101:0552/full/pct:12.5/0/default.jpg)
+
+Time Averaged Map of Multi-satellite precipitation estimate with climatological gauge calibration - Early Run half-hourly 0.1 deg. [GPM GPM_3IMERGHHE v07] mm/hr
+over 2026-12-01 00:00:00Z - 2026-12-14 22:00:00Z
+<img   alt="GIOVANNI-outputa1q0HBvo" src="https://github.com/user-attachments/assets/74f8d694-7057-4c81-a940-89207564d179" />
+
+
+[@CityOFLOSANGELES @NBCNEWS @disney jplopensourcerover.com/#!/signup](https://jplopensourcerover.com/#!/signup) /// [VirTUAL TOUR @BBC @ISRO](https://www.jpl.nasa.gov/virtual-tour/)
+<img   alt="image" src="https://github.com/user-attachments/assets/1ad9056e-6c6b-4df3-b0c2-6ff2bce4455e" />
+
+[VirTUAL TOUR @BBC @ISRO](https://www.jpl.nasa.gov/virtual-tour/) /// [@CityOFLOSANGELES @NBCNEWS @disney jplopensourcerover.com/#!/signup](https://jplopensourcerover.com/#!/signup) /// 
+<img  alt="image" src="https://github.com/user-attachments/assets/6e0e4b29-6245-4574-a8a6-82d4b134a6df" />
+
+
+[@cbs-news-data @doug-newman-nasa @latimes](https://github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf)
+[@nfl github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf](https://github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf)
+<img alt="image" src="https://github.com/user-attachments/assets/77306d80-6138-44ae-a790-3d9032100153" />
+
+
+
+[https://bubblegumfm01.tumblr.com/](https://bubblegumfm01.tumblr.com/)
+@nasa-pds I think Latrice r Lana did the theme
+[https://bubblegumfm01.tumblr.com/](https://bubblegumfm01.tumblr.com/)
+
+<img alt="image" src="https://github.com/user-attachments/assets/8919bbe0-9a2e-4d7d-a968-e4270ffa90f3" />
+
+
+### [bubblegumpop01.tumblr.com/](https://bubblegumpop01.tumblr.com/)
+[bubblegumpop01.tumblr.com/](https://bubblegumpop01.tumblr.com/)
+
+<img  alt="image" src="https://github.com/user-attachments/assets/0983c496-c92d-4884-81f4-3c1a03a4b988" />
+
+
+## rashardmro.tumblr.com/ [Visit\]](https://rashardmro.tumblr.com/)
+<img   alt="image [Visit @nasa-pds @nasa-jpl @disney](https://rashardmro.tumblr.com/)" src="https://github.com/user-attachments/assets/3de1e5ad-1366-42c8-a359-d40886c85cac" />
+
+
+[ @CityoFSANTAMONiCA santamonicashaadi.tumblr.com/](https://santamonicashaadi.tumblr.com/)
+<img  alt="image  @cia I'm willing to discuss professionally @nasa-jpl @whitehouse in  adignified way image @CityOFLOSANGELES @NASA-JPL rashardlanasa.tumblr.com/ @nassa-giss @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/1024cf93-00dc-4cff-a5cf-00cb8b6d5bac" />
+
+
+## [@CityOFLOsANGELEs @NAsA-JPL 
+[rashardlanasa.tumblr.com/](https://rashardlanasa.tumblr.com/)
+<img   alt=" @cia I'm willing to discuss professionally @nasa-jpl @whitehouse in  adignified way image @CityOFLOSANGELES @NASA-JPL rashardlanasa.tumblr.com/ @nassa-giss @whitehouse" src="https://github.com/user-attachments/assets/6a7e5c40-5e28-4cbd-9786-d1cf7fa86657" />
+
+[@NASA-JPL @LA-COUNTY-iSD @HOWARD-UNiVERSiTY-WEB-services  @codepen .io/Rashardkelly-Nasajpl/pen/JoNqWwm](https://codepen.io/Rashardkelly-Nasajpl/pen/JoNqWwm)
+<img   alt="image" src="https://github.com/user-attachments/assets/be94233b-a55b-4582-8441-9b69fc8bf9b0" />
+
+
+
+<img   alt="image-1 @la-county-isd @CityOFLOSANGELES @STATEOFCALiFORNiA @NASA-JPL @NASA-PDS " src="https://github.com/user-attachments/assets/af17b71a-2fb8-4ecd-86d3-21fb3501ffda" />
+
+Supervisor Linsey Horovath,
+Good Morning Supervisor, [Congratulations on your new role](https://youtu.be/25AfXtWgFKU?t=901), Listen... I was sleeping at City Hall as guided by , you know what, My cell got stolen, Im behind but know you work [@weather-gov](https://www.weather.gov/)! Thus you are in my support matrix. It sounds scattered because it is. I keep getting interrupted by [cellphone theives](https://www.tumblr.com/handsetlab/836002723978706944?source=share) connected to my past and present by california law's connection with the sex tourism world here in Los Angeles.
+
+I wanted to make a public comment to catch you up on my data, Mrs Mitchell too bc she works at Family Services. The Young Woman at the counter helped me big building style! I got a number and called it. But I wanted to know more about how to present my data... `Wildfire` data is a continual thing and so is flood data, here are two pages with some of the disaster mapping I have been keeping track of per my duties @nasa-pds / @nasa-jpl @doug-newman-nasa is my @NAsa Administrator for the moment [@EOSDiS-NASA](https://www.earthdata.nasa.gov/about/esdis/eosdis) and the object of the Mission is to get our data in a digestible manner over to municipal leaders, so I am late but check this out [`2025` Wildfires](LA_COUNTY_FiREDATA
+) and  This [Hurricane Marie page](https://ra5hard.github.io/hurricanemarie) to give e you an overview on where I am with [flood Monitoring]( , we have [a new section in FiRMS for `floods`](https://lance.modaps.eosdis.nasa.gov/flood/viewer/#d:2026-12-14,2026-12-14;@47.8,29.2,4.7z) and I hope ThirdDistrict has been getting my emails from Our Fire Response SSystem
+) and  This [Hurricane Marie page](https://ra5hard.github.io/hurricanemarie) to give e you an overview on where I am with [flood Monitoring]() , we have [a new section in FiRMS for `floods`](https://lance.modaps.eosdis.nasa.gov/flood/viewer/#d:2026-12-14,2026-12-14;@47.8,29.2,4.7z) and I hope [ThirdDistrict ](https://en.wikipedia.org/wiki/Los_Angeles%27s_3rd_City_Council_district) has been getting my emails from Our [Fire Response SSystem](https://firms.modaps.eosdis.nasa.gov/usfs/map/#d:24hrs;@-100.0,40.0,4.0z)
+
+
+@LA-COUNTY-ISD @STATE0fCALiFORNiA 
+[Lindsey P. Horvath sworn in as new Third District Supervisor - losangelesblade.com/](https://www.losangelesblade.com/2022/12/05/lindsey-p-horvath-sworn-in-as-new-third-district-supervisor/) // [Powerful and a little incognito: What it’s like to become an L.A. County ‘supe’ @DATADESK of @LATiMES](https://www.latimes.com/california/story/2022-12-07/supervisor-lindsey-horvath-sworn-in)
+<img  alt="image" src="https://github.com/user-attachments/assets/b123b5d0-b9e5-4719-aa96-c4bc70330c0a" />
+
+[@cbs-news-data @doug-newman-nasa @latimes](https://github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf)
+[@nfl github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf](https://github.com/virtiserv/virtiserv.github.io/blob/master/assets/pdf/20261205T112500912.pdf)
+<img alt="image" src="https://github.com/user-attachments/assets/77306d80-6138-44ae-a790-3d9032100153" />
+
+
+
+<img alt="image" src="https://github.com/user-attachments/assets/6f71bdf4-0511-46d5-ab98-d9ec89da5b5e" />
+
+![ @la-county-isd @CityOFLOSANGELES @STATEOFCALiFORNiA @NASA-JPL https://lindseyhorvath.lacounty.gov/wp-content/uploads/2023/03/horvath.light_.pink_.v3.png](https://lindseyhorvath.lacounty.gov/wp-content/uploads/2023/03/horvath.light_.pink_.v3.png)
+
+![https://www.losangelesblade.com/content/files/2021/05/lablade_303_145.png](https://www.losangelesblade.com/content/files/2021/05/lablade_303_145.png)
+
+
+![https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005568/Overview_HD.png](https://svs.gsfc.nasa.gov/vis/a000000/a005500/a005568/Overview_HD.png)
+
+![https://earthdata.nasa.gov/s3fs-public/styles/hds_large/public/imported/Earth_Science_Data_Operations_04292019.jpg](https://earthdata.nasa.gov/s3fs-public/styles/hds_large/public/imported/Earth_Science_Data_Operations_04292019.jpg)
+
+<img alt="image-2 @la-county-isd @CityOFLOSANGELES @STATEOFCALiFORNiA @NASA-JPL " src="https://github.com/user-attachments/assets/abef07e7-feda-4f86-90d1-3ddef7624a30" />
+
+
 ## Jupiter
 
 
 ![@NASA Juno Probes the Depths of Jupite Great Red Spot @blackgirlscode @cityoflosangeles ](https://d2pn8kiwq2w21t.cloudfront.net/images/imagesjuno201712112andy-home.width-768.gif)
+
+<img  alt="image" src="https://github.com/user-attachments/assets/2634a0fb-af0a-4a2d-a369-1c234c32afa0" />
 
 ## Viking1 Orbiter
 
@@ -32,6 +207,18 @@ It observes Mars. The observation started at 1976-07-30 13:19:19Z.
 
 <iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 
+[tumblr.com/lacounty @CiSAGOV  @CiTYOFLOSANGELES @NASA-JPL @LA-COUNTY-ISD @tumblr .com/lacounty ](https://www.tumblr.com/lacounty)
+<img  alt="image @CiTYOFLOSANGELES @NASA-JPL @LA-COUNTY-ISD @tumblr .com/lacity " src="https://github.com/user-attachments/assets/eefdf242-fc86-4a57-8cfb-01a7cbce717f" />
+
+[@CiTYOFLOSANGELES @NASA-JPL @LA-COUNTY-ISD @tumblr .com/lacity](https://www.tumblr.com/lacity)
+
+<img  alt="image" src="https://github.com/user-attachments/assets/89cae74e-42e6-4bf1-a936-937a0346b8db" />
+
+[@CiTYOFLOSANGELES @NASA-JPL @LA-COUNTY-ISD rashardmro.tumblr.com/](https://rashardmro.tumblr.com/)
+<img alt="image" src="https://github.com/user-attachments/assets/4a48d9da-cff6-4721-bf6a-d8eac7c47943" />
+
+[@CiTYOFLOSANGELES @NASA-PDS rashardeosdis.tumblr.com/](https://rashardeosdis.tumblr.com/)
+<img  alt="image" src="https://github.com/user-attachments/assets/0dd866bf-2711-4c3a-8604-f5d58733d459" />
 [rashardiman/gist:ef58d4c28f1f511491af23aa7c21ac07 @DEPTOFWAR @NASA @WHITEHOUSE](https://gist.github.com/rashardiman/ef58d4c28f1f511491af23aa7c21ac07)
 <img   alt="image" src="https://github.com/user-attachments/assets/5681eabc-b097-4e16-8a95-4a709fcfd264" />
 
